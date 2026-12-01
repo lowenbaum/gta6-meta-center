@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-11-30",
+    "updated": "2026-12-01",
     "newsSynced": "2026-11-22",
     "patch": "Patch 1.02 (Launch Week)",
     "summary": "Live rankings compiled from creator testing and guide site aggregation.",
@@ -410,6 +410,13 @@
             "rank": 2,
             "quote": "Incredible top end speed that dominates the new highways.",
             "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9iMl9ObTVmLWl6NG9wd1FvWVRyM3hySlp1Mi03SEtQUThMZGNld1NQZkp2d1BXY1NZODF4MWxBSWsyM001REpoOFZtX2s5elcwU29rNTRvMWhvT0sxVHRPbnR2ZW55bDFueHRYcHhfQnNDNnBDbU9JTXJn?oc=5"
+          },
+          {
+            "source": "YouTube",
+            "kind": "youtube",
+            "rank": 1,
+            "quote": "Unmatched top end speed and handling for a supercar in Leonida.",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5NX0QzQmFLdm5yWTloVkRLUEc2V0lJUGotZFBoTklmUHRJR09xdzJwTTh5dVJ5Z2lwSjFuc1RwUUY0WkJMY21ub3RXeDlDQ2YwNlRtTmlB?oc=5"
           }
         ],
         "sample": false,
@@ -471,6 +478,13 @@
             "rank": 5,
             "quote": "A solid muscle choice for early game cruising and getaways.",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5tQ2tlR2JlR1E2dGNUVDRJWUZNNzBCYXRSSTRHVFRRRmNjNEpSQW45MHZkS1d1R3NGdm11MEJzOFpkdndiX1dELUY1YVkxQkJGNV8wQnRZLVg4T2VNSmhQSDdTSXBOS1dVZnFoNk9fSG1yUndvbXc?oc=5"
+          },
+          {
+            "source": "YouTube",
+            "kind": "youtube",
+            "rank": 5,
+            "quote": "Solid muscle performance with a throaty exhaust note in the new engine model.",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE1XbS1TRFFwTEdNSl9QNUNnNWRrQ04wWVo3bl92dHhwVE41ZExqZ1hNS0RFWTd2cHhiWEptTGlkUWRvWVpOMlBya0pIdkM3YTBEY0NsVDFR?oc=5"
           }
         ],
         "sample": false,
@@ -529,6 +543,13 @@
             "rank": 2,
             "quote": "An iconic return for high-speed drifting.",
             "url": "https://www.youtube.com/watch?v=Mfx1B_LBSV0"
+          },
+          {
+            "source": "YouTube",
+            "kind": "youtube",
+            "rank": 1,
+            "quote": "A staple sports classic that dominates the coastal highway chases.",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE9DNnJoTVpzdV9ubVgxeUdUcnNkc2w2UllGUUt1YmEzWHZmUndLckt1RmNYSVRrNXhjRjdEWWM1eHVPcHRKQmx6dTdReEZUbF81ZHRLUVlB?oc=5"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/8/8b/Banshee900R-GTAOee-FrontQuarter.png/revision/latest/scale-to-width-down/320?cb=20251024130453"
@@ -578,6 +599,13 @@
             "rank": 3,
             "quote": "Silent acceleration makes it a stealthy getaway choice.",
             "url": "https://www.youtube.com/watch?v=v3HfKcRqhf8"
+          },
+          {
+            "source": "YouTube",
+            "kind": "youtube",
+            "rank": 3,
+            "quote": "Instant electric torque makes this a stellar cruiser around Vice City.",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAyN1gybmYyeHdUU2dzaFJ0NTc2cW9tZENHWlZRMkU3bTRlV0hrZnJocnpqOVp2ZDQ4b1cwM2lQdGNMVlZZZmtVcEltWnFWa1k1UkFmLWlR?oc=5"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/c/c0/Neon-GTAO-front.png/revision/latest/scale-to-width-down/320?cb=20171220191339"
@@ -2185,6 +2213,13 @@
             "rank": 1,
             "quote": "Still the absolute king of versatile gunfights in GTA 6.",
             "url": "https://www.youtube.com/watch?v=qQIMMMYZVTw"
+          },
+          {
+            "source": "AcezProduction",
+            "kind": "youtube",
+            "rank": 1,
+            "quote": "Still the most reliable all-rounder in Leonida.",
+            "url": "https://www.youtube.com/watch?v=V81P61mE4CQ"
           }
         ],
         "sample": false,
@@ -2239,6 +2274,13 @@
             "rank": 3,
             "quote": "Devastating close-quarters stopping power.",
             "url": "https://www.youtube.com/watch?v=rdVVV-OSBGs"
+          },
+          {
+            "source": "Whiter | MMO: Streams & Stories",
+            "kind": "youtube",
+            "rank": 3,
+            "quote": "Clears rooms effortlessly during early store robberies.",
+            "url": "https://www.youtube.com/watch?v=Z3XMnmhj7xY"
           }
         ],
         "sample": false,
@@ -2345,6 +2387,13 @@
             "rank": 2,
             "quote": "One-shot capability makes it indispensable for long range.",
             "url": "https://www.youtube.com/watch?v=TkFPMWfZ03M"
+          },
+          {
+            "source": "TheGigaDad",
+            "kind": "youtube",
+            "rank": 2,
+            "quote": "Essential for long-distance perimeter control in Vice City.",
+            "url": "https://www.youtube.com/watch?v=avVECaWDoSQ"
           }
         ],
         "sample": false,
@@ -3521,6 +3570,13 @@
             "rank": 8,
             "quote": "Compact and silent, but quickly replaced by heavy blunt weapons and suppressed pistols.",
             "url": "https://www.youtube.com/watch?v=2XNX4DFhmYQ"
+          },
+          {
+            "source": "IGN",
+            "kind": "web",
+            "rank": 11,
+            "quote": "Only use this for silent take downs when ammo runs low.",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9LX2Rhd0dhS0ZTbnBNZll5Y2s4SUc5am5oZ21KQWVtWWZILWdvanRoOUt4ak94WHBxWHM5Z2k1SXR4Wlo1RHlRQTdZVERmNGtLcDYtX3ZZME8wbGwtZDJYR283R0h5dDlvYWxIbXBOY20?oc=5"
           }
         ]
       },
@@ -3950,6 +4006,34 @@
             "url": "https://www.youtube.com/watch?v=NsJ4RIdL0x8"
           }
         ]
+      },
+      {
+        "id": "heavy-assault-rifle",
+        "name": "Heavy Assault Rifle",
+        "type": "Assault Rifle",
+        "blurb": "A hard-hitting automatic rifle found in Leonida military caches, offering superior stopping power for prolonged engagements.",
+        "get": "Purchasable at Ammu-Nation or found in police cruiser trunks across Vice City.",
+        "image": "https://static.wikia.nocookie.net/gtawiki/images/c/c4/HeavyRifle-GTAOee.png/revision/latest/scale-to-width-down/320?cb=20250619181607",
+        "facts": {
+          "Damage": "High (armor-piercing rounds)",
+          "Best use": "Long-range street shootouts and heists"
+        },
+        "ranks": [
+          {
+            "source": "PCMag",
+            "kind": "web",
+            "rank": 2,
+            "quote": "The heavy automatic option completely dominates mid-to-long distance combat.",
+            "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUVVuN3VWME52aTRIQmFFU0VBWlk2d211ZVFOLTNFUjNyN0E3ejkyd2o2M0dGYXptNERoX3FXNDVIUWhnX3VZdUpYc3ZPRWRoT3Y1WXVqSHl4ZnBIaW1ZZ0ZNQWlNQUF2VXZiYmQ3YUJVTU9aRGlqSUFoTTZ3OFhQSkVJcGwtTVBsWFVDdGNtNmNONC1vaFU0Vkw0Nk85WEpu?oc=5"
+          },
+          {
+            "source": "GameSpot",
+            "kind": "web",
+            "rank": 6,
+            "quote": "An absolute powerhouse for late-game missions.",
+            "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKT05iU2w0YWV1MTJZU1cxUkRLMVJsODA2QzhBRDFuR1h1dlNVYW1MbFNaMXMwUFVvUTE3OEhXcGhCNFhJaF9ycHVDc01COWdvdUpXQzlaZENvTXYtLWQ2Y2F3dUpwaFN6NE1uSVJOUHNGaUdkVDZseXNGc3YtZw?oc=5"
+          }
+        ]
       }
     ],
     "money": [
@@ -4059,6 +4143,13 @@
             "rank": 2,
             "quote": "Treasure dives, selling cars to Moses, and early hustle routes.",
             "url": "https://www.youtube.com/watch?v=nnt44m49g34"
+          },
+          {
+            "source": "Tony StrongStyle",
+            "kind": "youtube",
+            "rank": 3,
+            "quote": "Best Way To Get Money in Chapter 3 Guide - $100,000+ in 1 Sitting! 6 EASY Cars Sell To Randy",
+            "url": "https://www.youtube.com/watch?v=E4PWQZz4LPU"
           }
         ],
         "sample": false,
@@ -4201,6 +4292,13 @@
             "rank": 8,
             "quote": "The complete GTA 6 money guide – from $0 to your first $200000.",
             "url": "https://www.youtube.com/watch?v=nnt44m49g34"
+          },
+          {
+            "source": "Pink Heist",
+            "kind": "youtube",
+            "rank": 9,
+            "quote": "We ranked every way to make money in GTA 6 that the launch guides have found so far...",
+            "url": "https://www.youtube.com/watch?v=wsIy976OCJI"
           }
         ],
         "sample": false,
@@ -4264,6 +4362,13 @@
             "rank": 3,
             "quote": "This is how you make money FAST and EASY in GTA 6 right now!",
             "url": "https://www.youtube.com/watch?v=e2FT03MGNxI"
+          },
+          {
+            "source": "YouTube",
+            "kind": "youtube",
+            "rank": 4,
+            "quote": "GTA 6: ATM Robbery Guide, Everything You Need to Know",
+            "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE4xT3N6YXdRbWN1dXhZY1ZkLW1UM1NJSnhWbFZvVVNBLUR1YmxfYk1rZHNOUnlEZFNndmo0LUtKZ2FQUlRab3ZNZldIZmx1LUlVVHRqTnpn?oc=5"
           }
         ]
       },
@@ -4871,6 +4976,13 @@
             "rank": 1,
             "quote": "The key cloner is arguably the single most important tool in the entire game for stealing luxury vehicles cleanly.",
             "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1BLVpJVlg0QkUwbmM3cklEUTlKbUZhT0ZVc1Q3Um14YzlxQWNPZUlvaHpkUnNQUWIxUmhSdFhMcVF1RjM0UkJsMkVaS3VVMmoxSS1ubkFxbjM?oc=5"
+          },
+          {
+            "source": "Rock Paper Shotgun",
+            "kind": "web",
+            "rank": 2,
+            "quote": "The absolute go-to tool for high-end vehicle theft in Vice City.",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFB5SUVqcnExTzNiR19LMHZnczFDbVJYOUlJZm45dDBnbkdHN09PMEZObFA0NGxhc2lwMnNlcXI5Z3BuY1ZBQVlxOTNXOGU2am9DZUFBMDBUSlhxc0djenZRWVFGZDRMemplWnNiTXN0QmR5MTZrQU9yb2t2dkU?oc=5"
           }
         ],
         "sample": false,
@@ -5209,6 +5321,13 @@
             "rank": 7,
             "quote": "The starter lockpick set does the job early on, but the manual mini-game takes way too long during active heists.",
             "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EWU5FaC1VWUpTS0g2T29aVkI3NjhmcE03dDZjMEZPN3oyZi15Q0dkN21kY3JFakVaa1hLNmc5cXhZeWJIX2lKMVl6RnJvMUpjZjAteU4tUjI5SHEwaUtWWm1kWl9ITHN6b2syWQ?oc=5"
+          },
+          {
+            "source": "Jalopnik",
+            "kind": "web",
+            "rank": 8,
+            "quote": "Old-school tool, slow but reliable for unattended vehicles.",
+            "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQbXN1SnJLZEtDSVEwMW9wRkhlaEdJNkdsRF92NzVJeThoVVlITWhpTGU3UURQTGg3MXgtN3c1bkNQTlFBMDdyNVpubmJScnN2czZuckF5TGlyVnVad0xVUE9XVGFMZXp1dlRCOFNYZVVRU2xRN2xCdUZYWmE2N1ZxVnBpNnRRNWNBRW5lblRzSzRuaFlXRlRaU25TQQ?oc=5"
           }
         ]
       },
@@ -5708,19 +5827,124 @@
             "url": "https://www.youtube.com/watch?v=8xUEwCgqFMs"
           }
         ]
+      },
+      {
+        "id": "heavy-tactical-vest",
+        "name": "Heavy Tactical Vest",
+        "type": "Body Armor",
+        "blurb": "Substantially increases damage resistance during high-intensity shootouts in Vice City.",
+        "get": "Ammu-Nation stores",
+        "image": "",
+        "facts": {
+          "Effect": "+60% Damage Resistance",
+          "Unlock": "Ammu-Nation"
+        },
+        "ranks": [
+          {
+            "source": "IGN",
+            "kind": "web",
+            "rank": 1,
+            "quote": "Essential for surviving prolonged police chases and violent firefights.",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1iTGdSRk5XVFBrS2tpMGo3QWhPRnpQY3pjNXRHMGNZemFPWnNLUmdCZ25DMXRCdjdtMWZPQ2F0T3h1NHBLQjZfZm83V1lPWEg0d3d5SnFlMFNXX3V0SVRGOA?oc=5"
+          },
+          {
+            "source": "Red Bull",
+            "kind": "web",
+            "rank": 6,
+            "quote": "Equip heavy armor before tackling high-tier story missions.",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JVWEzQTB1RUsxeVp2YXpBVnNPQVNUOHdwTXcxb0xrUVJPMHpIQUxkZEk4YmlfV3pwdkJCSGFJc1J1MGQ1REs0WnZLVF81YXR2dVoxTVp3VTFWVWRTci14NTJn?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "prodigy-vehicle-ecu-tuner",
+        "name": "Prodigy Vehicle ECU Tuner",
+        "type": "Car Upgrade",
+        "blurb": "Advanced electronic control unit mod that boosts top speed and acceleration for getaways.",
+        "get": "Custom Auto Shops",
+        "image": "",
+        "facts": {
+          "Effect": "+15% Top Speed",
+          "Unlock": "Custom Auto Shops"
+        },
+        "ranks": [
+          {
+            "source": "GAMINGbible",
+            "kind": "web",
+            "rank": 3,
+            "quote": "One of the best performance mods to pay for early in the game.",
+            "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRUdWVDZBU1B0Z3ZHS1dvRVFESTZ4OUNta0ZNTFJlYzR6Z2FWVXVUeTNXenphV2d4M2MwMnROMXUzbkRPRGsxSEtYUHJ3SUc0YUtqTGdCVFdSUWVsQ1RIRFFLRDVGbW5hbnJSOW5UbFJYQVdfTC1hdGNNcTVqU1R1dQ?oc=5"
+          },
+          {
+            "source": "Jalopnik",
+            "kind": "web",
+            "rank": 6,
+            "quote": "Gives you a massive edge when outrunning Leonida law enforcement.",
+            "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQLUZ2dUc0X0h2WFJTWk10VU9aY2w5RjdhMnl0TWdkRTFZbzM5UEVQVW9OM05ISDM3ZGRVVjVDVTZ2aXRPZ0ExNl9IeUlHRmp3ckczbHM2NVgxZHNLVENFV0tjUFplVTZpWC1XcVpXbzRReE5jLVRVMlRzUWFlUlczb1FsdmtpUlBjWFNteWx2M3BCVTNsNHc0?oc=5"
+          }
+        ]
+      },
+      {
+        "id": "compact-submachine-gun-suppressor",
+        "name": "Compact Submachine Gun Suppressor",
+        "type": "Weapon Attachment",
+        "blurb": "Reduces muzzle flash and sound signature to keep your engagements stealthy.",
+        "get": "Ammu-Nation workbench",
+        "image": "",
+        "facts": {
+          "Effect": "Silent Fire",
+          "Unlock": "Ammu-Nation"
+        },
+        "ranks": [
+          {
+            "source": "Arekkz Gaming",
+            "kind": "youtube",
+            "rank": 5,
+            "quote": "Crucial for clearing out gang hideouts without alerting the whole block.",
+            "url": "https://www.youtube.com/watch?v=5ap9-onXybw"
+          }
+        ]
+      },
+      {
+        "id": "standard-portable-medkit",
+        "name": "Standard Portable Medkit",
+        "type": "Utility",
+        "blurb": "Quick-use medical supplies for recovering health mid-combat in the swamps.",
+        "get": "Convenience stores",
+        "image": "",
+        "facts": {
+          "Effect": "Restores 50% Health",
+          "Unlock": "Convenience stores"
+        },
+        "ranks": [
+          {
+            "source": "PlayDayOne",
+            "kind": "web",
+            "rank": 7,
+            "quote": "Always keep a couple of these handy before exploring remote areas.",
+            "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE90UTBONHF3UnpXMndhNjk3bkhQUl95LVBXU0N0WkJHeVFZVGV4alZBYTF3T0pPYURDUnpiWjlrb29xVFZxZVRhblE2X245NzJWNWRDcGJwV0xUVU8xZHlqMUY0WEk0QzJ0anJpR0YwYw?oc=5"
+          },
+          {
+            "source": "Red Bull",
+            "kind": "web",
+            "rank": 6,
+            "quote": "A lifesaver when you are away from safehouses and low on food.",
+            "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTE1JVWEzQTB1RUsxeVp2YXpBVnNPQVNUOHdwTXcxb0xrUVJPMHpIQUxkZEk4YmlfV3pwdkJCSGFJc1J1MGQ1REs0WnZLVF81YXR2dVoxTVp3VTFWVWRTci14NTJn?oc=5"
+          }
+        ]
       }
     ]
   },
   "news": [
     {
-      "id": "gta-6-ultimate-guide-to-making-money-fast",
-      "title": "GTA 6 Ultimate Guide To Making Money Fast",
-      "body": "Red Bull outlines the most lucrative hustles and single-player money-making methods to fill your bank accounts.",
-      "cat": "tips",
+      "id": "gta-6-hits-massive-3-79-billion-in-first-day-sales",
+      "title": "GTA 6 Hits Massive $3.79 Billion in First-Day Sales",
+      "body": "Variety reports on the record-shattering financial triumph as GTA 6 completely obliterates prior entertainment industry revenue benchmarks.",
+      "cat": "launch",
       "status": "confirmed",
-      "source": "Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xaXZJOEs3LURnMExfT1AtS2R4OG84VFpSU0ZhUTZ2YlIwM0M2Y1RnREVZWC11ZG9PYUh2bGxuTndEeF8tTjl0NUk2NVE5NUNQUGh5Q1pyU0o4LU44MmtBdXdQY1U5ZDlXNjRfOERDTXhRTUFpSDlTZlV6Y2E?oc=5",
-      "added": "2026-11-30"
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWjNULURQTnpKd21ENjRtbi1URzl5T3dqMHpYT1g2c2dpdVh6U2JteGN6WmpIVXBMYkxYdDQxSmFCWTZ3S2ljeDVnOTlTS1FubHo2akFpQ3hzbVpYVFdpdHJTdEhueTVnTlFNdGkzYWZSSjM4bWx6RTNnQTNJOV9yd0pDdGd3UQ?oc=5",
+      "added": "2026-12-01"
     },
     {
       "id": "gta-6s-best-missions-arent-even-on-the-map",
@@ -5743,14 +5967,54 @@
       "added": "2026-11-30"
     },
     {
-      "id": "gta-6-chapter-5-mission-list-and-finale-guide",
-      "title": "GTA 6 Chapter 5 Mission List And Finale Guide",
-      "body": "VICE provides a complete checklist of missions, completion times, and essential tasks to finish before the endgame.",
+      "id": "don-t-ignore-meditation-in-grand-theft-auto-vi-it-helps-you-shoo",
+      "title": "Don't Ignore Meditation In Grand Theft Auto VI It Helps You Shoot Better",
+      "body": "Game Informer shares a clever gameplay tip explaining how daily in-game meditation minigames directly improve weapon handling stats.",
       "cat": "tips",
       "status": "confirmed",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVG1NU3JXUVlEUjBjaVdHVmpTSWtyUkFPZmdla3pMdjhfZnpqR1pjdlp1QTBWbEhJRXM2dHRxYnVKRFZmeXVYWG5TVGhyazVSZjhiWnNxSGg0N1hoNVNOVTJVUnRoUHh5ZjA3eVFR?oc=5",
-      "added": "2026-11-29"
+      "source": "Game Informer",
+      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLU1vSEs2bWRMY3NBX1oxNkhtYlZ3aHFlWlYxRTV2Yms5MTlHNnFJUEh5ZmZZNTRFUmxMSHJvcDkzbmRPTzdUcVZmOXMyY0piemtNSFY0WU50dmtielBWaVlHbU9EdThsRll4TFJneDd4TTdrdHVxazNtT0JMWXd4RFdBUXhBZ3hhb25Pdm9oLUZiR3Q5dWV0Um5vWGE0SEJEckpqdnkwODJkS3dRRWMtOHM0a085OVptSzVN?oc=5",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "grand-theft-auto-vi-has-endless-things-to-do-which-is-driving-my",
+      "title": "Grand Theft Auto VI Has Endless Things To Do Which Is Driving My ADHD Up The Wall",
+      "body": "Game Informer details the overwhelming amount of side activities, mini-games, and emergent distractions packed into the map.",
+      "cat": "world",
+      "status": "reported",
+      "source": "Game Informer",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNQlloUThpaFEzOTh5SDNBbDEtSGtsdjQ4SFQ2Wl9sbVh0SjVWMkVncGttMTZybTNaUWFuLWZEVTZjYmdrQk9QTllIZ01sX2tCeENNNHQ0QlJMUlJmdnA3Qjd2amZub1BRdHFWU2VrN1ZERVJJenRnMm9mZjRkeHFQMUlsRzN1emNSanQ2VElXb2lRb2thMnFObjBPN01ieHg3TDhYaEk0bndVa1dhLTBqTDhqT08tLVJoYnVRTg?oc=5",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "gta-6-ultimate-guide-to-making-money-fast",
+      "title": "GTA 6 Ultimate Guide To Making Money Fast",
+      "body": "Red Bull outlines the most lucrative hustles and single-player money-making methods to fill your bank accounts.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "Red Bull",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xaXZJOEs3LURnMExfT1AtS2R4OG84VFpSU0ZhUTZ2YlIwM0M2Y1RnREVZWC11ZG9PYUh2bGxuTndEeF8tTjl0NUk2NVE5NUNQUGh5Q1pyU0o4LU44MmtBdXdQY1U5ZDlXNjRfOERDTXhRTUFpSDlTZlV6Y2E?oc=5",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "finding-famous-skate-spots-in-gta-6",
+      "title": "FINDING FAMOUS SKATE SPOTS IN GTA 6",
+      "body": "Jenkem Magazine tracks down the best virtual skate spots, ledges, and transition ramps hidden throughout the coastal metropolis.",
+      "cat": "eggs",
+      "status": "confirmed",
+      "source": "Jenkem Magazine",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVW85NmVWS251YVVfOVBETFJDV2hsTlRzMTZKNUpfU0oyWjd3WVB1OWdsNjNfNTA1dzZrT3ptME9RWURxeU8wdHNoNGJIQWRyeHU4ZWZ1bVgyY2NrVUx0Ml9BNTZfX2hqSXA1a2FuY0RteHhEeWNXUEZXRkRWMEdYdHRGX0c1ZHNhU1NGdkxzcTVvczlUeDBwNHJR?oc=5",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "sorry-gta-6-will-never-be-a-great-rpg",
+      "title": "Sorry GTA 6 Will Never Be a Great RPG",
+      "body": "Polygon examines why Rockstar's strictly authored narrative structure prevents the title from ever functioning as a true role-playing game.",
+      "cat": "world",
+      "status": "disputed",
+      "source": "Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE56WXV5MDA1R3JVdnFvWFFYVE5UbkNZUGtlQUZWVnVvZHFmYzl5WlhNNm5SblN5SGlvSnN0OUx2blV2Ymtxb1ZHTFEyMi1uclNrc1dtaTM4bzJxWHltSFNrMG5GSHR6eUE?oc=5",
+      "added": "2026-11-30"
     },
     {
       "id": "rockstar-rewrote-gta-6-vehicle-simulation",
@@ -5783,16 +6047,6 @@
       "added": "2026-11-29"
     },
     {
-      "id": "5-biggest-mistakes-to-avoid-in-gta-6",
-      "title": "5 Biggest Mistakes To Avoid In GTA 6",
-      "body": "SVG lists common pitfalls and costly rookie mistakes that players should avoid during their early hours in Vice City.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "SVG",
-      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TT1o4R29aTloxSmI4WS1kUHNpeXJtajZQX0FOZnNfcm5wZk5XN0h3dDRma0dTZWF4STIwdkFORnp1eG92V2paejdRTWxUWnJfQ3diVjVBX3pBalNrWEE?oc=5",
-      "added": "2026-11-29"
-    },
-    {
       "id": "5-best-gta-6-radio-stations-ranked",
       "title": "5 Best GTA 6 Radio Stations Ranked",
       "body": "SVG ranks the top musical lineups and talk show broadcasts available across the in-game radio dials.",
@@ -5800,6 +6054,36 @@
       "status": "confirmed",
       "source": "SVG",
       "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBDSVlNY0hoMHV3VWZ4LVZsZnZlczZheUZlSzVwN19ZdGRnVk5YdDRKUllaaldTS0pGZDE3MHlTQlBXWHo4ZEs1MXFFWDhlMTdDcGpCR2dDS0Ywb19IblA5Wmo2VG5VQ0NfUU9ydmZB?oc=5",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "grand-theft-auto-vi-the-album-hits-no-1-on-billboard-200",
+      "title": "Grand Theft Auto VI The Album Hits No 1 On Billboard 200",
+      "body": "Billboard reports that the official in-game soundtrack made history by claiming the top spot on the charts.",
+      "cat": "items",
+      "status": "confirmed",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnJ3TkdpY3V5QmVidDZyR0UyZFVWWFdSd0dKUGV3aWZTVTRxWm5nb3phLXZnZWNRT2hMSUhCWEg0NkN6MDVPME0tRUxMeGFiN0ZmU25HWDVkZG8tcUREUGVjeVNaQU9JMF8tT2Q0WkU0Q1V4QjR0MkdyOHJFNWR0MVlUZGR6M0JZZVJ6aW9LLXhzRDY0eWdsQVNoazFQNHJQa3lXdExtYllrZ3hrLU5qUGRrcw?oc=5",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "gta-6-chapter-5-mission-list-and-finale-guide",
+      "title": "GTA 6 Chapter 5 Mission List And Finale Guide",
+      "body": "VICE provides a complete checklist of missions, completion times, and essential tasks to finish before the endgame.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5wVG1NU3JXUVlEUjBjaVdHVmpTSWtyUkFPZmdla3pMdjhfZnpqR1pjdlp1QTBWbEhJRXM2dHRxYnVKRFZmeXVYWG5TVGhyazVSZjhiWnNxSGg0N1hoNVNOVTJVUnRoUHh5ZjA3eVFR?oc=5",
+      "added": "2026-11-29"
+    },
+    {
+      "id": "5-biggest-mistakes-to-avoid-in-gta-6",
+      "title": "5 Biggest Mistakes To Avoid In GTA 6",
+      "body": "SVG lists common pitfalls and costly rookie mistakes that players should avoid during their early hours in Vice City.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "SVG",
+      "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5TT1o4R29aTloxSmI4WS1kUHNpeXJtajZQX0FOZnNfcm5wZk5XN0h3dDRma0dTZWF4STIwdkFORnp1eG92V2paejdRTWxUWnJfQ3diVjVBX3pBalNrWEE?oc=5",
       "added": "2026-11-29"
     },
     {
@@ -5820,16 +6104,6 @@
       "status": "confirmed",
       "source": "VICE",
       "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9zSzBidGV1Wk41bFk4QjNpNWtpc0h1cUVXdVhrWnp1dkNwVk9INHJrUlFUZFhVb2JuelVGZ2xETms5a1JvNnJ2UmllY1lhYVY5UURidnJlOXN6Uk1VVDhHR3k2TXRQbTVBRFNabDU0SjRMdw?oc=5",
-      "added": "2026-11-29"
-    },
-    {
-      "id": "grand-theft-auto-vi-the-album-hits-no-1-on-billboard-200",
-      "title": "Grand Theft Auto VI The Album Hits No 1 On Billboard 200",
-      "body": "Billboard reports that the official in-game soundtrack made history by claiming the top spot on the charts.",
-      "cat": "items",
-      "status": "confirmed",
-      "source": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOZnJ3TkdpY3V5QmVidDZyR0UyZFVWWFdSd0dKUGV3aWZTVTRxWm5nb3phLXZnZWNRT2hMSUhCWEg0NkN6MDVPME0tRUxMeGFiN0ZmU25HWDVkZG8tcUREUGVjeVNaQU9JMF8tT2Q0WkU0Q1V4QjR0MkdyOHJFNWR0MVlUZGR6M0JZZVJ6aW9LLXhzRDY0eWdsQVNoazFQNHJQa3lXdExtYllrZ3hrLU5qUGRrcw?oc=5",
       "added": "2026-11-29"
     },
     {
@@ -6123,16 +6397,6 @@
       "added": "2026-11-26"
     },
     {
-      "id": "gta-6-reasons-to-go-back-to-jasons-house-after-chapter-1",
-      "title": "GTA 6 Reasons To Go Back To Jasons House After Chapter 1",
-      "body": "IGN uncovers hidden dialogue and subtle environmental details missed by players who rush past the early safehouse.",
-      "cat": "eggs",
-      "status": "confirmed",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0lURVpudjQ4S1JGT0I2azFZYmhpN0dBM1E2TmVQVElXS2haVTRUTkRLa1NIUklkUFBqSTc0QTJXcTVzZk8wQUE4SWZPQXpvcThteGdONDdibDE3YUMwRlFSeEx5UTZXMGZ2Q3A1N19VaXp5SW01ZE1iVUFFZndLTFVOazV1MlhWaldTbkVGS1dnbFJSY0VzWTllSQ?oc=5",
-      "added": "2026-11-25"
-    },
-    {
       "id": "gta-6-online-release-update-what-we-know-about-when-it-comes-out",
       "title": "'GTA 6' Online release update: What we know about when it comes out.",
       "body": "Latest GTA 6 coverage from Mashable.",
@@ -6150,6 +6414,16 @@
       "status": "reported",
       "source": "PCMag",
       "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzVfXzNodnc2Q0RxdGZxOVdKbEY4OVA1bm9BTEltX0hfZ1JmYklZNXpFRlhYSlBsdUpZSnZsLXYtaVdNaTcwM0plZm9WMldXYWZ6aFF6aUZrbmF0OWxtTWVUTmRPZ3pwcFRNUDRBdTFFZVJRUmFJZXkxRWhWTmZIbzg5YVZTREFzVzZ5bGF4eXRQYU1UYUs4V0Y4WmhxWWZBWktuYWZ2NA?oc=5",
+      "added": "2026-11-25"
+    },
+    {
+      "id": "gta-6-reasons-to-go-back-to-jasons-house-after-chapter-1",
+      "title": "GTA 6 Reasons To Go Back To Jasons House After Chapter 1",
+      "body": "IGN uncovers hidden dialogue and subtle environmental details missed by players who rush past the early safehouse.",
+      "cat": "eggs",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0lURVpudjQ4S1JGT0I2azFZYmhpN0dBM1E2TmVQVElXS2haVTRUTkRLa1NIUklkUFBqSTc0QTJXcTVzZk8wQUE4SWZPQXpvcThteGdONDdibDE3YUMwRlFSeEx5UTZXMGZ2Q3A1N19VaXp5SW01ZE1iVUFFZndLTFVOazV1MlhWaldTbkVGS1dnbFJSY0VzWTllSQ?oc=5",
       "added": "2026-11-25"
     },
     {
@@ -6291,6 +6565,16 @@
       "source": "The Atlantic",
       "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTFCVFhXbkxjSjRrdmk5Z0VkdWROQzdZUklFdjZzNzBmdDNsOXNFMDh3MzBZLUFiem1iaURSTUtvaFl0RThWNVY0SV9YekRVMGR5UGVDdU5WbU5zT2lYOElPR25MbHpqQmd5N0g5dzdTUzhfNnk2SmZzczhtazJKNzVzczU?oc=5",
       "added": "2026-11-25"
+    },
+    {
+      "id": "grand-theft-auto-vi-the-album-every-song-ranked",
+      "title": "Grand Theft Auto VI The Album Every Song Ranked",
+      "body": "Billboard ranks every single licensed track, original radio station banger, and underground club anthem featured in the soundtrack.",
+      "cat": "items",
+      "status": "reported",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0dMOEFXTlZ3czBHUlFocmNtMXZaaGVEX0dUa09YTFp0YUF4RHFnb1E4Zm0yX0l2OW1jZE03SVJZY2RaTUJOVkhDa2hQTk9PdWFEZmtUaEwxTGpfVnU0b3JjMURRbXFCWndTbzk2UlFMUURHNzRheWR3T25WZjBoRw?oc=5",
+      "added": "2026-11-24"
     },
     {
       "id": "unauthorized-gta-6-pc-port-shut-down-by-rockstar-games-parent-co",
@@ -6621,6 +6905,16 @@
       "source": "NPR",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE15QUwySXZWWWQ5RDRlVUp2QXMweHNGdjhsblVrbHkxdWZnZTEyUWRxUTB5SEE0QWNRR0pQU2xwckI3M3NiMWZJd3lOUkJiaWw1TW51b2l4VHplT3U5QkNkSzhXWDN0TkdnREUzSTR3RnNTenA1LUZ1LW5KdkRGQQ?oc=5",
       "added": "2026-11-24"
+    },
+    {
+      "id": "grand-theft-auto-vi-lives-up-to-its-hype-with-compelling-charact",
+      "title": "Grand Theft Auto VI lives up to its hype with compelling characters and spectacular action",
+      "body": "AP News highlights the emotional resonance of the central duo alongside the high-octane set pieces defining the campaign missions.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPclgzZzdTUURYSmdheC1iVEg4SkJTOUxYMDZoaGttRU9leTlENGs4RkMwLVk0UG9yOTA2b0VWd2U0b0l1UUJHOGJmTDRtMTF1ZmF5TU9hU2Q2S01vUU00eUszbWlaTDZET202OHBuWDctYkgxUjd4Y0Rxa2RUVkpFSXJ2NkVkWTl3bUZMYjdwZTZhbVNFZFBj?oc=5",
+      "added": "2026-11-23"
     },
     {
       "id": "how-to-unlock-the-best-ending-in-gta-6",
@@ -7023,97 +7317,101 @@
       "added": "2026-11-21"
     },
     {
-      "id": "when-is-gta-6-coming-to-pc-online-release-date-explained",
-      "title": "When Is GTA 6 Coming to PC? Online Release Date Explained",
-      "body": "Latest GTA 6 coverage from VICE.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE14OEtkT2NaVExKUEdXS0xUNHZwMFkzdGdPdzJuUDhTV3pYaEZSWm5Gdk9SVllPb1ZjcWE2SHd0RW82YUNyNWVuemJXTVlBa3BFMmZCTkM2VjdRdzRQZEl1NnplQ0dNemRBNEZIU0ZB?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "all-gta-6-guides-walkthroughs-best-tips-tricks",
-      "title": "All GTA 6 Guides, Walkthroughs, Best Tips & Tricks",
-      "body": "Latest GTA 6 coverage from Insider Gaming.",
-      "cat": "tips",
-      "status": "reported",
-      "source": "Insider Gaming",
-      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBoaF9JdVRKTFJDVkpkYlg1bGhpMjBfdW5LX0VrYXJ6Wmx6MGl4NFhXTThTRGZTT2RWSzd1LWZueWpwaXhPaW9CbF90WVJZZ0x5MmFBVzRodlZiWXd3RWwyUmROOA?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "take-twos-gta-vi-hits-nearly-4-billion-in-sales",
-      "title": "Take Twos GTA VI Hits Nearly 4 Billion in Sales",
-      "body": "WSJ confirms record-breaking launch day sales approaching four billion dollars for Take-Two Interactive.",
+      "id": "grand-theft-auto-vi-made-3-79-billion-in-a-single-day",
+      "title": "Grand Theft Auto VI Made $3.79 Billion in a Single Day",
+      "body": "The New York Times analyzes the unprecedented economic milestones achieved during the historic twenty-four hour launch window.",
       "cat": "launch",
       "status": "confirmed",
-      "source": "WSJ",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQ21QbUU2aE9uVUNabDBiZk5IbnZxeGhTTnhaV0duNU8wWmxEVmlHbU9iN0I1TVdMX3R6OERSazRXY05xT1V3bTRXaHFhM0puRjZYVUZseHZpVzg3UUlnODhpSGM4QTB4eG9NWno0WmZIMFVEMWdrN0VuQWxtb1VzYTRoa25DTFFZTm9DQ1JXLWxGZFFLaHdONU8yazhXbmtzUV85MzBDei1nNFdnNlMwWXZuWUNFbVNiaEE?oc=5",
+      "source": "The New York Times",
+      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQQXNYd3RqZTAwMjhVQ1VGQ2c1ZWpvdHktSlQza05md3N2VGVXSklEQ0xnMndaeEE3MVctMm1ocEotdG9NbEYyZG9YcVJBWW5ONzRnVjNDaXdqaDhianl6OVNVNEFWMWdwQWM5dGlDRlhpci1wY0pLWklFRjFGMFg4VzVlMG0?oc=5",
       "added": "2026-11-20"
     },
     {
-      "id": "the-best-early-game-gta-6-vehicle-isn-t-hidden-or-expensive",
-      "title": "The Best Early-Game ‘GTA 6’ Vehicle Isn’t Hidden Or Expensive",
-      "body": "",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPRFhIb280MnFBTmhlZzJWbUdqdTJSSm1iU0VVa0I3V0RwTlQ5bXlLbS0yMTFvck1kMGdIN2V1TFZvazdrZzE3VktSNHNBd1JPUTJ6cWtteXNEVEt6eTRZZGJDWDdJeFJ4ajFHOE1FQVN4TUFGdUlpVHZwYWFqVmM4Z2l3SG8ycXBhZHoySlNja0FnOEJ5a1lBZ3l6YjY2T1pwb0lhRXE2b0xKNTZPS0E?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "gta-6-is-introducing-a-new-kind-of-mission-being-a-good-partner",
-      "title": "‘GTA 6’ is introducing a new kind of mission: being a good partner",
-      "body": "",
-      "cat": "world",
-      "status": "reported",
-      "source": "The 19th News",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQRUtYcUV3YXJHYWJONlltQnpjUnVPTDgyNWFoRXY1Y3lvRVpaem1EQzRYNVE4WFFvWm0zZ2xtYWE0RVNYOFJTaVNhRExzQUtDb09JdFNJSTRwbUs1NVBva1kzc0FWbDZIcVExM2RzX1c2OW9yZEwyanlvUk8wX3h1V3pn?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "why-gta-vi-is-a-massive-entertainment-release",
-      "title": "Why GTA VI Is a Massive Entertainment Release",
-      "body": "MPR News discusses the historical scale and cultural significance of the new blockbuster release.",
-      "cat": "world",
-      "status": "reported",
-      "source": "MPR News",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOZkxEeV9OR1oyNTlKU201SDVvVGVuS2trUGVOWFBmVnk0ME14TGh2bkM0VHpFelRVMHBlMEVkdnBaSEdsWU9Kc0tIYVBmNzlDRWxFZ29vbUppeV9BT3FuSktrdEZ5eVk4Z2ZBNUlMZFlfenhSS1pVTXVWRGltdnl1T2ZlaTVKSEZ1NHFMUmZUa2pXSWZ4empYc0lrd1VXSk0?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "ive-only-sold-five-copies-of-gta-6-says-shop-owner",
-      "title": "Ive only sold five copies of GTA 6 says shop owner",
-      "body": "BBC reports on a quirky local independent retailer noticing a shift toward digital downloads on launch week.",
+      "id": "gta-6-breaks-entertainment-box-office-records-with-3-79b-in-1st-",
+      "title": "GTA 6 breaks entertainment box office records with 3.79B in 1st-day sales",
+      "body": "ABC News reports on the shattering of entertainment revenue records as millions of eager fans purchase the new open world epic.",
       "cat": "launch",
-      "status": "reported",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBRYXVUZmpPVHlzZHI1RkREalpQcHdmQzVOVGQ3dHZ6c0FNUU5VR3VrQlp2RnFGc2VYUjk0RGVfUjgxUDJ2MGNJMmdRYmx0cTZIRTdXSzRzZFlYelk?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "i-played-over-15-hours-in-gta-6-here-s-what-you-need-to-do-first",
-      "title": "I Played Over 15 Hours In GTA 6",
-      "body": "Latest GTA 6 coverage from BGR.",
-      "cat": "world",
-      "status": "reported",
-      "source": "BGR",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EWU5FaC1VWUpTS0g2T29aVkI3NjhmcE03dDZjMEZPN3oyZi15Q0dkN21kY3JFakVaa1hLNmc5cXhZeWJIX2lKMVl6RnJvMUpjZjAteU4tUjI5SHEwaUtWWm1kWl9ITHN6b2syWQ?oc=5",
-      "added": "2026-11-20"
-    },
-    {
-      "id": "a-visual-tour-of-grand-theft-auto-vi-s-stunningly-realized-miami",
-      "title": "A visual tour of ‘Grand Theft Auto VI’s’ stunningly realized Miami",
-      "body": "Latest GTA 6 coverage from The Washington Post.",
-      "cat": "world",
-      "status": "reported",
-      "source": "The Washington Post",
-      "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNeGhKV0xIVE1UajJRRnVTSjdsSS1Od0M1UU9DSWc1VzJ6OTFDWWlfZDkxRWtUTkU3eTBIWW5yWTJnaDFKQUw0NHZDa3RoRlluZXJibXBhVDR3U1N6YUY3RFJPMVZBb0JvZkx0ZDBqT0JORG9EQVh5cnF1ZUluS2tkc0w0eTJXd1ktdm84OHFTS1cyMTJzYTlNTlh3SVhzeFV6T0VvTGNXMDE4WmQ0Y2JZUE5kQWRzTG5zTkNB?oc=5",
+      "status": "confirmed",
+      "source": "ABC News - Breaking News, Latest News and Videos",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPb3dteGpmRWNZZnNsRmNERTdfSS14bnFQcENkakNaRlNxY3h0STZoUkhmTW9kUmg1S0lHcTVnX1J4ZDRMQ21qcDctbVdzSmFDc2JrUHIyWXd2TEdJU0xWWU1UaFhlSDVxeHlzdC0tMGEwLTV3SWtYU0xfVGZqb0lPejQ4b0hwYjVvWGx3LVdSdVlNNGMwLUtnR0haRW1HdjjSAaQBQVVfeXFMTlVoT1M1YnFNYkl3eUViVnJFN0JSNEJRTWNoSVgwYkFJU3dzUjk2MVNXVDQ4MVFMWXN5dFVSRlBLR242d0xHNWRMTXV6bkFOdHFkUm9RRmdDLVB5c2hrT19NMUpxMl9XTTdid1BJTm5YeHdSNnJwc0xWY182U2VCdGtfVW5rQ003em84bHpyMGhpclNuLVlrUkMzc3hPeHhVRW9tcmQ?oc=5",
       "added": "2026-11-20"
     }
   ],
   "posts": [
+    {
+      "slug": "gta-6-launch-briefing-records-physics-and-tips",
+      "title": "GTA 6 Launches With Record Breaking Sales And Fresh Gameplay Mechanics",
+      "dek": "Explore the massive financial milestones and crucial new mechanics shaping the opening week of Rockstar's latest open-world masterpiece.",
+      "author": "Beat Six Staff",
+      "published": "2026-12-01",
+      "updated": "2026-12-01",
+      "tags": [
+        "GTA 6",
+        "Launch",
+        "Guides"
+      ],
+      "sections": [
+        {
+          "h": "Record Breaking Financial Success",
+          "p": [
+            "Grand Theft Auto VI has officially arrived on current generation consoles and immediately shattered historical entertainment industry benchmarks. Variety reports that the blockbuster release pulled in a staggering 3.79 billion dollars in first day sales alone.",
+            "Early financial projections from Complex indicate that momentum is not slowing down either. Analysts predict the massive open-world epic could reach upwards of 4.7 billion dollars in total revenue during its explosive first week on the market."
+          ]
+        },
+        {
+          "h": "Overhauled Driving And Hidden World Activities",
+          "p": [
+            "Players diving into the sprawling map will notice an immediate shift in how vehicles handle. PC Gamer details how Rockstar completely rewrote the vehicle simulation and physics engines making flying planes and driving cars significantly more challenging than in previous entries.",
+            "Beyond the main storyline players are finding a dizzying amount of side distractions. ScreenRant highlights that some of the best missions are entirely hidden off the beaten path while Jenkem Magazine has even tracked down secret skate spots and transition ramps across the coastal metropolis."
+          ]
+        },
+        {
+          "h": "Essential Tips For Maximizing Your Playthrough",
+          "p": [
+            "Surviving the overwhelming open world requires knowing the right routines. Game Informer shares a crucial gameplay tip noting that taking time for daily in-game meditation minigames directly improves your character weapon handling stats for future firefights.",
+            "If you are looking to build up your digital wealth quickly Red Bull has outlined the most lucrative single player money making methods. Mastering these early hustles will keep your bank accounts full as you explore every corner of the map."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTA 6 Hits Massive $3.79 Billion in First-Day Sales",
+          "publisher": "Variety",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPWjNULURQTnpKd21ENjRtbi1URzl5T3dqMHpYT1g2c2dpdVh6U2JteGN6WmpIVXBMYkxYdDQxSmFCWTZ3S2ljeDVnOTlTS1FubHo2akFpQ3hzbVpYVFdpdHJTdEhueTVnTlFNdGkzYWZSSjM4bWx6RTNnQTNJOV9yd0pDdGd3UQ?oc=5",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "GTA 6s Best Missions Arent Even On The Map",
+          "publisher": "ScreenRant",
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xVVU2S0lackN1c0xZNzZuMk91Y1hJR0t6WXFTYXZFRVloV3B6SEZpTlVUbTRMQjktTFgtR3RmaDZkQ1ZkSzZyRVh0SDQ5Tmh0dUdrZHhieUFRLVhIRzA5UjRldHBiSnY0T2Z1aUlvYWhueGFZNThj?oc=5",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Don't Ignore Meditation In Grand Theft Auto VI It Helps You Shoot Better",
+          "publisher": "Game Informer",
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPLU1vSEs2bWRMY3NBX1oxNkhtYlZ3aHFlWlYxRTV2Yms5MTlHNnFJUEh5ZmZZNTRFUmxMSHJvcDkzbmRPTzdUcVZmOXMyY0piemtNSFY0WU50dmtielBWaVlHbU9EdThsRll4TFJneDd4TTdrdHVxazNtT0JMWXd4RFdBUXhBZ3hhb25Pdm9oLUZiR3Q5dWV0Um5vWGE0SEJEckpqdnkwODJkS3dRRWMtOHM0a085OVptSzVN?oc=5",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "GTA 6 Ultimate Guide To Making Money Fast",
+          "publisher": "Red Bull",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5xaXZJOEs3LURnMExfT1AtS2R4OG84VFpSU0ZhUTZ2YlIwM0M2Y1RnREVZWC11ZG9PYUh2bGxuTndEeF8tTjl0NUk2NVE5NUNQUGh5Q1pyU0o4LU44MmtBdXdQY1U5ZDlXNjRfOERDTXhRTUFpSDlTZlV6Y2E?oc=5",
+          "date": "2026-11-30"
+        },
+        {
+          "title": "Rockstar Rewrote GTA 6 Vehicle Simulation",
+          "publisher": "PC Gamer",
+          "url": "https://news.google.com/rss/articles/CBMi6gFBVV95cUxNeGZPZnp0SjdWbF9yYXhaV0FyNEdnVHdwaGJ0aTdsTXAzaVlNa2hRRk5JN1I2dS03WUZBWHVXeUdackZab1BBN2Y1OFBOMmM2RTZfY0Y5bnlSZGNyV1plYW85dzVrbGR3VmRFVHotTXBWRGV5N1IxRi1kMXJvckR4NUNMdHBybENIMm44Qi1BOEFqdUdod2p4T0VZZk10ZmRyeExUeXdaUllHcHJDN3RPM1owZzgzVk9seG5uWngxY195WDU1OUhld3V6eExoX0FwVVRtUjlZN3BiYjl3SkZaR1FST0tRSEVCSUE?oc=5",
+          "date": "2026-11-29"
+        },
+        {
+          "title": "Grand Theft Auto VI Now Available",
+          "publisher": "Rockstar Games",
+          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOWdwZ19FWUxxVGJyMl9peEJpcWRaY3hMcHFDbXE3UzlNMzRhZUthNGY1dmkyOXJ3cndhQnl6dlk0bnpaMzlSNG94RFdscU94RVJzejcweXhmNlRjTjJoY04yQkVNalQwaW1UOVZRSi12b2t5T2pqc2J3cGpQNC1vUFozM3dzSWJVVDJ3UWFGLXE2RlE3MFVZR2FtOA?oc=5",
+          "date": "2026-11-29"
+        }
+      ]
+    },
     {
       "slug": "gta-6-launch-week-briefing-money-physics-missions",
       "title": "GTA 6 Launch Week Briefing Mastering Vice City",
@@ -7688,6 +7986,10 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-01",
+      "text": "Daily refresh: +35 news stories, +5 GTA 6 Meta items & +13 critic rankings, +1 car/weapon thumbnails, +3 guides, +2 Discover lists, 1 cited article."
+    },
+    {
       "date": "2026-11-30",
       "text": "Daily refresh: +31 news stories, +9 GTA 6 Meta items & +9 critic rankings, +5 car/weapon thumbnails, +3 guides, +1 Discover lists, 1 cited article."
     },
@@ -7745,6 +8047,111 @@
     }
   ],
   "guides": [
+    {
+      "id": "how-to-spot-hidden-details-in-gta-6-screenshots-and-media",
+      "title": "How to Spot Hidden Details in GTA 6 Screenshots and Media",
+      "summary": "Rockstar's official screenshots and media reveals for Grand Theft Auto VI are packed with hidden hints and environmental storytelling. Use these techniques to uncover every secret detail yourself.",
+      "tags": [
+        "Easter Eggs",
+        "Secrets",
+        "Screenshots"
+      ],
+      "steps": [
+        "Examine high-resolution versions of official GTA 6 screenshots and trailers frame by frame.",
+        "Look closely at storefront signs, billboards, and background text for subtle lore references and developer hints.",
+        "Identify recurring character models, unique vehicle placements, and environmental anomalies.",
+        "Compare media drops against map landmarks in Leonida to map out potential exploration zones before launch."
+      ],
+      "sources": [
+        {
+          "title": "Every Single Detail & Teaser You Missed in the 63 New GTA 6 Screenshots",
+          "publisher": "TGG",
+          "url": "https://www.youtube.com/watch?v=w2qeAZY_T5k",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "100+ Tiny Details You Missed in the GTA 6 Netflix Gameplay Reveal",
+          "publisher": "TmarTn2",
+          "url": "https://www.youtube.com/watch?v=686orpuMkcA",
+          "date": "2026-12-01"
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "how-to-analyze-and-improve-your-criminal-profile-in-gta-6",
+      "title": "How to Analyze and Improve Your Criminal Profile in GTA 6",
+      "summary": "Grand Theft Auto VI replaces traditional honor systems with a detailed criminal profile tracking your actions and relationships. Follow this guide to manage your standing and criminal reputation effectively.",
+      "tags": [
+        "Criminal Profile",
+        "Relationships",
+        "Gameplay Mechanics"
+      ],
+      "steps": [
+        "Access your character's criminal profile via the in-game menu to review your current status and recorded offenses.",
+        "Monitor how specific illegal activities and missions shift your standing with law enforcement and factions.",
+        "Build key relationships with contacts across Leonida to unlock unique narrative paths and opportunities.",
+        "Adapt your criminal strategy to maintain a low profile or lean into notoriety depending on your playstyle goals."
+      ],
+      "sources": [
+        {
+          "title": "GTA 6: Every New Gameplay Feature & Mechanic YOU MISSED",
+          "publisher": "TGG",
+          "url": "https://www.youtube.com/watch?v=4Z_4yqWGRjQ",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "I Saw 3 Hours of GTA 6 at Rockstar North",
+          "publisher": "TGG",
+          "url": "https://www.youtube.com/watch?v=Mfx1B_LBSV0",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "GTA 6 | Everything You NEED To Know [Final Preview]",
+          "publisher": "PlayStationGrenade",
+          "url": "https://www.youtube.com/watch?v=583qBW34DsE",
+          "date": "2026-12-01"
+        }
+      ],
+      "updated": "2026-12-01"
+    },
+    {
+      "id": "how-to-adapt-to-new-car-physics-and-mechanics-in-gta-6",
+      "title": "How to Adapt to New Car Physics and Mechanics in GTA 6",
+      "summary": "Vehicles in Grand Theft Auto VI operate under entirely new physics systems compared to previous titles. Learn how to adjust your driving habits to master these fresh mechanics across Leonida.",
+      "tags": [
+        "Vehicles",
+        "Driving Mechanics",
+        "Gameplay"
+      ],
+      "steps": [
+        "Examine the core differences in vehicle weight distribution and handling by testing cars at low speeds.",
+        "Practice cornering and braking maneuvers, noting how momentum affects turns differently than in past games.",
+        "Pay attention to engine audio and telemetry cues to optimize gear shifting and acceleration.",
+        "Test various vehicle classes across different road surfaces in Leonida to understand traction limits."
+      ],
+      "sources": [
+        {
+          "title": "GTA 6: CARS Are DIFFERENT Now (You NEED To KNOW This)",
+          "publisher": "HarmNone and HarmNoneLIVE",
+          "url": "https://www.youtube.com/watch?v=iFghGpn-Dow",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "Top 10 GTA 6 Cars, Ranked: Fastest, Rarest, Craziest",
+          "publisher": "Ranking Everything",
+          "url": "https://www.youtube.com/watch?v=av2-h8VKZZA",
+          "date": "2026-12-01"
+        },
+        {
+          "title": "GTA 6: Vehicles Work Differently Now | Exclusive Deep Dive",
+          "publisher": "TGG",
+          "url": "https://www.youtube.com/watch?v=5PEKC28azRU",
+          "date": "2026-12-01"
+        }
+      ],
+      "updated": "2026-12-01"
+    },
     {
       "id": "how-to-uncover-hidden-details-and-easter-eggs-in-gta-6-trailers-",
       "title": "How to Uncover Hidden Details and Easter Eggs in GTA 6 Trailers and Gameplay",
@@ -8363,6 +8770,126 @@
     }
   ],
   "lists": [
+    {
+      "id": "best-mid-game-muscle-cars-ranked-gta-6",
+      "title": "Best Mid-Game Muscle Cars Ranked in GTA 6",
+      "dek": "Discover the top performing muscle vehicles for straight line speed and aggressive street driving in GTA 6.",
+      "kind": "ranked",
+      "stage": "Vehicles",
+      "updated": "2026-12-01",
+      "entries": [
+        {
+          "title": "Vapid Dominator GT",
+          "body": "A roaring American classic that delivers immense horsepower and reliable drift handling around tight corners.",
+          "where": "Luxury auto dealerships",
+          "ref": "cars/vapid-dominator-gt",
+          "source": {
+            "name": "Ranking Everything",
+            "url": "https://www.youtube.com/watch?v=av2-h8VKZZA"
+          }
+        },
+        {
+          "title": "Declasse Vigero ZX",
+          "body": "Boasts explosive acceleration off the line making it a dominant choice for sudden street getaways.",
+          "where": "Southern San Andreas Autos",
+          "ref": "cars/declasse-vigero-zx",
+          "source": {
+            "name": "TGG",
+            "url": "https://www.youtube.com/watch?v=5PEKC28azRU"
+          }
+        },
+        {
+          "title": "Imponte Ruiner ZZ-8",
+          "body": "Features heavy vintage styling paired with modernized engine tuning for sustained top speed runs.",
+          "where": "Specialist car shows",
+          "ref": "cars/imponte-ruiner-zz-8",
+          "source": {
+            "name": "TGG",
+            "url": "https://www.youtube.com/watch?v=w2qeAZY_T5k"
+          }
+        },
+        {
+          "title": "BF Weevil Custom",
+          "body": "A surprisingly agile custom build that handles rough terrain and urban alleyways with ease.",
+          "where": "Custom mechanics",
+          "ref": "cars/bf-weevil-custom",
+          "source": {
+            "name": "KhrazeGaming",
+            "url": "https://www.youtube.com/watch?v=XSuYYbxVGfI"
+          }
+        }
+      ]
+    },
+    {
+      "id": "stealth-infiltration-gear-checklist-gta-6",
+      "title": "Stealth Infiltration Gear Checklist for GTA 6",
+      "dek": "Equip yourself with the essential tools needed for quiet operations and secured area breaches in GTA 6.",
+      "kind": "checklist",
+      "stage": "Exploration",
+      "updated": "2026-12-01",
+      "entries": [
+        {
+          "title": "RF Key Cloner",
+          "body": "Bring this device to bypass secure electronic entry points without raising immediate alarms.",
+          "where": "Black market contacts",
+          "ref": "gear/rf-key-cloner",
+          "source": {
+            "name": "TGG",
+            "url": "https://www.youtube.com/watch?v=4Z_4yqWGRjQ"
+          }
+        },
+        {
+          "title": "Rifle and Pistol Suppressor",
+          "body": "Attach silencers to your primary firearms to ensure your shots remain unheard by nearby guards.",
+          "where": "Gun shops",
+          "ref": "gear/rifle-pistol-suppressor",
+          "source": {
+            "name": "TheGigaDad",
+            "url": "https://www.youtube.com/watch?v=avVECaWDoSQ"
+          }
+        },
+        {
+          "title": "Heavy Body Armor",
+          "body": "Equip reinforced protection plates to absorb heavy incoming fire if your cover gets blown.",
+          "where": "Ammu-Nation",
+          "ref": "gear/heavy-body-armor",
+          "source": {
+            "name": "PlayStationGrenade",
+            "url": "https://www.youtube.com/watch?v=583qBW34DsE"
+          }
+        },
+        {
+          "title": "Slim Jim Lock Tool",
+          "body": "Use this mechanical entry tool to quietly gain access to parked civilian vehicles without smashing glass.",
+          "where": "Hardware vendors",
+          "ref": "gear/slim-jim-lock-tool",
+          "source": {
+            "name": "TmarTn2",
+            "url": "https://www.youtube.com/watch?v=686orpuMkcA"
+          }
+        },
+        {
+          "title": "Electric Snap Gun",
+          "body": "Pop standard door locks instantly with this electronic bypass tool during tight timing windows.",
+          "where": "Tech black market",
+          "ref": "gear/electric-snap-gun",
+          "source": {
+            "name": "gameranx",
+            "url": "https://www.youtube.com/watch?v=HQA7fxZ-_r0"
+          }
+        },
+        {
+          "title": "Car Tracker Disabler",
+          "body": "Install this hardware mod to prevent police or owners from tracking boosted vehicles across Vice City.",
+          "where": "Midnight garages",
+          "ref": "gear/car-tracker-disabler",
+          "source": {
+            "name": "HarmNone and HarmNoneLIVE",
+            "url": "https://www.youtube.com/watch?v=iFghGpn-Dow"
+          }
+        }
+      ]
+    },
     {
       "id": "early-game-weapons-checklist-gta-6",
       "title": "Early Game Weapons Checklist for GTA 6",
