@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-05",
+    "updated": "2026-12-06",
     "newsSynced": "2026-11-22",
     "patch": "Patch 1.02 (Launch Week)",
     "summary": "Live rankings compiled from creator testing and guide site aggregation.",
@@ -578,6 +578,13 @@
             "rank": 2,
             "quote": "Bravado Banshee 900R handles high speed chases effortlessly.",
             "url": "https://www.youtube.com/watch?v=iFghGpn-Dow"
+          },
+          {
+            "source": "Ranking Everything",
+            "kind": "youtube",
+            "rank": 2,
+            "quote": "Incredible straight-line acceleration and classic widebody styling make the Banshee a top-tier choice.",
+            "url": "https://www.youtube.com/watch?v=av2-h8VKZZA"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/8/8b/Banshee900R-GTAOee-FrontQuarter.png/revision/latest/scale-to-width-down/320?cb=20251024130453"
@@ -914,6 +921,13 @@
             "rank": 7,
             "quote": "How to register a car in GTA 6: personal vehicles, Pay 'N' Spray, and trackers explained.",
             "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9yUHFLRFJvckZvWm10Y2VNeGlfSjlKc1NvMzRDX1B2LVB5SUJjVmg3VU9aTl8tNE9zRXQ0Q2Q0NURKamc5LVNIa3E4VzZSajJ1RlMwS2J2dGVDeVFEc3h0cGh0b3E4NVVhYlh4Ng?oc=5"
+          },
+          {
+            "source": "PC Gamer",
+            "kind": "web",
+            "rank": 5,
+            "quote": "The Baller lineup remains a high-end luxury SUV staple across Leonida with solid durability and traction.",
+            "url": "https://www.pcgamer.com/games/grand-theft-auto/gta-6-gallivanter-baller-std-location/"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/1/1a/BallerST-GTAOe-front.png/revision/latest/scale-to-width-down/320?cb=20211223020016"
@@ -2432,6 +2446,13 @@
             "quote": "Punishing reload if you miss, but unbeatable stopping power.",
             "url": "https://kotaku.com/grand-theft-auto-6-the-kotaku-review-2000757842",
             "rank": 4
+          },
+          {
+            "source": "Whiter | MMO: Streams & Stories",
+            "kind": "youtube",
+            "rank": 2,
+            "quote": "The S tier revolver in GTA 6 costs $3000 at Ammu-Nation, and there is a free gold copy in a marsh shack.",
+            "url": "https://www.youtube.com/watch?v=Z3XMnmhj7xY"
           }
         ],
         "sample": false,
@@ -2527,6 +2548,13 @@
             "rank": 1,
             "quote": "Nothing rivals the Heavy Sniper for long-distance elimination in GTA 6.",
             "url": "https://www.youtube.com/watch?v=XSuYYbxVGfI"
+          },
+          {
+            "source": "AcezProduction",
+            "kind": "youtube",
+            "rank": 1,
+            "quote": "Unrivaled long-distance stopping power that drops targets instantly across Leonida open landscapes.",
+            "url": "https://www.youtube.com/watch?v=V81P61mE4CQ"
           }
         ],
         "sample": false,
@@ -2715,6 +2743,13 @@
             "rank": 2,
             "quote": "Its semi-automatic fire rate clears interior rooms instantly, dominating close-quarters skirmishes across Leonida.",
             "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBKT05iU2w0YWV1MTJZU1cxUkRLMVJsODA2QzhBRDFuR1h1dlNVYW1MbFNaMXMwUFVvUTE3OEhXcGhCNFhJaF9ycHVDc01COWdvdUpXQzlaZENvTXYtLWQ2Y2F3dUpwaFN6NE1uSVJOUHNGaUdkVDZseXNGc3YtZw?oc=5"
+          },
+          {
+            "source": "Vexies",
+            "kind": "youtube",
+            "rank": 2,
+            "quote": "An absolute powerhouse shotgun in close quarters with rapid semi-automatic fire that clears rooms effortlessly.",
+            "url": "https://www.youtube.com/watch?v=WH8IfSdpB0w"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/2/2e/CombatShotgun-GTAOee.png/revision/latest/scale-to-width-down/320?cb=20250619221556"
@@ -3997,6 +4032,13 @@
             "rank": 1,
             "quote": "The Heavy Machine Gun shreds vehicles and crowds with unmatched sustained firepower in prolonged shootouts.",
             "url": "https://www.youtube.com/watch?v=qQIMMMYZVTw"
+          },
+          {
+            "source": "LunarGaming",
+            "kind": "youtube",
+            "rank": 1,
+            "quote": "Easily the highest sustained firepower in the game, tearing through vehicles and armored targets without reloading.",
+            "url": "https://www.youtube.com/watch?v=Jza3XbSmJIw"
           }
         ]
       },
@@ -4545,6 +4587,13 @@
             "rank": 1,
             "quote": "The cartel heist perfect run is the ultimate payout in GTA 6.",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFA1WGtpRHpxT2dyc29FN09Xcm1nTW53SVhXZmlHYnNCX2V4ZXRQTGdod08zRnRhcU94VUFZazNoVEZUVWNUcFFvVDduQ2VNSjVyTEE3ZGVR?oc=5"
+          },
+          {
+            "source": "Eurogamer",
+            "kind": "web",
+            "rank": 1,
+            "quote": "The Cartel Heist requires thorough setup to crack the vault, yielding massive cash rewards during Chapter 3.",
+            "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate"
           }
         ]
       },
@@ -4932,6 +4981,13 @@
             "rank": 3,
             "quote": "Best Way To Get Money in Chapter 3 Guide - $100,000+ in 1 Sitting! 6 EASY Cars Sell To Randy",
             "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBLMzdqOVowVE0ybjJCM0dXNkxvZXc0MHVPWDQ1b0FqQWYwbXc4ZFdWNVJ1OHdKQ0hjbkhLTWwzMGhtYjNpZzIwbk95VE9LdG82LWYxUWJB?oc=5"
+          },
+          {
+            "source": "Tony StrongStyle",
+            "kind": "youtube",
+            "rank": 3,
+            "quote": "Delivering Randy's target wish list vehicles nets over $100,000 in one sitting during early Chapter 3.",
+            "url": "https://www.youtube.com/watch?v=E4PWQZz4LPU"
           }
         ]
       },
@@ -5221,6 +5277,13 @@
             "rank": 2,
             "quote": "The key cloner is undeniably the most important tool for vehicle theft in GTA 6.",
             "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE5yV3F1WEM3ZFRtNFI4d2Q2cER1ajM1UW1pTUJjd0xQNUl2V2xUcmdHalloQlhTRElTOGJaejB1aUc3cGFmdlVVMlF1eHVNc1FSbVhhZWVuaUdmZ0s5UEdoblJ3dVhDYkM4amRmMWxEMDFXMU5CV0E?oc=5"
+          },
+          {
+            "source": "Zancudo",
+            "kind": "youtube",
+            "rank": 1,
+            "quote": "Easily one of the absolute best tools you need to grab early on to steal luxury rides without hassle.",
+            "url": "https://www.youtube.com/watch?v=9TR2lqzQ8Gg"
           }
         ],
         "sample": false,
@@ -5417,6 +5480,13 @@
             "rank": 6,
             "quote": "Building baseline stamina sprint meter makes escaping foot chases much smoother.",
             "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE9EWU5FaC1VWUpTS0g2T29aVkI3NjhmcE03dDZjMEZPN3oyZi15Q0dkN21kY3JFakVaa1hLNmc5cXhZeWJIX2lKMVl6RnJvMUpjZjAteU4tUjI5SHEwaUtWWm1kWl9ITHN6b2syWQ?oc=5"
+          },
+          {
+            "source": "VGC",
+            "kind": "web",
+            "rank": 5,
+            "quote": "Building up raw endurance early on makes sprinting across Vice City far less punishing.",
+            "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/"
           }
         ],
         "sample": false,
@@ -5678,6 +5748,13 @@
             "rank": 3,
             "quote": "The cutting torch lets you slip through locked rear gates without triggering loud structural alarms.",
             "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOTkdtXzZsV0F5LXNhbzhLNDkzSmtjOEplVjdVUjlRbi1aRGYwTy0teTBnay1CaUs3YmxFQS1TTkt1LWluSFhqWF9zSzRPUjZKUnBkR0E5c1BWdnFYOGN3dnNzSmJnZzA1SVRQQUtydzQ5SG1vTVN3Z2tmanRGTUV5WnlR?oc=5"
+          },
+          {
+            "source": "Eurogamer",
+            "kind": "web",
+            "rank": 3,
+            "quote": "Vital heist prep equipment for quietly opening secure storage units and bank perimeter grates.",
+            "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate"
           }
         ]
       },
@@ -6366,6 +6443,90 @@
             "url": "https://www.youtube.com/watch?v=8xUEwCgqFMs"
           }
         ]
+      },
+      {
+        "id": "safe-cracking-stethoscope-kit",
+        "name": "Safe Cracking Stethoscope Kit",
+        "type": "Heist Tool",
+        "blurb": "Acoustic diagnostic tool used to identify tumbler clicks and crack mechanical safe combinations during bank and cartel heists.",
+        "get": "Acquired during The Cartel Heist prep mission Safe Word.",
+        "image": "",
+        "facts": {
+          "Effect": "Unlocks dial safe cracking minigames",
+          "Unlock": "Safe Word Heist Prep"
+        },
+        "ranks": [
+          {
+            "source": "Eurogamer",
+            "kind": "web",
+            "rank": 2,
+            "quote": "Crucial for cracking mechanical dials cleanly before security timers activate.",
+            "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate"
+          }
+        ]
+      },
+      {
+        "id": "no-flushers-stamina-booster",
+        "name": "No Flushers Stamina Booster",
+        "type": "Character Upgrade",
+        "blurb": "Permanent character stamina increase earned by completing Dr Merle's bizarre sewage plant conspiracy questline in Leonida.",
+        "get": "Complete The Final Flush Strangers & Freaks mission.",
+        "image": "",
+        "facts": {
+          "Effect": "Permanent +20% Max Stamina",
+          "Unlock": "The Final Flush Side Quest"
+        },
+        "ranks": [
+          {
+            "source": "VGC",
+            "kind": "web",
+            "rank": 3,
+            "quote": "Infiltrate the sewage treatment plant and complete the mission to claim the permanent stamina upgrade.",
+            "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/"
+          }
+        ]
+      },
+      {
+        "id": "tactical-muzzle-brake",
+        "name": "Tactical Muzzle Brake",
+        "type": "Weapon Attachment",
+        "blurb": "Rifle barrel attachment designed to redirect propellant gases, substantially minimizing vertical muzzle climb.",
+        "get": "Purchased at Vice City Ammu-Nation gunsmith benches.",
+        "image": "",
+        "facts": {
+          "Effect": "-25% Vertical Recoil",
+          "Unlock": "Ammu-Nation Gunsmith"
+        },
+        "ranks": [
+          {
+            "source": "Arekkz Gaming",
+            "kind": "youtube",
+            "rank": 5,
+            "quote": "Significantly curbs vertical muzzle rise during sustained automatic fire in tight firefights.",
+            "url": "https://www.youtube.com/watch?v=8xUEwCgqFMs"
+          }
+        ]
+      },
+      {
+        "id": "tactical-4x-combat-scope",
+        "name": "Tactical 4x Combat Scope",
+        "type": "Weapon Optic",
+        "blurb": "Medium-range magnified optic offering crisp reticle visibility and precision target acquisition for assault rifles.",
+        "get": "Purchased at Vice City Ammu-Nation gunsmith benches.",
+        "image": "",
+        "facts": {
+          "Effect": "4x Magnification & Clear Reticle",
+          "Unlock": "Ammu-Nation Gunsmith"
+        },
+        "ranks": [
+          {
+            "source": "Arekkz Gaming",
+            "kind": "youtube",
+            "rank": 8,
+            "quote": "Provides solid mid-range magnification for rifles, though ads speed takes a minor hit in close quarters.",
+            "url": "https://www.youtube.com/watch?v=5ap9-onXybw"
+          }
+        ]
       }
     ]
   },
@@ -6378,7 +6539,107 @@
       "status": "confirmed",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBzZHRXTHlILW9razBUY0poWVF4VjVJalo2QlFLakFhOUVZZFl3M08waHYxTmZJQVhscnVTaG9nRHVXRmVNYXFqOEhPWmg2NVJYenA0bWxnSEduNmNuY0N3ZkJ4amxMOHUwT2I2djBzeC1EYUpk?oc=5",
+      "added": "2026-12-06"
+    },
+    {
+      "id": "another-99-incredible-details-in-gta-6",
+      "title": "Another 99 Incredible Details in GTA 6",
+      "body": "A deep dive highlights dozens of newly discovered background details, subtle physics quirks, and reactive AI moments throughout Leonida.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/another-99-incredible-details-in-gta-6",
       "added": "2026-12-05"
+    },
+    {
+      "id": "brian-s-voice-actor-recorded-15-000-lines-of-dialogue-for-gta-6",
+      "title": "Brian's Voice Actor Recorded 15,000 Lines of Dialogue for GTA 6",
+      "body": "Actor Stephen Root revealed he recorded 15,000 lines of dialogue for Brian Heder, illustrating the massive narrative scope of GTA 6.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/brians-voice-actor-recorded-15000-lines-of-dialogue-for-gta-6",
+      "added": "2026-12-05"
+    },
+    {
+      "id": "the-final-flush-quest-walkthrough-permanent-stamina-upgrade",
+      "title": "The Final Flush Quest Walkthrough: Permanent Stamina Upgrade",
+      "body": "Follow this step-by-step quest guide to assist Dr Merle and unlock a permanent stamina boost for both Jason and Lucia.",
+      "cat": "items",
+      "status": "confirmed",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "grand-theft-auto-6-complete-walkthrough-hub",
+      "title": "Grand Theft Auto 6 Complete Walkthrough Hub",
+      "body": "A master guide collection covering every story chapter, heist planning stage, optional favor, and district collectible across the game.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/grand-theft-auto-6-complete-walkthrough-hub/",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "gta-6-frampton-islands-bunker-code-and-easter-egg-guide",
+      "title": "GTA 6 Frampton Islands Bunker Code and Easter Egg Guide",
+      "body": "How to decipher the keypad code for the Frampton Islands bunker to access high-tier loot and inspect an intricate Rockstar Easter egg.",
+      "cat": "eggs",
+      "status": "confirmed",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "gta-6-boundary-break-reveals-zombie-minigame-map-resembling-libe",
+      "title": "GTA 6 Boundary Break Reveals Zombie Minigame Map Resembling Liberty City",
+      "body": "Players using out-of-bounds exploits uncovered detailed assets inside the zombie minigame map, sparking speculation about Liberty City ties.",
+      "cat": "eggs",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-liberty-city-zombie-minigame",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "gta-6-gang-panther-location-and-secret-unique-animal-guide",
+      "title": "GTA 6 Gang Panther Location and Secret Unique Animal Guide",
+      "body": "Find the elusive Beaded Leonida Panther lurking deep in the swamplands to claim rare crafting pelts and unique hunting rewards.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "rockstar-s-rob-nelson-on-how-gta-6-makes-money-matter-more-than-",
+      "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than Previous Games",
+      "body": "Development head Rob Nelson explained how GTA 6 integrates currency progression directly into the core story to keep cash meaningful.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "gta-6-sahara-delivery-driver-secret-mission-guide",
+      "title": "GTA 6 Sahara Delivery Driver Secret Mission Guide",
+      "body": "A complete walkthrough on unlocking and finishing the hidden Sahara Delivery side missions to secure unique courier payouts and perks.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "VGC",
+      "url": "https://www.videogameschronicle.com/guide/gta-6-sahara-driver-secret-mission-walkthrough/",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "video-game-developers-call-gta-6-the-new-industry-benchmark",
+      "title": "Video Game Developers Call GTA 6 the New Industry Benchmark",
+      "body": "Industry developers weigh in on the technological achievements and emergent simulation systems powering Rockstar's latest open-world title.",
+      "cat": "world",
+      "status": "reported",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/this-is-the-new-benchmark-video-game-developers-blown-away-by-gta-6",
+      "added": "2026-12-04"
     },
     {
       "id": "how-to-execute-a-perfect-gta-6-robbery-for-maximum-money",
@@ -6399,6 +6660,36 @@
       "source": "ARTnews.com",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQMTB0bkF1N0NWMUFDY1VWbUJCRHNfRWdmSm1LX19pVlN1eEJFMWhWbklYdDh6YjE2dXlxUXhSTjlad1p2UVd1M3NpTmhKdHVtT2ZhSkJ5cEZzYU04MGFxMXdyUHViM2pyVGZTWjdTMjZqT190VEdHQnRxR2h2OHNpdVFfV3J3a3pJNWw2MVpfRUNscFJUamFBUERVbw?oc=5",
       "added": "2026-12-04"
+    },
+    {
+      "id": "the-game-awards-2026-to-feature-live-musical-set-from-gta-6",
+      "title": "The Game Awards 2026 to Feature Live Musical Set From GTA 6",
+      "body": "The Game Awards 2026 will host an exclusive live musical performance celebrating the original score and licensed soundtrack of GTA 6.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://www.ign.com/articles/the-game-awards-live-music-gta-6",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "rockstar-originally-planned-three-protagonists-for-gta-6",
+      "title": "Rockstar Originally Planned Three Protagonists for GTA 6",
+      "body": "Rockstar developers revealed the project began with a three-character structure before pivoting entirely to Jason and Lucia's duo narrative.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-almost-had-three-protagonists",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "major-gta-6-chapter-3-heist-features-branching-outcomes",
+      "title": "Major GTA 6 Chapter 3 Heist Features Branching Outcomes",
+      "body": "The climactic heist at the end of Chapter 3 can resolve in two distinct ways, prompting players to test which mission choices trigger each finale.",
+      "cat": "tips",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-the-cartel-heist-nicole-player-debate",
+      "added": "2026-12-03"
     },
     {
       "id": "how-many-kitty-litter-labs-are-there-in-gta-6-all-20-locations",
@@ -6508,6 +6799,16 @@
       "status": "reported",
       "source": "WJAR",
       "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxOV3ZOb0xGVlBpUTAxWk5lRkw3TmZlbmR5LUtLSU9JQmxlSDRITHpKZkxUZzRMblRhS2VxdkNQWFRkS0Q3dXFjTGdNRDB4bDdWWWEyUmN3RkYxVzk1bW04WnlYeW5CTF96SWxxS25ybmdtdHdWVTVQV3JGNHZGd0pheklVbklTT2NFbjhlb294Smp2Zjk0SU9XT09xTW92YTdaYmVxaEZNOHFtSk9WZ3AyY19ZZk1UODJIM0hST2dUYmdUTUpSQmtYU0ZkLUVLMGE0dXRPR0Z5YnRCenVNcFF6OUtOOXBiUS1YTDVr?oc=5",
+      "added": "2026-12-03"
+    },
+    {
+      "id": "love-and-destruction-in-vice-city-the-core-dynamic-of-gta-6",
+      "title": "Love and Destruction in Vice City: The Core Dynamic of GTA 6",
+      "body": "An analysis of how GTA 6 balances chaotic open-world destruction with Lucia and Jason's grounded, creative personal dynamic across Leonida.",
+      "cat": "world",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-love-and-destruction-captivating-dynamic-at-heart",
       "added": "2026-12-03"
     },
     {
@@ -6641,6 +6942,16 @@
       "added": "2026-12-03"
     },
     {
+      "id": "rockstar-staff-reportedly-feared-union-vote-would-threaten-gta-6",
+      "title": "Rockstar Staff Reportedly Feared Union Vote Would Threaten GTA 6 Bonuses",
+      "body": "An investigative report reveals Rockstar employees were deterred from unionizing over concerns that their GTA 6 performance bonuses would be pulled.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/rockstar-union-vote-gta-6-bonuses-iwgb",
+      "added": "2026-12-03"
+    },
+    {
       "id": "gta-6-guides-hub-how-to-do-everything-in-grand-theft-auto-6",
       "title": "GTA 6 Guides Hub How To Do Everything In Grand Theft Auto 6",
       "body": "Your ultimate master reference for navigating every mission side activity and collectible hidden throughout the massive open world map.",
@@ -6678,6 +6989,36 @@
       "status": "reported",
       "source": "Polygon.com",
       "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZbGh0RlJJWHFGVFQwdTRwb3BnRTJDd1dWLThTRXNVWWlrcTdibHpxWHI1Njlac3pnbnk4cndROExUOG5MeWdhUXh6MEgxbG5NM29uczFPRE5yZXM4UHRJVQ?oc=5",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "gta-6-becomes-biggest-us-physical-launch-since-tears-of-the-king",
+      "title": "GTA 6 Becomes Biggest US Physical Launch Since Tears of the Kingdom",
+      "body": "Even without a disc in retail packaging, GTA 6 has topped US physical sales charts, marking the biggest boxed launch since May 2023.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "gta-6-in-game-radio-ads-hint-at-dynamic-holiday-content",
+      "title": "GTA 6 In-Game Radio Ads Hint at Dynamic Holiday Content",
+      "body": "Players have uncovered time-sensitive holiday advertisements airing on Leonida radio stations, pointing to seasonal world updates.",
+      "cat": "eggs",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
+      "added": "2026-12-02"
+    },
+    {
+      "id": "traffic-experiment-tests-gta-6-reactive-road-simulation-systems",
+      "title": "Traffic Experiment Tests GTA 6 Reactive Road Simulation Systems",
+      "body": "Players stress-testing traffic AI by creating massive roadblocks discovered realistic emergency vehicle detours and driver road-rage reactions.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-traffic-blocked-npc-driver-reaction",
       "added": "2026-12-02"
     },
     {
@@ -6821,6 +7162,26 @@
       "added": "2026-12-02"
     },
     {
+      "id": "gta-6-accounted-for-40-percent-of-console-playtime-in-launch-wee",
+      "title": "GTA 6 Accounted for 40 Percent of Console Playtime in Launch Week",
+      "body": "Launch telemetry indicates GTA 6 commanded roughly forty percent of all active hours across PlayStation 5 and Xbox Series consoles.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-40-percent-playtime-ps5-xbox-series-x-s",
+      "added": "2026-12-01"
+    },
+    {
+      "id": "new-gta-6-glitch-bypasses-patch-to-re-enable-first-person-mode",
+      "title": "New GTA 6 Glitch Bypasses Patch to Re-Enable First-Person Mode",
+      "body": "Hours after Rockstar patched a camera bypass, players found a new exploit that allows makeshift first-person exploration across Leonida.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-first-person-glitch-take-two",
+      "added": "2026-12-01"
+    },
+    {
       "id": "gta-6-hits-massive-3-79-billion-in-first-day-sales",
       "title": "GTA 6 Hits Massive $3.79 Billion in First-Day Sales",
       "body": "Variety reports on the record-shattering financial triumph as GTA 6 completely obliterates prior entertainment industry revenue benchmarks.",
@@ -6939,6 +7300,26 @@
       "source": "WREG.com",
       "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQbE9UQ3RDMWI1SFg0WXg2ZklUU2xPSkNDWW9QVFg1YnR2OEU0dW54aVNONWpMZUktdFBKQ1pDMERsMi1yeWhDMmhjZUJ5QzdfNEkwOURibXpzV2Z3bVhidUFFVEtQMHhWNGhsODZCX29mVDBPN0M0SkJ5RXNsa3ptSGlHZ1hQQ0XSAYwBQVVfeXFMT3l1cEVDaEZoN1VoWlFXOWpRalRweWlDYk1GbG5nWkNRWjB4LTFNOWNEWXZBUFQ1QlEzRGx5MUsxUThlX2RyOU5FbzNFTk1wWFU0a0gwS01UUUotdGczUmNFVWJPaUJydUozR1JuTXJuS3Fma3pLQ09UVEVISDhlQ3dEZ2VBVGJ2WjFSUlY?oc=5",
       "added": "2026-12-01"
+    },
+    {
+      "id": "rockstar-releases-major-gta-6-update-for-ps5-and-xbox-series-x-s",
+      "title": "Rockstar Releases Major GTA 6 Update for PS5 and Xbox Series X/S",
+      "body": "Rockstar launched a comprehensive console patch addressing visual bugs, frame pacing stutters, and unintended camera exploits.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-30th-november-patch-notes-fixes",
+      "added": "2026-11-30"
+    },
+    {
+      "id": "first-gta-6-player-unlocks-mythic-achievement-after-100-percent-",
+      "title": "First GTA 6 Player Unlocks Mythic Achievement After 100 Percent Run",
+      "body": "A dedicated player completed all 55 achievements in just nine days, unlocking the coveted Mythic Achievement and sharing full completion stats.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-xbox-first-mythic-achivement-unlocked",
+      "added": "2026-11-30"
     },
     {
       "id": "new-title-update-fixes-bugs-and-performance",
@@ -7131,6 +7512,16 @@
       "added": "2026-11-29"
     },
     {
+      "id": "how-gta-6-uses-visual-fidelity-as-core-game-design",
+      "title": "How GTA 6 Uses Visual Fidelity as Core Game Design",
+      "body": "An analytical breakdown of how ultra-dense environmental fidelity and responsive physics drive gameplay decisions rather than mere visual spectacle.",
+      "cat": "world",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-fidelity-design-beauty",
+      "added": "2026-11-29"
+    },
+    {
       "id": "gta-6-chapter-5-mission-list-and-finale-guide",
       "title": "GTA 6 Chapter 5 Mission List And Finale Guide",
       "body": "VICE provides a complete checklist of missions, completion times, and essential tasks to finish before the endgame.",
@@ -7189,6 +7580,16 @@
       "source": "CleanTechnica",
       "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX2V3bjB0ZW1TODBMSnptMnBWRnlySUhuejl0Z0U3TWVxM3dHZURPbEFjU3gyZEVOUVphUFh5R292OWNPc2l1a250TnJqcEk1bWgtRDZCVTJ1VUhrcVBYUExsbG9KX1lDbDkyZmFnaFdmdTJsNlFzVDl2SzBZajE3WDhIQWRVMm1GMWVKTXBn?oc=5",
       "added": "2026-11-29"
+    },
+    {
+      "id": "hidden-gta-6-scene-reveals-deeper-history-between-mandy-and-jaso",
+      "title": "Hidden GTA 6 Scene Reveals Deeper History Between Mandy and Jason",
+      "body": "Players discovered an easily missed dialogue scene in Chapter 2 that provides critical backstory regarding Jason's past with Mandy.",
+      "cat": "eggs",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-jason-mandy-history-lucia-meditation-dialogue",
+      "added": "2026-11-28"
     },
     {
       "id": "gta-6-earns-rave-reviews-and-lands-99-metacritic-score-tying-for",
@@ -7279,6 +7680,26 @@
       "source": "WGN-TV",
       "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQNjhDTl9PWWsxM2ZxUmlVVDBaUF81YU9lS2NCNXFOYjd2U05YNndhTW9MYUxoTUxKcmRPNk5rRkVnQmxVZmJ3MVRycWUwaEZmSjZYbTQyellFTmhjS0VoeTNYelNYcUJfZGRwZlJkZjZrRXRmTTBwNGRNUjRnOEFNMGdfUDNVa3ZiOW9KM0NPQTRPR05V0gGaAUFVX3lxTE9YR0tUcGg0RXlDM3RMcHZpNXk0cGh3XzE5MF9ENEpOWUlFT2VtNldPQTFKaVhURDkzc1g4UVNXem9TYmpyazFBMnRBcHFubnd3QVF0OThlWGl4ZmZPcWtmbUlra29wVHBidjd4T1QyM01xVE4yejlTZm1QejJoQ3d1b3ZZNUE2MkdvOUNRazhpYUJLMVNvUW9TQVE?oc=5",
       "added": "2026-11-28"
+    },
+    {
+      "id": "rockstar-explains-kept-secret-behind-gta-6-prologue-twist",
+      "title": "Rockstar Explains Kept Secret Behind GTA 6 Prologue Twist",
+      "body": "Rockstar leadership shared how they protected the prologue's major plot twist from leaks and revealed alternate narrative plans for Tomas.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-rockstar-debated-changing-jason-lucias-big-secret",
+      "added": "2026-11-27"
+    },
+    {
+      "id": "why-auto-drive-and-cinematic-camera-offer-the-best-gta-6-experie",
+      "title": "Why Auto Drive and Cinematic Camera Offer the Best GTA 6 Experience",
+      "body": "Combining cinematic camera modes with Auto Drive unlocks dynamic ambient conversations and hidden roadside events across Leonida.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-cinematic-camera-hidden-gem",
+      "added": "2026-11-27"
     },
     {
       "id": "gta-6-crashes-into-top-end-of-music-chart-after-its-record-launc",
@@ -7411,6 +7832,26 @@
       "added": "2026-11-27"
     },
     {
+      "id": "gta-6-sets-record-breaking-livestreaming-numbers-in-first-week",
+      "title": "GTA 6 Sets Record-Breaking Livestreaming Numbers in First Week",
+      "body": "First-week streaming analytics show GTA 6 surpassed the launch viewership of several major gaming blockbusters combined on Twitch and YouTube.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/grand-theft-auto-6-first-week-hours-watched-record",
+      "added": "2026-11-26"
+    },
+    {
+      "id": "gta-6-drives-uk-physical-sales-surge-despite-code-in-box-release",
+      "title": "GTA 6 Drives UK Physical Sales Surge Despite Code in Box Release",
+      "body": "UK physical boxed software sales surged substantially following GTA 6's release, even though retailers sold download voucher packages.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "Eurogamer",
+      "url": "https://www.eurogamer.net/gta-6-boxed-physical-sales-uk",
+      "added": "2026-11-26"
+    },
+    {
       "id": "gta-6-features-fully-functional-on-time-public-transit-system",
       "title": "GTA 6 Features Fully Functional, On-Time Public Transit System",
       "body": "A deep dive into Vice City's surprisingly efficient metro, bus, and light rail networks that players can ride seamlessly across the map.",
@@ -7489,289 +7930,77 @@
       "source": "Digiday",
       "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPSVJvN1BwdzBGSmpPQVhySjlIamJNSjJDN0NTTjlZeDRyZDJBcEd1R2YtbV8wUkZwY1dlMEI5UUh0a0Q4clpkeXdsenFYRFM0S2owb2g5S2hDWmUwSHpkajNrWTdzYXg4cXVmWXhEOWY1Q0ZXX1BsS0Y2cmoxQV9JRXE5NjRaZWI3?oc=5",
       "added": "2026-11-26"
-    },
-    {
-      "id": "endgame-activities-after-the-credits",
-      "title": "Endgame Activities After the Credits",
-      "body": "Looking for things to do once the main story campaign is complete? Here are the best post-game activities and challenges.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "Red Bull",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1VZ3hJTURDbDFxaU5HUVVSQ05QN0EwOWE1UV9PME1yQmppZ2xxR3pXc2RleVpFYm1lamlhS2RqdUpreWxQbFRaa1U5Y0taTFVVQ1hsZE5qRElfbTBHcWZkX05QVmxHMzRvWU96YVZ1OVFvS0hH?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "gta-6-online-release-update-what-we-know-about-when-it-comes-out",
-      "title": "'GTA 6' Online release update: What we know about when it comes out.",
-      "body": "Latest GTA 6 coverage from Mashable.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQTzB4dmRBVlpRMUpYZnJRX3lnZkdTczgxS2s4cW1FVGhtbExIREl6RFNYaHphY1BZNzUtWDg5RlhDVmd6cUtFdmlGVzBwQVZXeW04Y05QMFJpNGdLNjNjdkwxSWxEeV9PRjdGMnhRV093aW9pS1NBRFpIbGd3WlJjTzZR?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "i-feared-gta-6-was-a-rockstar-retread-until-its-love-story-stole",
-      "title": "I Feared GTA 6 Was a Rockstar Retread, Until Its Love Story Stole My Heart",
-      "body": "",
-      "cat": "world",
-      "status": "reported",
-      "source": "PCMag",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxORzVfXzNodnc2Q0RxdGZxOVdKbEY4OVA1bm9BTEltX0hfZ1JmYklZNXpFRlhYSlBsdUpZSnZsLXYtaVdNaTcwM0plZm9WMldXYWZ6aFF6aUZrbmF0OWxtTWVUTmRPZ3pwcFRNUDRBdTFFZVJRUmFJZXkxRWhWTmZIbzg5YVZTREFzVzZ5bGF4eXRQYU1UYUs4V0Y4WmhxWWZBWktuYWZ2NA?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "gta-6-reasons-to-go-back-to-jasons-house-after-chapter-1",
-      "title": "GTA 6 Reasons To Go Back To Jasons House After Chapter 1",
-      "body": "IGN uncovers hidden dialogue and subtle environmental details missed by players who rush past the early safehouse.",
-      "cat": "eggs",
-      "status": "confirmed",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPZ0lURVpudjQ4S1JGT0I2azFZYmhpN0dBM1E2TmVQVElXS2haVTRUTkRLa1NIUklkUFBqSTc0QTJXcTVzZk8wQUE4SWZPQXpvcThteGdONDdibDE3YUMwRlFSeEx5UTZXMGZ2Q3A1N19VaXp5SW01ZE1iVUFFZndLTFVOazV1MlhWaldTbkVGS1dnbFJSY0VzWTllSQ?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "how-to-unlock-hurricane-weather-in-gta-6",
-      "title": "How To Unlock Hurricane Weather In GTA 6",
-      "body": "Forbes explains the conditions and progression milestones needed to experience dynamic extreme storms.",
-      "cat": "eggs",
-      "status": "confirmed",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQSmZaSUtNRGJjd1RwRndEV2NPdzA0SXNWTGRVZ1Ffcnl1UnBkVFVNSk9wd2llc1VvbzVGZXRvejRwTms5cEd5NzR3aXo3OXRhdjI0UVlSRlZ2S3NqTEN0VkFqYV9DbmlVSHItMHl3bktRZ2lfSkVxWGxTX2ZFVzNoRHFCczZuQW9rd3JEbWNmODdhSkVrX3c?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "grand-theft-auto-vis-breakout-star-is-cool-dog-heres-how-to-meet",
-      "title": "Grand Theft Auto VIs Breakout Star is Cool Dog Heres How to Meet Them",
-      "body": "Game Informer guides players on how to locate and interact with the internet-favorite canine companion.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "Game Informer",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNQ2hyQXdob1Rub2pjeWtaRWNaWWNYS05Ubkw3T2xDQl9MTTFBQ2kzYmxYRzJVWjRTTXFBdVNxazFIV3AtMlJpNWVvTVJUZFg0NVFQOHhnelp0STcxT2RHaTV6TWhUcldhV1QtNjduOThHc2g2bktJUzNGWEhRbWlveHY4X3VlNjRCU2t2Q3p3WFhPaXl5MjBPdWxfakNuOGtkZjhab2lQZFZQZkxldkFINldkQ2NOZkxp?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "grand-theft-auto-vi-the-album-review-even-gta-sceptics-will-warm",
-      "title": "Grand Theft Auto VI The Album review even GTA sceptics will warm to this zeitgeisty soundtrack",
-      "body": "The Guardian reviews the star-packed in-game radio soundtrack accompanying the Leonida adventure.",
-      "cat": "world",
-      "status": "reported",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxNYVUzd2NCb2U4RHRPbnhpRnI2MC1lTzdvbG1ERGxJVHlFOUVReGNfVEJLbERIM0M3OHBXQTN5VGY4TG94amJWb05xMVBYekZNdzZ1Y0FSbnFuSG1QbnlKRWYtZDBUX1hHN25aTTdOVjhWOFhDenpvUE5xZElkaWtHMUpRdGNtdjBwMUE?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "gta-6-has-at-least-9-distinct-endings",
-      "title": "GTA 6 Has at Least 9 Distinct Endings",
-      "body": "Early campaign completionists uncover a branching finale system, confirming at least nine narrative conclusions shaped by player choices and protagonist bonds.",
-      "cat": "tips",
-      "status": "reported",
-      "source": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQZUs2anZGdkhTYThGVk1BejROaTJ4MXpLSGJ1WjdPS18wV2Q1R2xIMnQwM2NqdkJzSnpVbk8xZlluLW1LazFodHlKeFRWNkpEM1B4UjRNYXlGTG9BRVpheFFReVBnalp4LVFQOTlHd1dDOXZJdkVtWlV3U0tsU2dNTkwzSkJSSjFPT0U0?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "how-to-find-pennywise-in-gta-6-it-easter-egg-guide",
-      "title": "How to Find Pennywise in GTA 6, IT Easter Egg Guide",
-      "body": "Latest GTA 6 coverage from VICE.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBvQXpmeUhFWEp4Rjc5Z1g5Tk1RbHAyWElMdnVFNl94WHZjd19wcjgwVDFjZ3lZa1pHUWtweWZ4dlFjNDV5SGFTLUJIQzgwY1g4Z2kwdE5lMEhVaTdGQTlYQTUybGlPU2xBVDZWTURCTQ?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "kodak-black-has-secret-radio-station-in-grand-theft-auto-vi-here",
-      "title": "Kodak Black Has Secret Radio Station in ‘Grand Theft Auto VI’: Here’s How to Unlock It",
-      "body": "Latest GTA 6 coverage from Billboard.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNNnRjZ3kzS3NCeHZNRzM3d3BlQkhoYVM0am5YUVpqbTNxUGZORVAtcWhzU3BQdUx1WXRDZ2d1MTZFXy00YU5qS2xxZ2s3bWFzRmRUSVp4UkNpdVNTZHpUdTdxNmlvVE91ZVpPOFpJc3Q3a24wQmlqWTludUhoUHk0c05OTnFDR0dUbEwzb1BSaGFPUFdtTzRLOVpKRjJ6QVN2R1UzX29GQ0NsaUk?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "grand-theft-auto-vi-makes-history-with-3-8b-haul",
-      "title": "Grand Theft Auto VI Makes History With 3.8B Haul",
-      "body": "Axios reports that GTA 6 shattered previous entertainment records with a massive 3.8 billion dollar debut.",
-      "cat": "launch",
-      "status": "confirmed",
-      "source": "Axios",
-      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE1iamtSQzhNbkJDOEE2RmNjemNmaGNTbE15RmUxTzh4cDdZVWE3eTVXb3R3Vm9helREOVlRaklrMGN3ZEsxOHUxNFJMVW1QamlFNDFsVUFmY0N0NDRjQ2trdDNTQjJmR1dNdVdyOVk1NFRIQ1JXRVgw?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "gta-6-chapter-1-is-so-good-that-i-m-afraid-to-move-on-to-chapter",
-      "title": "'GTA 6' chapter 1 is so good that I'm afraid to move on to chapter 2",
-      "body": "Latest GTA 6 coverage from Mashable.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQUERUaGJBUEpZWGpoa244OTJMTU1wdGRpUkFUYkktSzhBcUpVX1FRdEdtYmJRQkNwMjBySmpuV0VfNWY5TTZGdmpHUi1USjlVSWcxbm5NVFI3bXlYSmRzaXZnRHdXblIyajd4SUN0U0ktTU1hWTBZRFZCOW5jQ2p6bA?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "essential-gta-6-chapter-1-advice-before-starting-point-of-no-ret",
-      "title": "Essential GTA 6 Chapter 1 advice before starting ‘point of no return’ Tourist Trap mission",
-      "body": "Latest GTA 6 coverage from GAMINGbible.",
-      "cat": "world",
-      "status": "reported",
-      "source": "GAMINGbible",
-      "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQQzRleDZ3dXA4U2FEcG85all1Z05fUW1FQlk3dVhBTnBLand3YXVOSjZPVEUxbUJqek9Ca0ZlOC1xc3JaZ0VkVldXd0pqeGJmb2JzakNRalVzRHpMekR2aVl5dnRzbFhBLXB5N01nYzZrYXBmX0xlSmZrUklXemIta0Fob3dMSWhrNHBqajBBUVVWNGY0N3BJ?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "gta-6-is-overrated-and-the-user-reviews-prove-it",
-      "title": "GTA 6 Is Overrated, and the User Reviews Prove It",
-      "body": "PCMag examines the inevitable user review backlash online as players clash over mission structures, performance quibbles, and immense community expectations.",
-      "cat": "world",
-      "status": "reported",
-      "source": "PCMag",
-      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxNbzY1c2NDV3NTOHNkOFJ3ejlOU3dPeHlRNEhPUnBTY3hsandNSl9aMzNJSERqZ0dfeG1UTThPVk1qUGtad1VOVzdscVRyeHQtWGs0RnBrUXZhVl9WYXpuUUhEOUxVRDRWczE3TU5mOURQUUZoSEM3M25YUmloaVhlVjI1R0hEUQ?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "the-top-25-craziest-things-that-have-happened-in-gta-6",
-      "title": "The Top 25 Craziest Things That Have Happened in GTA 6",
-      "body": "Forbes catalogs wild emergent moments across Leonida, including bizarre wildlife encounters, volatile highway pileups, and unpredictable civilian skirmishes.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPNEtGeVp1SFJvNG1qY2ktMkxERkhYT2M1bXNfQ2NZMVRxLUtVdWEwUjROS05SRnRLNi1oeEh6d0RId0pPM191MGpQSHllMXEyeFFEbXFVMllremdCZGp4aUVsZnNobDVFR3QwbFhrOGJNeGRMUXEtcEF5aU53cDZVSTdXTXAxd3BKNFZzUFVhNGtETU5mRHNRNzNCS3pFMWVHajJvb256QmM4MDc0WWRUUQ?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "steal-a-chopper-listening-to-liszt-classical-music-in-grand-thef",
-      "title": "Steal a Chopper Listening to Liszt: Classical Music in Grand Theft Auto VI",
-      "body": "An exploration of Leonida's eclectic radio stations, focusing on the inspired comedic and cinematic contrast of high-stakes crime set to classical compositions.",
-      "cat": "world",
-      "status": "reported",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPNjF3aDRJdkEySDJJVHp0dW1zZ1g3TXpBYk9rRHJJN2VuNUFFOWdmQ3YzRUhzLVhHSU5rMmhvempHRUJWQnpyczI1RlkzZTVpUHNkcmp5Ulp3Ym5xWThoUmhySVFWbUF3akRzekZxc0dMalJncnI4Ykc5RjViWTBUVXZGVVBCcHNjZUFuWktOSVNlRGdNaVpaWENRaGpIeTctWkwydjFn?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "the-unexpected-joy-hiding-in-grand-theft-auto-vi-s-chaos-a-littl",
-      "title": "The Unexpected Joy Hiding in Grand Theft Auto VI's Chaos: A Little Routine",
-      "body": "A deep dive into the ambient simulation of Vice City, highlighting how day-to-day player routines and mundane activities create immersive open-world balance.",
-      "cat": "world",
-      "status": "reported",
-      "source": "The Guardian",
-      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPUTZRUloxVGJ0NGpkNXFZYi1pTE43YTgyUjdzUnNMVE9JaUhKZUE0TWF0ZG42U0pncmpyZWFGcVNndlJvN1k3N1B6Tm9PZVJLd0doTHA4U2l6TkoyZU5qSGVySGFoVGk3ci1ick9UekQyaW5FTG1URVRLVllSOFJPOVgwOEo5NVpZU3hILUhCRlhqMGVnZmE3WVc0QVA1NXFKLS10TA?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "im-not-going-to-play-grand-theft-auto-vi",
-      "title": "Im Not Going to Play Grand Theft Auto VI",
-      "body": "The Atlantic offers a contrarian perspective on skipping the biggest entertainment phenomenon of the decade.",
-      "cat": "world",
-      "status": "disputed",
-      "source": "The Atlantic",
-      "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxQWTFCVFhXbkxjSjRrdmk5Z0VkdWROQzdZUklFdjZzNzBmdDNsOXNFMDh3MzBZLUFiem1iaURSTUtvaFl0RThWNVY0SV9YekRVMGR5UGVDdU5WbU5zT2lYOElPR25MbHpqQmd5N0g5dzdTUzhfNnk2SmZzczhtazJKNzVzczU?oc=5",
-      "added": "2026-11-25"
-    },
-    {
-      "id": "unauthorized-gta-6-pc-port-shut-down-by-rockstar-games-parent-co",
-      "title": "Unauthorized 'GTA 6' PC port shut down by Rockstar Games' parent company",
-      "body": "Latest GTA 6 coverage from Mashable.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "Mashable",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12VTc3ZHQtR2xucW9IU0RZNmRsYVVMWUViamJ5Xzh4R3FJc1ZHc1V1STRLeDk1aEJfQ25TbTk1bTk5OVRpU21xSF9hNjNjQTdJNEd5d1pYXy1NU2s5TlhWLTEyOENSa0hPRHBMcVpZOWViY3dRejhjSQ?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "where-to-find-the-new-best-car-in-gta-6-which-can-steal-atms",
-      "title": "Where To Find The New Best Car In ‘GTA 6,’ Which Can Steal ATMs",
-      "body": "Latest GTA 6 coverage from Forbes.",
-      "cat": "vehicles",
-      "status": "reported",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQNWRvWTdLeUNXQzNMZ0MweDFHT2Nxa1J4dHhfb2s5UEcybzJucDhQT2hqc0J1VGRHS0tqUDVXdHJJZnQ1Mll5MWFrMmpGNmpqTFRZQVRzWlo2M2FsTWx5dnlqVVRLNXVWcjJmYktWMmcxYURmZDVzLUdEZ1JYMDNjTTJfUnVQb3pTdjlCc3FuYm52Z2t4R3BEZ3B4NnpoTXh6cUQyQ0dXblQ1SkhiRkZiNQ?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "grand-theft-auto-vi-update-addresses-bugs-affecting-autosaving-w",
-      "title": "Grand Theft Auto VI Update Addresses Bugs Affecting Autosaving, Weather, Story Progression, And More",
-      "body": "Latest GTA 6 coverage from Game Informer.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "Game Informer",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQU2FKcW15aDhTYkJzTGw4SzVKRlUwb3NrZHVGRWxNSjkwOXdiWjYtVkNvbWZGWDNIckVOdko0RlBrZUhKU3dKVUl5aF9FaFNUOENaeU1ROUwxaV9qTUdvcTRlYUd2Y0RTMjA3aG1NN0dMRld3d01XcGlTeF96UktkZkpBQWxTQTFPSkNjREdBX2dfNWpzYzRxUDVGb1ROaWx5MHVCaUNZei1qcWlab0xyV096YkJMZ0lLam4xeFBpYS1EUQ?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "where-to-find-lucia-s-best-hairstyle-in-gta-6",
-      "title": "Where To Find Lucia’s Best Hairstyle In ‘GTA 6’",
-      "body": "Latest GTA 6 coverage from Forbes.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPc2dIektMcDluTEF1M0hpTldPMTZDX1U5em1NLVBZSUpjTGZ4eGswNmJrdWFpSGVLUjZRRGpRV3gtbWY1MG1PYUNXd1EzbEZRUVUzdURBeW4zUnVSNUlTMlhiYWtaQmdubG9zZnBCbnhnRWN5SmE3Y0hHRG1rNFJWMENGLTh1UktYemR3M3dkSFQwbFBfR1lRbGNxQQ?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "grand-theft-auto-vi-is-asking-you-to-hold-multiple-thoughts-in-y",
-      "title": "Grand Theft Auto VI Is Asking You To Hold Multiple Thoughts In Your Head At Once About A Complex Video Game Release",
-      "body": "Latest GTA 6 coverage from Aftermath.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Aftermath",
-      "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1DMlpJeWpxVVVTdzdKX195NDdiQ2g4bDJTakJFbW1pY204YW85SE1OYW84RHpaYXh1M2xab3YydllDZ3BaYXh4MDNfeUxjY1YxcDYwdGt1amhGY0FDRERzUnlpNlFXUTA4M1pqck9QNllOMzRy?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "temple-owls-appear-in-the-virtual-world-of-grand-theft-auto-vi",
-      "title": "Temple Owls Appear in the Virtual World of Grand Theft Auto VI",
-      "body": "Players discover university athletic branding and collegiate apparel tucked away as clever environmental world-building inside Rockstar's state of Leonida.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "Temple Now",
-      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxQcHVkUDFwUFlJS3FoVWJXZ1U3dHN0WEhvZXRuV2VEOU0xaE56OWJQc1ZDbWZzME9PYi0tMWlEeGdSSEViTDhvU1RMNzVnd3BHWkNhOG9Bd2poX0lnSXRYT3NhRmdVcldEbnQ4LUs3RUJibUotWXBOWk5ZQ2IxdHVMSnlWdW1VRl80dFhQcllCTG8zTkh4bkE?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "i-hate-video-game-romance-here-s-why-grand-theft-auto-vi-is-the-",
-      "title": "I Hate Video Game Romance, Here's Why Grand Theft Auto VI Is The Exception",
-      "body": "Game Informer breaks down why Lucia and Jason's criminal partnership delivers one of the most convincing romantic arcs in modern gaming.",
-      "cat": "world",
-      "status": "confirmed",
-      "source": "Game Informer",
-      "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOemZxT0Uwai1CYjBGampGdVVxaHVDUVZfMXR5MXRFQ0hmNGhfbGt2WTdoWEpJLTREQVdtRkNQSFlyT0ZDYWNoTzlnVUgzbFRyQzRpem93cHpldWFZUFVPVlVzbjhlYW42Y3I2bi0ycVVHd1RPUGg0eHZCR2NMc0RTN2tjRzhGN0xfSmNZMlNFSVd1blZHLWNyaDk1bHlkMEFibHoyZW56MTBlR0FqYXlRMVlxUEpRTzg?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "controller-support-for-pc-players",
-      "title": "Controller Support for PC Players",
-      "body": "Examining why traditional gamepad controllers will likely remain the ideal input method even when the title eventually comes to PC.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "PC Gamer",
-      "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQekc1bFpZakNMOG5tVHVKNXZnQXR5aXZDYjgxOXI5RzlOVGlvcFE0NUtKMU9Ob1ppTjhoeE5TOGM3Q0ZQZTNSZ3JLYkZSN29rdUVJQjZ0Q2lUczdsWGtLQ1FBdU1Fam93bjdrQ1kzOVJJcFMyOVFad1UtRmdScXpoZjhZQzFDZXpjTHFMOUhNS19Sbkl4WnYzUmpoVWpUeHdDRU9mWG40OUpSbnV3eVduOVU3X3BWc0hYYlh6NHJLS1NlTHM1aUE?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "grand-theft-auto-vi-the-album-every-song-ranked",
-      "title": "Grand Theft Auto VI The Album Every Song Ranked",
-      "body": "Billboard ranks every single licensed track, original radio station banger, and underground club anthem featured in the soundtrack.",
-      "cat": "items",
-      "status": "reported",
-      "source": "Billboard",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPU0dMOEFXTlZ3czBHUlFocmNtMXZaaGVEX0dUa09YTFp0YUF4RHFnb1E4Zm0yX0l2OW1jZE03SVJZY2RaTUJOVkhDa2hQTk9PdWFEZmtUaEwxTGpfVnU0b3JjMURRbXFCWndTbzk2UlFMUURHNzRheWR3T25WZjBoRw?oc=5",
-      "added": "2026-11-24"
-    },
-    {
-      "id": "gta-6-guide-a-full-walkthrough-of-tips-and-vice-city-systems",
-      "title": "GTA 6 Guide: A Full Walkthrough of Tips and Vice City Systems",
-      "body": "PC Gamer compiles an extensive survival guide for early hours in Vice City, detailing weapon inventories, wanted level evasion, and criminal hustle paths.",
-      "cat": "tips",
-      "status": "reported",
-      "source": "PC Gamer",
-      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE15SkZlSFJwOUdjR191YmVGdVhTM2NXZkthSjJRc3B6ZkR4LWJiUEFxa3RXLWlYUGNBd2tmdjN6MkZLMXZ1TzlMX2V5N015dHRtZ1BPOFp1UUEzUUZLd1d6UU5RX3NCY21WM2VV?oc=5",
-      "added": "2026-11-24"
     }
   ],
   "posts": [
+    {
+      "slug": "gta-6-essential-heists-stamina-upgrades-guide",
+      "title": "Mastering Leonida With Essential Heist Strategies And Crucial Stat Upgrades",
+      "dek": "From high yield robberies to permanent stamina boosts, here are the vital discoveries shaping current GTA 6 playthroughs",
+      "author": "Beat Six Staff",
+      "published": "2026-12-06",
+      "updated": "2026-12-06",
+      "tags": [
+        "GTA 6",
+        "Guides",
+        "Heists"
+      ],
+      "sections": [
+        {
+          "h": "Maximizing Payouts Across the Economy",
+          "p": [
+            "Rockstar development head Rob Nelson emphasized that currency progression is directly integrated into the core story, making every score critical for advancing your criminal empire. To maintain steady capital, players must treat illicit ventures with careful forethought rather than unorganized brute force.",
+            "Executing clean scores requires picking optimal crew members, scouting multiple escape routes, and managing noise discipline. Escaping before heavy police reinforcements arrive ensures both Jason and Lucia retain the highest possible cash cut without surrendering payouts to escalating heat penalties."
+          ]
+        },
+        {
+          "h": "Securing Permanent Upgrades and Rare Bunkers",
+          "p": [
+            "Upgrading core character attributes early provides a massive tactical advantage during long firefights and high-speed chases. Players should prioritize completing The Final Flush questline for Dr Merle, which awards a crucial permanent stamina boost for both protagonists.",
+            "Beyond formal story missions, regional exploration offers substantial gear caches for proactive players. Deciphering the keypad code protecting the Frampton Islands bunker grants immediate access to high-tier loot alongside a meticulously crafted environmental Easter egg."
+          ]
+        },
+        {
+          "h": "Tracking Swampland Predators for Crafting Rewards",
+          "p": [
+            "Venturing into the untamed swamplands reveals a dangerous ecosystem that rewards skilled survivalists. Players tracking the legendary Beaded Leonida Panther can secure rare hunting materials that cannot be obtained through standard urban missions.",
+            "Bagging this predator requires patience and heavy-caliber firepower to avoid damaging the pelt. Successfully harvesting the animal yields rare crafting components and substantial payouts from specialized traders across the territory."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "The Final Flush Quest Walkthrough: Permanent Stamina Upgrade",
+          "publisher": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GTA 6 Frampton Islands Bunker Code and Easter Egg Guide",
+          "publisher": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-frampton-islands-bunker-code/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "GTA 6 Gang Panther Location and Secret Unique Animal Guide",
+          "publisher": "VGC",
+          "url": "https://www.videogameschronicle.com/guide/gta-6-gang-panther-location-secret-unique-animal/",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "Rockstar's Rob Nelson on How GTA 6 Makes Money Matter More Than Previous Games",
+          "publisher": "IGN",
+          "url": "https://www.ign.com/articles/rockstars-rob-nelson-on-how-gta-6-makes-money-matter-more-than-gta-5-and-red-dead-redemption-2-ever-did",
+          "date": "2026-12-04"
+        },
+        {
+          "title": "How To Execute A Perfect GTA 6 Robbery For Maximum Money",
+          "publisher": "Forbes",
+          "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQQjgyamRVNFdkUm1hblA2Z1VQMm5ybl9Hblo0bTBfaVhIQTFVUzkyX0RFamxvR1NKSUU0S19Hb3dDUHpMUTd0N1NMUThmUkViU3Y0R2JtdG1iZnNyNmgtbGdscjRTc0VrWERCbkpIVGdFZGtubTViWWhOTG1sMTdGS01DVXRFWXpZQmRDNG1FZVNLRlZ1YkxwMG9TWnZOTDQwOGlLS091dDR5bVk?oc=5",
+          "date": "2026-12-04"
+        }
+      ]
+    },
     {
       "slug": "gta-6-essential-launch-strategies-and-secrets",
       "title": "Essential Strategies and Hidden Secrets for Your GTA 6 Playthrough",
@@ -8636,6 +8865,10 @@
   ],
   "changelog": [
     {
+      "date": "2026-12-06",
+      "text": "Daily refresh: +28 news stories, +4 GTA 6 Meta items & +11 critic rankings, +3 guides, 1 cited article."
+    },
+    {
       "date": "2026-12-05",
       "text": "Daily refresh: +1 news stories, +4 GTA 6 Meta items & +11 critic rankings, +3 guides."
     },
@@ -8713,6 +8946,121 @@
     }
   ],
   "guides": [
+    {
+      "id": "how-to-handle-dynamic-police-chases-and-vehicle-pursuit-mechanic",
+      "title": "How to Handle Dynamic Police Chases and Vehicle Pursuit Mechanics in GTA 6",
+      "summary": "Master the revised driving physics and evade modern law enforcement tactics during high-speed getaways in Vice City and Leonida.",
+      "tags": [
+        "GTA 6",
+        "Driving",
+        "Police Chases",
+        "Vehicles"
+      ],
+      "steps": [
+        "Account for realistic vehicle weight and braking distances when taking sharp street corners at speed.",
+        "Break initial line of sight with police cruisers by cutting through alleys, parking garages, or off-road detours.",
+        "Avoid aggressive PIT maneuvers by feathering the throttle and using counter-steering techniques during contact.",
+        "Ditch compromised vehicles quickly if trackers or plate recognition systems alert reinforcements to your position."
+      ],
+      "sources": [
+        {
+          "title": "GTA 6: CARS Are DIFFERENT Now (You NEED To KNOW This)",
+          "publisher": "HarmNone and HarmNoneLIVE",
+          "url": "https://www.youtube.com/watch?v=iFghGpn-Dow",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GTA 6: Gameplay DETAILS WE FOUND",
+          "publisher": "gameranx",
+          "url": "https://www.youtube.com/watch?v=HQA7fxZ-_r0",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GTA 6: Vehicles Work Differently Now | Exclusive Deep Dive",
+          "publisher": "TGG",
+          "url": "https://www.youtube.com/watch?v=5PEKC28azRU",
+          "date": "2026-12-06"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "how-to-claim-free-unique-weapon-variants-without-paying-ammu-nat",
+      "title": "How to Claim Free Unique Weapon Variants Without Paying Ammu-Nation in GTA 6",
+      "summary": "Avoid spending thousands of dollars at gun shops by finding high-end custom weapons scattered across the open world. Learn how to locate and permanently store these free firearm variants.",
+      "tags": [
+        "GTA 6",
+        "Secret Weapons",
+        "Collectibles",
+        "Exploration"
+      ],
+      "steps": [
+        "Scout rural structures, remote outposts, and abandoned shacks across the Leonida marshes.",
+        "Inspect interiors thoroughly, checking under furniture, wall racks, and floorboards for unique weapon models.",
+        "Pick up the weapon variant directly to register it in your permanent character inventory and weapon wheel.",
+        "Visit a local gunsmith or your vehicle trunk to confirm the firearm variant is permanently unlocked and customized."
+      ],
+      "sources": [
+        {
+          "title": "ALL Legendary Guns in GTA 6 and How To Find Them… (PERMANENT UNLOCKS)",
+          "publisher": "dkdynamite",
+          "url": "https://www.youtube.com/watch?v=jgkxb6ereCw",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "GTA 6 Weapon Tier List | Don't Buy a Gun Until You See This",
+          "publisher": "Whiter | MMO: Streams & Stories",
+          "url": "https://www.youtube.com/watch?v=Z3XMnmhj7xY",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Every GTA 6 Unique Weapon RANKED & Where to Find Them (All 22 So Far)",
+          "publisher": "vAnother Level",
+          "url": "https://www.youtube.com/watch?v=VPo_ZVih0e0",
+          "date": "2026-12-06"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
+    {
+      "id": "how-to-pick-the-top-weapon-for-every-firearm-category-in-gta-6",
+      "title": "How to Pick the Top Weapon for Every Firearm Category in GTA 6",
+      "summary": "Optimize your loadout by choosing the highest-performing gun in each major weapon class across Leonida. Following in-game stats ensures you invest your money into top-tier firepower.",
+      "tags": [
+        "GTA 6",
+        "Weapons",
+        "Loadouts",
+        "Ammu-Nation"
+      ],
+      "steps": [
+        "Consult Ammu-Nation stat sheets comparing base damage, range, fire rate, and recoil control across every class.",
+        "Select the top-tier sidearm with strong stopping power to conserve primary weapon carry capacity.",
+        "Prioritize an S-tier assault rifle with balanced spread and handling for general firefights and vehicle drive-bys.",
+        "Equip high-impact shotguns or compact submachine guns specifically for close-quarters building breaches and robbery getaways.",
+        "Equip your vehicle trunk or long-arm slot with a high-caliber rifle for distant threat neutralization."
+      ],
+      "sources": [
+        {
+          "title": "GTA 6, What Is the BEST WEAPON of Every Type & How to Get Them",
+          "publisher": "LunarGaming",
+          "url": "https://www.youtube.com/watch?v=Jza3XbSmJIw",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Every Weapon in GTA 6 Ranked (Don't Waste Your Money)",
+          "publisher": "KHS Culture",
+          "url": "https://www.youtube.com/watch?v=qQIMMMYZVTw",
+          "date": "2026-12-06"
+        },
+        {
+          "title": "Every GTA 6 Gun RANKED Worst to Best (Real In-Game Stats)",
+          "publisher": "vAnother Level",
+          "url": "https://www.youtube.com/watch?v=rdVVV-OSBGs",
+          "date": "2026-12-06"
+        }
+      ],
+      "updated": "2026-12-06"
+    },
     {
       "id": "how-to-bank-over-twenty-thousand-dollars-in-chapter-2-of-gta-6",
       "title": "How to Bank Over Twenty Thousand Dollars in Chapter 2 of GTA 6",
