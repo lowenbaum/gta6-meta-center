@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-12",
+    "updated": "2026-12-13",
     "newsSynced": "2026-11-22",
     "patch": "Patch 1.02 (Launch Week)",
     "summary": "Live rankings compiled from creator testing and guide site aggregation.",
@@ -445,6 +445,13 @@
             "rank": 1,
             "quote": "Pegassi Torero XO is easily among the top performing supercars in Leonida.",
             "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9zU2FPX0xaNk9SMnZIcXhCM1U1RGlOX0FjZ0lIVlc4eFVpN21yTlVfWGVHVkw2cFNRVWlXU3kxSkJqSUVMMEh3Q20za1I3M2h0b1E?oc=5"
+          },
+          {
+            "source": "SVG",
+            "kind": "web",
+            "rank": 1,
+            "quote": "Unmatched wedge aesthetics and phenomenal cornering grip make it an undeniable top-tier supercar in Leonida.",
+            "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE0yVTd5aWotMG1Id281WmpZVWhrd1Vna0xLWXBVZ2FNcC1iWWdFWjhQOWhVdDMxbDFDNDE4UERVQlViLU41UkR4YWFITzA3VzBWS3BKNEZUTlZoNmd3YzgzQg?oc=5"
           }
         ],
         "sample": false,
@@ -1811,6 +1818,13 @@
             "rank": 2,
             "quote": "A top-tier supercar choice for high-stakes getaways across Vice City.",
             "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRHZqRkZtS2lWYW9kSTBXUWNMeC1GTEd2LS1ISGlUWHdkdXppcng3bHJQNjFGLUl0eUdTUjlSZVBYc1k1emJoRGVaNGpXVXg5Z2V2VDN0T1REZExRU3NBQWdR?oc=5"
+          },
+          {
+            "source": "SVG",
+            "kind": "web",
+            "rank": 2,
+            "quote": "The Furia dominates coastal highway straights with instantaneous throttle response and razor-sharp steering.",
+            "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE93X21QNENVUVR2YzZqUXFQcVRpMTBXSjRRNl9xRDZUeG1FSXBwZ1R0a1AzU2JjMVNLbUVqS196OHZYSHVNVDBBdGZ5Zk40WXMtWF9EUFpDVHlmamprcURBOWdybk56b1ExVjlma1c5T1g?oc=5"
           }
         ]
       },
@@ -3037,6 +3051,13 @@
             "rank": 4,
             "quote": "GTA 6 is massive, and there are plenty of useful things you can miss!",
             "url": "https://www.youtube.com/watch?v=8xUEwCgqFMs"
+          },
+          {
+            "source": "Hazard",
+            "kind": "youtube",
+            "rank": 2,
+            "quote": "Pocket-sized explosive firepower makes this launcher devastating for clearing out incoming squad cars and roadblocks.",
+            "url": "https://www.youtube.com/watch?v=UJPtvLzc-3E"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/c/ce/CompactGrenadeLauncher-GTAOee.png/revision/latest/scale-to-width-down/320?cb=20250619201850"
@@ -3184,6 +3205,13 @@
             "rank": 4,
             "quote": "Every Weapon in GTA 6! (Full Weapons Showcase)",
             "url": "https://www.youtube.com/watch?v=V81P61mE4CQ"
+          },
+          {
+            "source": "KHS Culture",
+            "kind": "youtube",
+            "rank": 4,
+            "quote": "High rate of fire and tight spread make the Bullpup Rifle an exceptional primary for tight urban shootouts in Leonida.",
+            "url": "https://www.youtube.com/watch?v=qQIMMMYZVTw"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/3/34/BullpupRifle-GTAVee.png/revision/latest/scale-to-width-down/320?cb=20250619181544"
@@ -5795,6 +5823,13 @@
             "rank": 5,
             "quote": "Building up raw endurance early on makes sprinting across Vice City far less punishing.",
             "url": "https://www.videogameschronicle.com/guide/gta-6-the-final-flush-guide/"
+          },
+          {
+            "source": "Mobalytics",
+            "kind": "web",
+            "rank": 5,
+            "quote": "Hitting outdoor beach workout stations permanently raises stamina caps for prolonged sprinting.",
+            "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPbC1ySVRyTTN3SXFYOEFJamIyYmdQVVIzNkVEbWM4WEY3dUdiWEJ3M3UxcVR3V3NrTk5sODR4dExMUU5hMk5Ga0hnUVczWkk3d3ZYdEtGTkVPS05aTkw5Tmtmal8tSzFPaDliR1d4X08zbnhxWlVyU05iSXQwdUJfSlNubnAtbW8?oc=5"
           }
         ],
         "sample": false,
@@ -7211,7 +7246,7 @@
       "status": "confirmed",
       "source": "PCMag",
       "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5",
-      "added": "2026-12-12"
+      "added": "2026-12-13"
     },
     {
       "id": "grand-theft-auto-vi-s-in-game-satire-mocks-the-video-game-indust",
@@ -7221,6 +7256,26 @@
       "status": "confirmed",
       "source": "The New York Times",
       "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOcV9oUjlFVnJNNk5WWmJtX18za2Vib19mU21id1A0a3QxNy1Zb0EtWHJ0cmNvdGNYTXZCLTRqM3pUQWFmcjVxMG9kQ2RyWjVTdjlCaDBJU3VnU0kwSWZGZ2hncXRpeEptS1RmMVAyemY0LTlqaXU1MmtKWmoySG5sX3JOWQ?oc=5",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "why-gta-6-boat-chases-feel-clunky-and-frustrating",
+      "title": "Why GTA 6 Boat Chases Feel Clunky and Frustrating",
+      "body": "Polygon breaks down aquatic navigation mechanics in GTA 6, detailing why boat chases can prove unnecessarily difficult during water escapes.",
+      "cat": "vehicles",
+      "status": "confirmed",
+      "source": "Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0dOdnNFNVRDUE9RTThPZE1sUFhzX3BVLVZPY1NCRXBwSDgtZnAxdkpKR3J2TS1zdmMxYnRoVjhYOXZmZS0tZmg1WmJhMl9tVFFMbg?oc=5",
+      "added": "2026-12-12"
+    },
+    {
+      "id": "how-gta-6-plays-like-a-cozy-life-sim-with-weapons",
+      "title": "How GTA 6 Plays Like a Cozy Life Sim With Weapons",
+      "body": "GameSpot explores how deep open-world hobbies, ambient NPC interactions, and side activities turn Vice City into an unexpected life sim.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "GameSpot",
+      "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWSnFyVU1SVFV6Z0pKUE1vbjg4MkwtNUFjUWFnYW9BUnBWWmFNSVR5LU9nMlVnNFQtVndLWWltNUVJYzZyc0czMl9PX0F6UGFyd2JDaXBnUFNqc0FfYlJ5SE9ITHc1NFg2bWoxLXZHbWpQeW5BNTFodXAwT3ZCUlk?oc=5",
       "added": "2026-12-12"
     },
     {
@@ -7274,6 +7329,56 @@
       "added": "2026-12-11"
     },
     {
+      "id": "the-weeknd-and-michael-mcdonald-perform-gta-6-tracks-at-the-game",
+      "title": "The Weeknd and Michael McDonald Perform GTA 6 Tracks at The Game Awards",
+      "body": "A live stage collaboration at The Game Awards highlights original tracks written for the game's official soundtrack and radio stations.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Consequence of Sound",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkhrR3pVaFdTa19DQVR3dmNmaWNBbEtiMmxRcHVpUzhNLUhXcmdiUFZlbDcxaDkzQTA5UXlNWGFpOVBUWUtDeEgwWkRIUTVvTDFCdVZXSE9FSEgxQnM5VnZJakZ2RkZERWdxTTNXMTlTSGp6bTJCUzZjazdDeFRIbUdndDBLN29fOV9Gdk1KZ0hHNWh4OXN6YWZ3?oc=5",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "justice-composed-a-neon-noir-score-for-grand-theft-auto-vi",
+      "title": "Justice Composed a Neon-Noir Score for Grand Theft Auto VI",
+      "body": "French electronic music duo Justice discusses creating dynamic, synth-heavy background tracks that score heist missions and late-night drives in Leonida.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Los Angeles Times",
+      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGxLYjIzeTlzZ041WUFCckY4TEo4MVVoZGFveVhpcHcxYmpheU5YWlV1V0RkU3NTMUNadUl1VjExMDFqV3JTeGJubDUxWFV3SHlWQ2xGbl9nNlZ0U3R1VldZV3JmZ3c0X1pQcVdBQzVpb2xfRC1CTEVCbEVNM0trTk0yX3YzTFJocElEQ2hfTk4yZUxDZzdEc0VVTnZtZUVEU2FySHZtZzNUb0QyNXNuYkp4WEJ1MHVhMjRxZkZSdGRVX29nbTVnWg?oc=5",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "best-console-for-gta-6-ps5-vs-ps5-pro-comparison",
+      "title": "Best Console for GTA 6: PS5 vs PS5 Pro Comparison",
+      "body": "A technical hardware guide breaks down how Grand Theft Auto VI runs across base PlayStation 5 and PS5 Pro models to help players choose the best setup.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "shattered.io",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV1RBLVdXRFBTOGhrQ3dZTTYzWkdHbnpCMlZkQ2dSb01hamhHTVROZ0R3bGREQVdkNXNxQ1JLdFN3UFRTUy1ya1U3M2VGdHhvU2FoazdIY2FKc2lnelRKei1XcWU5OU5SaUt2Qk1fNXdYSnpBVjRuNmlkOE1odkpOT3h3?oc=5",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "gta-6-sweeps-top-honors-at-the-2026-game-awards",
+      "title": "GTA 6 Sweeps Top Honors at the 2026 Game Awards",
+      "body": "Grand Theft Auto VI dominates the annual Game Awards ceremony, taking home trophies for Best Narrative, Direction, and Game of the Year.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPX0s3ZnhpWHk4aUxOUjlKU0pBMEMzam9TMVdRcU9aMm9oTmRTSnhJMDBBRTI5cUtmcTJaR05WM3Joa1hhQndrZzRmVkVzTmxzTF9qbnlBOXRDQnZVWDdaTFJsRG1Ndk1jeV8wUWpBYW93TXEtS0VPVkl2aDQzdHBHOVBseHpLdGZxRmFucGVwTkNFVUF1SnJTaWJ4OHRaRTRMSmgzcg?oc=5",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "gta-6-captures-game-of-the-year-shortly-after-launch",
+      "title": "GTA 6 Captures Game of the Year Shortly After Launch",
+      "body": "Following a record-setting debut, Grand Theft Auto VI secures top industry honors and sweeps several premier Game of the Year awards.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "LiveNOW from FOX",
+      "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQbmdhNnBtZVlHeTZ0LWUyblpyR3drd0MtWFFFYkxzeVVMRlFNN2ZJc01JQVJ2MU9jd19aUDA4bzM2SEhQaGYtRXduWlgtWkhZYkRwVW9VTDlWdHJPT1JuWGlHZWJGQnN1N1BpeU5FQU5sWGc1WE5wMGw0cFFtUjRtQzBQZ0hxYXg1WE1vTlpwbUJmQnVUQXAwdlNuUnZ0YUU3VGk40gGoAUFVX3lxTE80VjFfbWN1NjktYy02cXJUQloyOURaY2xRVWFtSFlVVEFKYlY4RjBiSi03NjVpbmtIU2UxUHFHNHNPOWxBX2lUSHJzQ1FuX3lVekZyeGc2V2JoeVZTcEdmU0c4OWJNLThsdk9wNGZRVU5sVmI0X3FzX1hGZkFpZ2JINm56VUtNNWVCemV5X3pXX2lKa3NDcjh0NE9BUnhzalp6Z0RleWNwVw?oc=5",
+      "added": "2026-12-11"
+    },
+    {
       "id": "gta-6-should-you-kill-or-spare-arnold-what-to-know",
       "title": "GTA 6: Should You Kill or Spare Arnold? What to Know",
       "body": "A quick guide breaking down the consequences of sparing or executing Arnold, including how your choice alters future mission payouts and story arcs.",
@@ -7324,36 +7429,6 @@
       "added": "2026-12-11"
     },
     {
-      "id": "the-weeknd-and-michael-mcdonald-perform-gta-6-tracks-at-the-game",
-      "title": "The Weeknd and Michael McDonald Perform GTA 6 Tracks at The Game Awards",
-      "body": "A live stage collaboration at The Game Awards highlights original tracks written for the game's official soundtrack and radio stations.",
-      "cat": "world",
-      "status": "confirmed",
-      "source": "Consequence of Sound",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNSkhrR3pVaFdTa19DQVR3dmNmaWNBbEtiMmxRcHVpUzhNLUhXcmdiUFZlbDcxaDkzQTA5UXlNWGFpOVBUWUtDeEgwWkRIUTVvTDFCdVZXSE9FSEgxQnM5VnZJakZ2RkZERWdxTTNXMTlTSGp6bTJCUzZjazdDeFRIbUdndDBLN29fOV9Gdk1KZ0hHNWh4OXN6YWZ3?oc=5",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "justice-composed-a-neon-noir-score-for-grand-theft-auto-vi",
-      "title": "Justice Composed a Neon-Noir Score for Grand Theft Auto VI",
-      "body": "French electronic music duo Justice discusses creating dynamic, synth-heavy background tracks that score heist missions and late-night drives in Leonida.",
-      "cat": "world",
-      "status": "confirmed",
-      "source": "Los Angeles Times",
-      "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQSGxLYjIzeTlzZ041WUFCckY4TEo4MVVoZGFveVhpcHcxYmpheU5YWlV1V0RkU3NTMUNadUl1VjExMDFqV3JTeGJubDUxWFV3SHlWQ2xGbl9nNlZ0U3R1VldZV3JmZ3c0X1pQcVdBQzVpb2xfRC1CTEVCbEVNM0trTk0yX3YzTFJocElEQ2hfTk4yZUxDZzdEc0VVTnZtZUVEU2FySHZtZzNUb0QyNXNuYkp4WEJ1MHVhMjRxZkZSdGRVX29nbTVnWg?oc=5",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "best-console-for-gta-6-ps5-vs-ps5-pro-comparison",
-      "title": "Best Console for GTA 6: PS5 vs PS5 Pro Comparison",
-      "body": "A technical hardware guide breaks down how Grand Theft Auto VI runs across base PlayStation 5 and PS5 Pro models to help players choose the best setup.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "shattered.io",
-      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNV1RBLVdXRFBTOGhrQ3dZTTYzWkdHbnpCMlZkQ2dSb01hamhHTVROZ0R3bGREQVdkNXNxQ1JLdFN3UFRTUy1ya1U3M2VGdHhvU2FoazdIY2FKc2lnelRKei1XcWU5OU5SaUt2Qk1fNXdYSnpBVjRuNmlkOE1odkpOT3h3?oc=5",
-      "added": "2026-12-11"
-    },
-    {
       "id": "grand-theft-auto-vi-banned-in-iraq-following-content-review",
       "title": "Grand Theft Auto VI Banned in Iraq Following Content Review",
       "body": "Regulators in Iraq have banned the sale and distribution of GTA 6, citing cultural guidelines and mature themes depicted throughout the campaign.",
@@ -7384,6 +7459,16 @@
       "added": "2026-12-11"
     },
     {
+      "id": "gta-6-now-playable-via-cloud-streaming-on-samsung-smart-tvs",
+      "title": "GTA 6 Now Playable via Cloud Streaming on Samsung Smart TVs",
+      "body": "Players can now stream GTA 6 directly through Samsung Gaming Hub without requiring an Xbox Series X|S or PlayStation 5 console.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQTnp2U2g0TlVSeFFabGhKVzc1NlgtTGV6U0JFeUptWFRXV1JPYndpNEVJeklyRnZIdE1SYWRvRFhvYXJsTzNQOTU2UmtxaXBZT2RRTXRFUnpYOUFWRjZCa2xCMjlGSFpCZGtMeUtFNWxibkU0UWt3eEJOVmZOQjcwRkZWTHdhM1pjakFQX2dYRldGcWh4VmRlSjY4dFplbU5EdzF1YkhzVXZBMlY4cVZwNGVRTEt2SXlG?oc=5",
+      "added": "2026-12-10"
+    },
+    {
       "id": "overlooked-rare-weapons-in-gta-6-and-where-to-find-them",
       "title": "Overlooked Rare Weapons in GTA 6 and Where to Find Them",
       "body": "A weapon guide pointing out high-tier firearms and unique sidearms scattered across the map that most players run straight past.",
@@ -7391,6 +7476,16 @@
       "status": "reported",
       "source": "Forbes",
       "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTThYSVVRSmVuMzk2aEdQdGdISUxNcWxhTGhUbXpWZFEycUREaGthRXpRdk5UYkZpdmdDY09sOTd0a09YcDR4MUhEang3MVdvYmFRakJTNXU0OFdCdVZCZ1M0WXdGbnJtVlp4ek9aOEJpS1duVUdlVVJUZm96ZFFIUzRsMksxY2tUblZkUnFWSnFselVVcTB5aDBJX2dheGdzVER1R3ZMelgzZFk0ZlZMVXln?oc=5",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "creepy-x-files-inspired-side-quest-discovered-in-gta-6-swamps",
+      "title": "Creepy X-Files Inspired Side Quest Discovered in GTA 6 Swamps",
+      "body": "Players locate an eerie, supernatural side quest hidden deep in the wetlands of Leonida that pays clear homage to The X-Files.",
+      "cat": "eggs",
+      "status": "confirmed",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBQRWZzZ2pHeGFDUlh0QzRIdUU3cjNUbU9vQWktNm9rNlBiWGlBU3kwTTk5RFVfR19VWGZGUWNsVDV3OTRNZ3EzTmVhRVNBUTBsNjg1ZlpqZlNPRm9NUWNPeW1UWXdqTG4wbXcyNFFWME9lcVNZZVlEQ3M4WQ?oc=5",
       "added": "2026-12-10"
     },
     {
@@ -7451,6 +7546,16 @@
       "status": "confirmed",
       "source": "GamesIndustry.biz",
       "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNNkRHc1BuN0lwRWt4bTlyYUttZVZjTm9aSjNKOVV4V0RVYzVMVmpnRlRfSmU3MFVvajVtSWY2YUJvYmFzanBUSGhiNDFpRE13elhudGZwM09VVUZ6YW1ST05UUHJ2bEM1dlhUZXoybjA1amR0NXVPRlpvRDJZbDdRZklDd2E1c0ZrcWhyMXdRQVFWbDVjenFtem1GTGFYTVhiVVdXNS1QTmRsNlcxNUxDLUFLdDJGaS13bC0yQw?oc=5",
+      "added": "2026-12-10"
+    },
+    {
+      "id": "michael-mcdonald-son-co-wrote-original-gta-6-track",
+      "title": "Michael McDonald Son Co-Wrote Original GTA 6 Track",
+      "body": "Musician Michael McDonald shares how his son helped compose an exclusive track for GTA 6 after being banned from playing the series as a kid.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Consequence of Sound",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kT3VZZmNTYkdkZVB5eTVXOTNSWUZLNk80VDdMOEFuYVQ3cVFEdlJhSHdscXloTnNZMkh6c1ZtV2xYUWs0U2xUbkNxNnZoOTNqckotSVlLYmxMNGpyY2lJMFZ5UzNWZFNkalFhRTc3c3BuZw?oc=5",
       "added": "2026-12-10"
     },
     {
@@ -7554,6 +7659,36 @@
       "added": "2026-12-09"
     },
     {
+      "id": "every-record-gta-6-could-break-at-the-game-awards",
+      "title": "Every Record GTA 6 Could Break at The Game Awards",
+      "body": "Industry forecast tracking the nominations and potential historic sweep for Rockstar's blockbuster at the annual showcase.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "Variety",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHY3ZHBNa19PVzExYlNLeEZUajhQeXZ0Qjhud3Vqa2g1aWpOSTdwcjBzSHptU0c0WlEyX2dFdjR1QURIa2VMclliYWFFMGJDbkNhbzBCZEUyS04yZm9CT3VpTlltTTlheGVCWnNPTkNEajBEX28yYTk4c29IMkgwaTVJc1BWWDUzeWlISWtmalVqVkE?oc=5",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "max-manhours-bro-location-guide-unique-rewards-in-gta-6",
+      "title": "Max Manhours Bro Location Guide: Unique Rewards in GTA 6",
+      "body": "Find the eccentric fitness guru Max Manhours Bro in Leonida and claim unique stat-boosting gear using this map walkthrough.",
+      "cat": "items",
+      "status": "confirmed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE05OVM2UmtRSTBvaTE5NHEzaFNjOHAxR05BM290T082azMtMjZRdVJsN1FPUWNFcDZWTjdLX1U3bmVOSzkxRFBOd3JRVkR2VHZCblRNQ1I4dmdjQVNMTC05ZG9MVFAxZjJjeVpvMmNyWW5iUQ?oc=5",
+      "added": "2026-12-09"
+    },
+    {
+      "id": "how-lucia-story-tackles-the-second-generation-immigrant-experien",
+      "title": "How Lucia Story Tackles the Second-Generation Immigrant Experience",
+      "body": "A breakdown of Lucia's complex backstory in GTA 6, detailing family tensions and cultural duality written into Vice City's plot.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Kotaku",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPcXNlekVBb2FjOTBSamw2QUF1Y3BKTzFhYi1BQXU1WndNQms0cWZfc2JTSXVRdWxCMjVoTFo3RnVWSXlRRVFLbXNzeW9vYmpRM0NYa1hIZmt1S3RWZ0VqcEQ0Sl9PMnRYbVpUVjRUREtRWS1OSGNFTXJseW11dDhXYXZiRTh1c1F2UFRYb1poOWpVVlU1MExVb0tSeVdGS21zTzh5dm5B?oc=5",
+      "added": "2026-12-09"
+    },
+    {
       "id": "gta-6-features-a-disturbing-chapter-2-mission-hidden-in-plain-si",
       "title": "GTA 6 Features a Disturbing Chapter 2 Mission Hidden in Plain Sight",
       "body": "A guide revealing an easily overlooked side mission in Chapter 2 that takes players through one of Vice City's darkest narrative side stories.",
@@ -7591,16 +7726,6 @@
       "status": "reported",
       "source": "Westword",
       "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxORGtWVmNvOHgwZ1BkLVQ5OHBTakExWDVKQnJtNTlSQTdCTDNCaUloWVdhSDcwbUxFV2QxMDJyeHU0M3pJSGdyUFdQTDh1SXc0RXp0eVA0M0JTY3hmNGxPNGluTE5taTdUUE5rcVBkLXdvdXBwMXMyTmpMRU4tVUxtUFR4NFpWTDhIajFGTlRfM1B5SWRzRzhWWlliMEpkZUlS?oc=5",
-      "added": "2026-12-09"
-    },
-    {
-      "id": "every-record-gta-6-could-break-at-the-game-awards",
-      "title": "Every Record GTA 6 Could Break at The Game Awards",
-      "body": "Industry forecast tracking the nominations and potential historic sweep for Rockstar's blockbuster at the annual showcase.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "Variety",
-      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPTHY3ZHBNa19PVzExYlNLeEZUajhQeXZ0Qjhud3Vqa2g1aWpOSTdwcjBzSHptU0c0WlEyX2dFdjR1QURIa2VMclliYWFFMGJDbkNhbzBCZEUyS04yZm9CT3VpTlltTTlheGVCWnNPTkNEajBEX28yYTk4c29IMkgwaTVJc1BWWDUzeWlISWtmalVqVkE?oc=5",
       "added": "2026-12-09"
     },
     {
@@ -7754,16 +7879,6 @@
       "added": "2026-12-08"
     },
     {
-      "id": "gta-6-glitch-maxes-out-jason-and-lucia-s-relationship-in-seconds",
-      "title": "GTA 6 Glitch Maxes Out Jason and Lucia's Relationship in Seconds",
-      "body": "A fast dialogue loop trick lets players bypass the slow romantic progression bar and max out protagonist affinity early in the story.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11VGUxU2x0WlpwYnpzNTNUQ29GcFEtUDBFZ3BhU3drZ2FhTFNEUXo1NlNuZlVKalQ3dzBjSmoxc0lNM2F5RERNeHQ3UnFRVzltRjF4UlFQeE02TFlwUFlSb3hTQkg5U2lnQmc?oc=5",
-      "added": "2026-12-07"
-    },
-    {
       "id": "grand-theft-auto-vi-review-a-bloody-boundary-shifting-reclamatio",
       "title": "Grand Theft Auto VI Review A Bloody Boundary Shifting Reclamation",
       "body": "A glowing critical assessment praising the satire, narrative ambition, and technical milestones achieved by Rockstar.",
@@ -7781,6 +7896,16 @@
       "status": "reported",
       "source": "CNBC",
       "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNOE5vLTZZRFNYa0szMzNDVy1xVDRleldhdTFjWlZpUTlrSnFtOTZNcUZGV0I2cE51T0VjbEFqSG4xUmNtOU5xTEVWZWRvRUdlT0dWVkpMdXFZckhmMS1HUUZiakhlRGJQNGV0SmpwYkxUclEyN0c0emU0TTBZcXo2U2VDbzF3YUluSXo1aU1OV1hBdkU3cVlrekVVbno0N3Z3bHBSdVJ5UHphSHk0ZUs4OVF6RQ?oc=5",
+      "added": "2026-12-07"
+    },
+    {
+      "id": "gta-6-glitch-maxes-out-jason-and-lucia-s-relationship-in-seconds",
+      "title": "GTA 6 Glitch Maxes Out Jason and Lucia's Relationship in Seconds",
+      "body": "A fast dialogue loop trick lets players bypass the slow romantic progression bar and max out protagonist affinity early in the story.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE11VGUxU2x0WlpwYnpzNTNUQ29GcFEtUDBFZ3BhU3drZ2FhTFNEUXo1NlNuZlVKalQ3dzBjSmoxc0lNM2F5RERNeHQ3UnFRVzltRjF4UlFQeE02TFlwUFlSb3hTQkg5U2lnQmc?oc=5",
       "added": "2026-12-07"
     },
     {
@@ -7964,6 +8089,16 @@
       "added": "2026-12-05"
     },
     {
+      "id": "gta-6-officially-slated-for-additional-platform-release-in-march",
+      "title": "GTA 6 Officially Slated for Additional Platform Release in March 2027",
+      "body": "Polygon reports on Rockstar's confirmed roadmap expanding Grand Theft Auto VI availability to future hardware revisions in early 2027.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "Polygon.com",
+      "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFAtbVhaYVNfcWlweUZ5WjYyV2ZKcUVKc0tqYjBodnlDVmtyTW9nVjRLVWZPblF0SU5iQmhzd2RZMWNNOEhDZ0RJb3lPLTZMalBKcFQ1b3JwX1lFQlhvX1hCS1hUdWRqU2U1NkFv?oc=5",
+      "added": "2026-12-04"
+    },
+    {
       "id": "gta-6-car-tier-list-best-vehicles-ranked-by-class",
       "title": "GTA 6 Car Tier List: Best Vehicles Ranked by Class",
       "body": "A complete ranking of top vehicles across sports, off-road, muscle, and getaway classes, highlighting top speeds and handling profiles.",
@@ -8051,6 +8186,16 @@
       "status": "confirmed",
       "source": "TechRadar",
       "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxNMExNcEU0NzJsRWRQQmpwWGs0amExZ0JjVnlTaFZSMGtUd1BvZzRvU19RZ1pndDQwVGNESXFVZ0pjWGhPeHEwZTJqcm01RnFZSmhZeWJYcTBDSk9ad0VYaGRRSVQ5UUk4TGlPWWEzU0JBek5NWWpFaGoxV0tnVHBnNjkyZTMyYlJwWGVuQlBxNFN5VjRTd2psS2owQVBrNGIwZFJmVjdJZ3JLTnJSZE1NUXQxSEIxSDhBWkJVZmU2NFZISzZkYXdaYVpVUV9oV3NrUnhhQWpKTkdHaW5WQ3pNYm5pdjVUVFFYNTg1NVdqNmNqS0lYN0RtQ21uRFNIMkFLNDJKRVVkd05DVnlNZ0NsOG85Z2RqU0d0VWl4Q2dadFd5R0NSdG5kc0dNX2d4M3ZsdW5LNjR3?oc=5",
+      "added": "2026-12-04"
+    },
+    {
+      "id": "watch-carly-rae-jepsen-play-through-gta-6-run-away-with-me-scene",
+      "title": "Watch Carly Rae Jepsen Play Through GTA 6 Run Away With Me Scene",
+      "body": "Pop icon Carly Rae Jepsen streams her reaction while playing the Vice City mission set to her hit track Run Away With Me.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Game Informer",
+      "url": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPZW54bmJMY2dzdGJDZDZTRGVXdktqbk9NNGFsQmZ1RWhneWdzRE11LS1DOVVXYjlfUzM0cHhUdmlCa0NsSi16em5BcG5hZlhVZk9TZHVEeEtzRmtCTUk0b2xHNWtaQ0dCQzFMMV9OMjR1aVlFYjluWDhhS05FY2U5YTdDUUdSOC1JZ3RndVJPdlhnOFJXS0pEQWN2aTM1ZXBlcngxejBiTXd3cDdMekh5MlhIRHlMTm9HWkFlYg?oc=5",
       "added": "2026-12-04"
     },
     {
@@ -8492,119 +8637,71 @@
       "source": "The Guardian",
       "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPdHF0dkMzdVdVTVdtRjBCME9WcU1ydElVSzBseTRUN2dsTFFFZ3FfamF2bGUtSmxudWJ6V3RpSExURHQyQllGTXY5SU1SYl8wZzhkY0hLN3I1Y19BMFEyaW9QR2JMS012SzVmZ3FFS0FYMlFsY2dHLUFTR1lab19CSVgzYXFWaHlPWDEycXRWWXVfdFJsWXZyVlBLalFNZXluX1NWRGtVaW5RNTY2dHEzV084N2tla0lpNXd5cnJJa3V6RnlzamRiUUZCajM4ZUpD?oc=5",
       "added": "2026-12-03"
-    },
-    {
-      "id": "grand-theft-auto-vi-wildlife-compared-to-real-florida-conservati",
-      "title": "Grand Theft Auto VI Wildlife Compared To Real Florida Conservation",
-      "body": "Environmental advocates examine how the virtual ecosystem reflects real-world struggles to protect endangered species in Florida.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Earthjustice",
-      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPOFFpRzV4SzdFN20yenBuSWFydTQtZzRQaW54MmtDQk1KNXdFdnN0QkpNajhUdFJOd3ZSbTItdW1nODVQVHRtcng5Q25UdjVkUUFyQVQ1RHZ4MzFidHRvSXJVRlNUdkVoNVJpNXBNSXBxSjdGbGRtTC1uQm1iUnhLdUgyVE5IMGpheGx3YmNhRVpBZmZQOF9CVXctVmE2elozVVF6UU9NTzFCNUk3QW84Qno4bXZSMnprQ3UwN2pyRXEyTmhUM09vbTFUZTBEQWM?oc=5",
-      "added": "2026-12-03"
-    },
-    {
-      "id": "why-take-two-maker-of-grand-theft-auto-vi-should-consider-sellin",
-      "title": "Why Take Two Maker of Grand Theft Auto VI Should Consider Selling Now",
-      "body": "Financial analysts weigh the massive peak valuation following the game launch against future market uncertainties.",
-      "cat": "world",
-      "status": "reported",
-      "source": "The Information",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQQ1dYQlhySGZNU3ZZak9VZ0Z6OG90eEFIRDdMdGRCRzFzMHhpNkVOem5TbHRDOUlDMl90RF9vc0FBb2M1TXNScmxYV0hCY2VQdGRJRlVtSlJCYzhCYzdxdkVPd2hxU3RKVDZib2xjeVJCbHF2RGVlNy1qMEhaZ2JxWW1uNVg2czVzcWlmcGFBYVJodm9pMDZ3S2FiSQ?oc=5",
-      "added": "2026-12-03"
-    },
-    {
-      "id": "gta-6-guides-hub-how-to-do-everything-in-grand-theft-auto-6",
-      "title": "GTA 6 Guides Hub How To Do Everything In Grand Theft Auto 6",
-      "body": "Your ultimate master reference for navigating every mission side activity and collectible hidden throughout the massive open world map.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "GameSpot",
-      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNdFF6UnluN3ZuRllodngxaTJFTnlXZmdxSzR1Q0E0U1NzQS16eWFOeWtxdjV5Wmd6QUlIanlfVUtHdG1Eel93cjdNRlVCMVdNandnc2ktdTV6VnRNRVhsX1M2NkxRMXJPaFd1ZXVLM1A0SzBoX0wxMXh4a21iUWkyakxrTjIyazExbU1wTDVrWktoejdveHpLSnhn?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "grand-theft-auto-vi-available-now",
-      "title": "Grand Theft Auto VI Available Now",
-      "body": "The official release announcement from Rockstar Games confirming the worldwide launch of the highly anticipated open-world title.",
-      "cat": "launch",
-      "status": "confirmed",
-      "source": "Rockstar Games",
-      "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBtaFUxS2pNTHhQbEVpS1BJdWUyR0NSaU1ZSDZURVFxWVVkYmVyQjJBclNXbzVXQlNMZ1VXdHh3aW5xMUF4RU8xenk0YkxWRkVwdnc?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "rockstar-employees-rejected-union-over-gta-vi-bonuses-and-bad-ti",
-      "title": "Rockstar Employees Rejected Union Over GTA VI Bonuses and Bad Timing",
-      "body": "Internal workplace reports detail staff decisions regarding unionization efforts during the final crunch stretch.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Bloomberg.com",
-      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPaWd2WTNTenF4cGw4eEUxYTlDV2Z4ekY0RGhIUXQzR3NHOWNEZXRlai1IY21yTTMxdGJsV0FMbVZGSmJyb05ENEtNRVl0Q3JlNm5qdVpGY0RnTE1ZWGtOUFlUTEFtTmh3NmR3LUVPX3p5VzB6Q3lCaEVJTGJOMkpqdGMwM21fMUtQcnQ0R2d3czNGYnJDa3BtY2RDcnhEeENaak9Gd0RyV3pDYjdBc25CR1JjajNpTTVIY243U0Z3Vldydw?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "forget-crimes-gta-6-players-are-spending-hours-on-its-most-peace",
-      "title": "Forget Crimes GTA 6 Players Are Spending Hours on Its Most Peaceful Activity",
-      "body": "The community shares viral clips of relaxing leisure activities, wildlife photography, and nature exploration hidden within the massive map.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Polygon.com",
-      "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1ZbGh0RlJJWHFGVFQwdTRwb3BnRTJDd1dWLThTRXNVWWlrcTdibHpxWHI1Njlac3pnbnk4cndROExUOG5MeWdhUXh6MEgxbG5NM29uczFPRE5yZXM4UHRJVQ?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "the-best-fake-tv-shows-in-grand-theft-auto-vi",
-      "title": "The Best Fake TV Shows in Grand Theft Auto VI",
-      "body": "A rundown of the most hilarious parodies, commercials, and programming found on in-game television screens.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "The Hollywood Reporter",
-      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNd1BsN29zMjBabmZrSHFnWGdpcHB2SDhod3hRM1VOdG5aSXBjMW9ES1BIY1V5bS0yZFY0M0ctM2VDTmU2c2J1VHdnb041X3JFMXcwN0N3UkVKY0JCRXU5N2dBQXlqNFJrOTFPb0dCVEpGc3FsX3lKTF9BVW9rWXpOZW83dzBYVkF6STNLSFlBSEdPNlloaFFHaU5vcU8?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "game-mode-grand-theft-auto-vi-is-finally-here",
-      "title": "Game Mode Grand Theft Auto VI Is Finally Here",
-      "body": "Public radio features a deep-dive discussion on the cultural footprint and technological achievements of Rockstar's newest title.",
-      "cat": "world",
-      "status": "reported",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNaHNEbE1jMkZCMkhSNFg5SDRsV3RTNVo5WnhVRWtLR0prWmU3b1IwMGtCYlRyQ29FUW8xUVZIYkZaSGwxQm9idGpQUWt0dXcxSi1iLUF2Z1VSTjZwekZid2RuREZCN2NFbVotMjFNOWtWbVFfUjBYN2JFbEtlcXplemJTM0FTVG1NWHFzV29ZTGs5T3B6?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "where-to-find-jasons-first-car-you-thought-you-lost-in-gta-6",
-      "title": "Where To Find Jasons First Car You Thought You Lost In GTA 6",
-      "body": "Forbes provides a quick directional guide to help players track down Jason's missing starter vehicle after early missions.",
-      "cat": "vehicles",
-      "status": "confirmed",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPMWJKNXNJNUFVMFZvZW1XbTh5cWlBOTlZOExQeVJoUnFXMXVaRXR5VzRfamtPd0kzMTFXV1ptLVcyaDVxODlMdjBiMVI3cURPWEVhdVBxQ3lBNGdTQjJrWXFCUGQ1VFp6c091cDRlSlZWVTVWc1ZyRVM2ZzBHZHFrd0Qya1VjajgyVFM2RXVsV1RjbnhpNThMZWNxZFp4Ni11bUpGOE9jN0NCQXdzQnhIYQ?oc=5",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "gta-6-becomes-biggest-us-physical-launch-since-tears-of-the-king",
-      "title": "GTA 6 Becomes Biggest US Physical Launch Since Tears of the Kingdom",
-      "body": "Even without a disc in retail packaging, GTA 6 has topped US physical sales charts, marking the biggest boxed launch since May 2023.",
-      "cat": "launch",
-      "status": "confirmed",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/gta-6-best-selling-physical-game-zelda",
-      "added": "2026-12-02"
-    },
-    {
-      "id": "gta-6-in-game-radio-ads-hint-at-dynamic-holiday-content",
-      "title": "GTA 6 In-Game Radio Ads Hint at Dynamic Holiday Content",
-      "body": "Players have uncovered time-sensitive holiday advertisements airing on Leonida radio stations, pointing to seasonal world updates.",
-      "cat": "eggs",
-      "status": "reported",
-      "source": "Eurogamer",
-      "url": "https://www.eurogamer.net/grand-theft-auto-6-thanksgiving-holiday-radio-ads-secret-content",
-      "added": "2026-12-02"
     }
   ],
   "posts": [
+    {
+      "slug": "gta-6-award-sweep-pc-port-gameplay-update",
+      "title": "GTA 6 Dominates Award Season While PC Port and Gameplay Nuances Surface",
+      "dek": "Fresh legal filings point to a PC launch as Vice City sweeps critical honors and players dissect Leonida mechanics.",
+      "author": "Beat Six Staff",
+      "published": "2026-12-13",
+      "updated": "2026-12-13",
+      "tags": [
+        "GTA 6",
+        "PC",
+        "Game Awards"
+      ],
+      "sections": [
+        {
+          "h": "Historic Sweep at The Game Awards",
+          "p": [
+            "Grand Theft Auto VI claimed the industry crown by securing Game of the Year alongside seven other trophies during the annual awards ceremony. Rockstar converted historic critical momentum into an eight-win sweep, underscoring its cultural dominance across multiple competitive categories.",
+            "For community members, this industry-wide validation confirms that Leonida represents a new benchmark for open-world scope. The recognition affirms how effectively Rockstar blended massive production values with sharp character narratives and unprecedented world density."
+          ]
+        },
+        {
+          "h": "Legal Filings Confirm Eventual PC Port",
+          "p": [
+            "Console exclusivity will not permanently lock out desktop players, according to recent copyright actions submitted by Rockstar. Legal paperwork targeting unauthorized conversion attempts confirmed that an official PC release is being prepared following the standard console rollout window.",
+            "While official release timing remains under wraps, this paper trail offers reassurance to players planning future hardware builds. PC enthusiasts can eventually look forward to tailored control schemes, ultrawide display support, and enhanced graphical settings once the console priority period concludes."
+          ]
+        },
+        {
+          "h": "Navigating Open World Depth and Water Pursuit Quirks",
+          "p": [
+            "Beyond the awards stage, players actively exploring Vice City are encountering an environment that doubles as an intricate life simulator. Deep ambient routines, unexpected hobbies, and rich civilian interactions allow protagonists to settle into cozy downtime between intense armed score attempts.",
+            "At the same time, players have identified rough edges during high-speed water escapes. Wave turbulence and heavy steering mechanics frequently make aquatic getaways feel clunky, meaning smart players should plan terrestrial vehicle handoffs rather than relying entirely on boats to evade law enforcement."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTA 6 PC Release Confirmed in Copyright Complaint Against Unofficial Ports",
+          "publisher": "PCMag",
+          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQU2tHY0xXLWtNd195VHA1OVV2cGI5TkZaNGFBdG1HdlRVQ0czenRPRDk3ZWl1ZFRNWGRqdTdfa1dacHZxNlJBY3dGTEE3TVNqSVM1a1FZU2NLMm40X1hZa18wQmtQQVg0aXJMa093anhlbmowSTZRZV9nd1I1VTY1X0FlX0VtOXNJMVV4NzY2bVotLWNtVU1UOW55YzdyeGxOMjM4?oc=5",
+          "date": "2026-12-13"
+        },
+        {
+          "title": "Why GTA 6 Boat Chases Feel Clunky and Frustrating",
+          "publisher": "Polygon.com",
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE5CV0dOdnNFNVRDUE9RTThPZE1sUFhzX3BVLVZPY1NCRXBwSDgtZnAxdkpKR3J2TS1zdmMxYnRoVjhYOXZmZS0tZmg1WmJhMl9tVFFMbg?oc=5",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "How GTA 6 Plays Like a Cozy Life Sim With Weapons",
+          "publisher": "GameSpot",
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFBWSnFyVU1SVFV6Z0pKUE1vbjg4MkwtNUFjUWFnYW9BUnBWWmFNSVR5LU9nMlVnNFQtVndLWWltNUVJYzZyc0czMl9PX0F6UGFyd2JDaXBnUFNqc0FfYlJ5SE9ITHc1NFg2bWoxLXZHbWpQeW5BNTFodXAwT3ZCUlk?oc=5",
+          "date": "2026-12-12"
+        },
+        {
+          "title": "Grand Theft Auto VI Sweeps Game Awards With Eight Wins Including GOTY",
+          "publisher": "NBC News",
+          "url": "https://news.google.com/rss/articles/CBMipAFBVV95cUxORUNHWWp6UGFvZFo2eEVMRzZkYlc0UFZWQlh4Y3J3anR0STZRbnM2b3ZpdWF2Vk9kMTlUODdjMjlNcExxYldXOGJ3ODF0WHdrUjNweHJtc0J3Tl83TUFqWEpwbFdidlBueEY5TEl5ZGNaUVdJNDNkLWoyenVGT2ppZm1CNHRadmJkQVV1S25DY3lhbUwxbVBmSURSNmNBSy1nTUgwTQ?oc=5",
+          "date": "2026-12-11"
+        }
+      ]
+    },
     {
       "slug": "gta-6-game-awards-sweep-pc-release-briefing",
       "title": "GTA 6 Sweeps Game Awards as PC Port Evidence Mounts",
@@ -9949,6 +10046,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-13",
+      "text": "Daily refresh: +23 news stories, +0 GTA 6 Meta items & +5 critic rankings, 1 cited article."
+    },
     {
       "date": "2026-12-12",
       "text": "Daily refresh: +29 news stories, +0 GTA 6 Meta items & +4 critic rankings, 1 cited article."
