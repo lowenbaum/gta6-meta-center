@@ -1,6 +1,6 @@
 {
   "meta": {
-    "updated": "2026-12-24",
+    "updated": "2026-12-25",
     "newsSynced": "2026-11-22",
     "patch": "Patch 1.02 (Launch Week)",
     "summary": "Live rankings compiled from creator testing and guide site aggregation.",
@@ -2785,6 +2785,13 @@
             "rank": 3,
             "quote": "Devastating in close-quarters combat inside Vice City interiors.",
             "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xejVfbWxCM2FaclB4OVc3STdfbTRkVUVYNWVoTEJ4ZUY0UUF6SFduU3l3QnBTbHhHNWczX09kMDV1a0dCR1U2dVI3Yi1uLVJUbDhYTS1XaTJPSTh3MHN4S3F1ZHdBZmN4Q1l0MXdTTTIxTVgwR2RlWDA1Zw?oc=5"
+          },
+          {
+            "source": "PC Gamer",
+            "kind": "web",
+            "rank": 2,
+            "quote": "Reliable stopping power at close quarters and easy early acquisition from law enforcement vehicles make it essential.",
+            "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9KbDRQZ1JKWDV0b2hpODhMdjU5NG0tM1lLQjdQdDQ4ZVBxSkZOaWxUMVVFXzhaekVtczFCRHlvZjY2UDNaSUgydmFsZk0wVEhqam1fU3lQNnpuTlhKYzBGenREWDNnRWFMREJvS0VMc2x2NURGNVdHMDNGQ0Q?oc=5"
           }
         ],
         "sample": false,
@@ -2968,6 +2975,13 @@
             "rank": 1,
             "quote": "Absolute highest damage for long-range engagements across the Vice City map.",
             "url": "https://www.youtube.com/watch?v=jgkxb6ereCw"
+          },
+          {
+            "source": "The Tab",
+            "kind": "web",
+            "rank": 1,
+            "quote": "Unmatched stopping power at extreme distances makes the Heavy Sniper mandatory for eliminating long-range targets.",
+            "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPYXBBM25NbTgyRVQ4OW4zLW5rNDhURXYtOFVEd0RkVG1IV0RraV8xUU5RQmoxaTlVUFFKZm4yTWNUTVplZVc0a1otWENISnhNOTJSeDZpa19mTWhWamlvMF9FX0x4eTZaOFo2NkRHWlJ6QkJlR2lRWkFiU2Y5TTZqaWNMakx3VFBJMjhkWFNEdjNuc0lscmFwUHI5MjBPNGlZSVV4UE5Pbm1Qc1ZsZ0c2Vw?oc=5"
           }
         ],
         "sample": false,
@@ -3289,6 +3303,13 @@
             "rank": 2,
             "quote": "Pocket-sized explosive firepower makes this launcher devastating for clearing out incoming squad cars and roadblocks.",
             "url": "https://www.youtube.com/watch?v=UJPtvLzc-3E"
+          },
+          {
+            "source": "LunarGaming",
+            "kind": "youtube",
+            "rank": 2,
+            "quote": "Devastating vehicular destruction in a compact package that easily clears out clustered enemy reinforcements.",
+            "url": "https://www.youtube.com/watch?v=Jza3XbSmJIw"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/c/ce/CompactGrenadeLauncher-GTAOee.png/revision/latest/scale-to-width-down/320?cb=20250619201850"
@@ -3821,6 +3842,13 @@
             "rank": 6,
             "quote": "A dependable starter sidearm with snappy handling, though quickly superseded by heavier calibers.",
             "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5UR1V5ci1yeDVhOERIeXp0Z2xJVlUya282LTZ4Xy13OGdkdEtEMDVrVXJRekE3b2RmeU43Q3RucEtsd0NGamZwTVg3VDBYVlhNUDBicGF4MFpidnJwZ3cyUWFSYmp6YWVyTUNKX0gxNzU?oc=5"
+          },
+          {
+            "source": "Dot Esports",
+            "kind": "web",
+            "rank": 5,
+            "quote": "A solid and dependable backup sidearm, offering decent capacity and accuracy until heavier weaponry is unlocked.",
+            "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1xejVfbWxCM2FaclB4OVc3STdfbTRkVUVYNWVoTEJ4ZUY0UUF6SFduU3l3QnBTbHhHNWczX09kMDV1a0dCR1U2dVI3Yi1uLVJUbDhYTS1XaTJPSTh3MHN4S3F1ZHdBZmN4Q1l0MXdTTTIxTVgwR2RlWDA1Zw?oc=5"
           }
         ],
         "image": "https://static.wikia.nocookie.net/gtawiki/images/0/06/CombatPistol-GTAVee.png/revision/latest/scale-to-width-down/320?cb=20250619123448"
@@ -7722,6 +7750,16 @@
   },
   "news": [
     {
+      "id": "gta-6-car-tier-list-best-vehicles-ranked-by-class",
+      "title": "GTA 6 Car Tier List: Best Vehicles Ranked by Class",
+      "body": "A comprehensive tier list ranking the fastest supercars, muscle cars, and off-road trucks based on raw stats.",
+      "cat": "vehicles",
+      "status": "confirmed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRHZqRkZtS2lWYW9kSTBXUWNMeC1GTEd2LS1ISGlUWHdkdXppcng3bHJQNjFGLUl0eUdTUjlSZVBYc1k1emJoRGVaNGpXVXg5Z2V2VDN0T1REZExRU3NBQWdR?oc=5",
+      "added": "2026-12-25"
+    },
+    {
       "id": "how-to-unlock-all-cheat-codes-in-gta-6",
       "title": "How to unlock all Cheat Codes in GTA 6",
       "body": "A complete list of working cheat codes and console inputs to spawn weapons vehicles and manipulate your wanted level easily.",
@@ -7730,6 +7768,46 @@
       "source": "Rock Paper Shotgun",
       "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBFeWJsNDdxRTFVaXhYUVNzOEhPTTJFakxMVlIxTk5qN2I0ODZIOGl5bXptcDcwMXJkLTc4SkYyTWtxZEdjSGxudWN1NDc1UEZmNWdCNkowLVRSUXZqVlg4?oc=5",
       "added": "2026-12-24"
+    },
+    {
+      "id": "emergency-physicians-urge-rockstar-games-to-ban-hospital-violenc",
+      "title": "Emergency Physicians Urge Rockstar Games to Ban Hospital Violence in GTA 6",
+      "body": "Healthcare workers voice strong concerns over violent interactions occurring within in-game medical facilities in GTA 6.",
+      "cat": "world",
+      "status": "reported",
+      "source": "FOX 13 Tampa Bay",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUElibWpVSDM2bldrR0p1ZnF2SjkyVEtMV2NJT001b3NyRVNsV253SGc4T0NEdE5HcjBUZEFkbkxvMHBUaS1EY2Q4Sl9ZejdmYWsycWlGbmZ2cWV0TS04a2Q1SElMbkFLT1dWcUNRZUJPT2xrYWJhZU01MUFXY01zY2JFTWRMU1J1cUJBWTUtaW56d0JZWFkxQ2tfdGx2NFBSVzdhQklldG40VVBTdXgwS1Ywa9IBuAFBVV95cUxQMUNpdHE2Y1Y4djlsdkNBaVlfY1J2X191UFo0X3NlR0xpa1dFeXFRTFJpTXpILXRqMnU5VFU4OHk1OW9RUkJhVFN2TEw0WDMxZUNMVmp2dk5CRVB6Q3dTZG4wemtULV9NeWhhajVwU1hNSXpfTWdUQkpvdks4S0YwaVU1NHQ4QTlHWnkzbTFlZGZGWGZxTE14dWs0QTJLOW1Gb0dTZ2VTRGh0X0s3RG1jZ2ZVMklmNjJN?oc=5",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "grand-theft-auto-vi-loves-sports",
+      "title": "Grand Theft Auto VI Loves Sports",
+      "body": "An exploration of athletic mini-games, sports culture, and recreational pastimes built into Leonida in GTA 6.",
+      "cat": "world",
+      "status": "reported",
+      "source": "Defector",
+      "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE9RbmNQQm8ycHRPOUhXS1dkNGo4NXNLTDk3UkJZd050b0xfY0NtTU5WWHZVM1N6dGNnUElBaWNJSy0zakZMQ19qYTg4cDJXQnlOM2NpYlBfaEsyZHA5dEI4bDNWZw?oc=5",
+      "added": "2026-12-24"
+    },
+    {
+      "id": "is-gta-6-down-why-online-services-aren-t-working-right-now",
+      "title": "Is GTA 6 Down? Why Online Services Aren't Working Right Now",
+      "body": "Widespread server instability and platform authentication bugs cause connection outages for GTA 6 players.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "Mashable",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kdDZESUQ5b0hjUFM5bWpqZGJPbXR3WUZpT2JnbVlkTUlpa1ZMQXo0TVlZNEdPV2tKMTZ2S1BncHB4QTBoaUsyTkFvQndSb1dnSUxSeTRpZmZFQjhIM2x5QUtTZ2s2Ulc1c01Kc19WZ2JfZw?oc=5",
+      "added": "2026-12-23"
+    },
+    {
+      "id": "no-gta-6-players-cannot-explore-leonida-after-the-ending",
+      "title": "No GTA 6 players cannot explore Leonida after the ending",
+      "body": "Clarification on why certain areas of the map become restricted after the credits roll and how Rockstar justifies the lockdown.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "The Tab",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXBHdDBtTFJndHpZZVRzX2R4bXBwZ0xTSTVqZHdVWE9NdDRES3BNVXk5c0tNS3BoTXdQRnBVUHFQbHFCZlFJV3dBcExHUDBwREZteEVOZXBSN3BjcE5kQ3N4bXBub0Q5cFRyU2RQTzh3UHd3TmZCSUZSOV9nS1FiMGtseEllU1MyYjhnTEpyZlczaERURHZEVXFOZTc1TkFHQWl6YkpwelQweEQ3dHctWlNkYTdDUQ?oc=5",
+      "added": "2026-12-23"
     },
     {
       "id": "grand-theft-auto-vi-review-a-world-of-choices-worth-the-wait",
@@ -7782,13 +7860,13 @@
       "added": "2026-12-23"
     },
     {
-      "id": "no-gta-6-players-cannot-explore-leonida-after-the-ending",
-      "title": "No GTA 6 players cannot explore Leonida after the ending",
-      "body": "Clarification on why certain areas of the map become restricted after the credits roll and how Rockstar justifies the lockdown.",
+      "id": "gta-6-actor-gets-death-threats-over-how-his-character-treated-lu",
+      "title": "GTA 6 Actor Gets Death Threats Over How His Character Treated Lucia",
+      "body": "A voice actor speaks out after receiving severe online harassment from fans regarding his character actions in the campaign.",
       "cat": "world",
-      "status": "confirmed",
-      "source": "The Tab",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXBHdDBtTFJndHpZZVRzX2R4bXBwZ0xTSTVqZHdVWE9NdDRES3BNVXk5c0tNS3BoTXdQRnBVUHFQbHFCZlFJV3dBcExHUDBwREZteEVOZXBSN3BjcE5kQ3N4bXBub0Q5cFRyU2RQTzh3UHd3TmZCSUZSOV9nS1FiMGtseEllU1MyYjhnTEpyZlczaERURHZEVXFOZTc1TkFHQWl6YkpwelQweEQ3dHctWlNkYTdDUQ?oc=5",
+      "status": "reported",
+      "source": "Forbes",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPb1A5b1FVX2d2bVZfX3FiQmt6eEtYbkUyS01fVkM0V1pzbExRN3pvRDJRaFh2ZFdWcDJuNHdJSnlQN0pQWnlLeV9EbXFUanAxdTFzbmotSGVRNmExVWZBbkxOTzNmZjRHN2QxSEJCMGZOeUhrV09YYXdnUzkwamU4aVNyVDhWVEE0VFhHT05BYU5yRXNsUUJqa3dxOTdVdzREME9zMjRHcVF1dTd0VVFEeWdVUHNfdXlfNkE?oc=5",
       "added": "2026-12-23"
     },
     {
@@ -7822,6 +7900,36 @@
       "added": "2026-12-22"
     },
     {
+      "id": "how-to-switch-characters-in-gta-6",
+      "title": "How to Switch Characters in GTA 6",
+      "body": "Learn how the dual-protagonist swap wheel functions between Jason and Lucia across free roam and campaign missions.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "GamesRadar+",
+      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQN1c0Wkp1S1dFOXYtWEp3Nm5DbXU5alE0SVlFTXQ4TXlFUzBqSEFVc0hPbkd2eWxQZHZ6bGQ5bkxLQjBqRVo2R0lwdk5abjRFbWJxN2I4dXJPbmNlVU9IR1ZneUNxdG5CSkE4ck5GalBDSEgwVVhiQktnbEswck1veXBrTEFXMEEyNGc?oc=5",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "justice-s-grand-theft-auto-vi-score-debuts-at-no-1-on-top-dance-",
+      "title": "Justice’s Grand Theft Auto VI Score Debuts at No. 1 on Top Dance Albums Chart",
+      "body": "The official score by French electronic duo Justice lands the top spot on Billboard dance charts following GTA 6 release.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "Billboard",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxPUEUtYko0M3h3QWhTSUM0azR5clZjdXU3Y0Jnai1FMVNQZVlOTklwaWhXN3NpVmVQU3lsT19yVjJVZUV5YUEzdjc0dVhEUGNsakJPbDNrWXAxUlFDdFBJX0RBNFdlTWU5OWJ6ckUwX1NkNk85T2tpU01KY1pvVVJ4QnFIcFZYZkwyZWRvTDYtRmFXTGJVWXZLVUpOWk1ZS1dmWjZwSk5XTHRrMVZ6cnp6aHJJUQ?oc=5",
+      "added": "2026-12-22"
+    },
+    {
+      "id": "every-song-that-was-cut-from-gta-6-including-radio-and-soundtrac",
+      "title": "Every Song That Was Cut From GTA 6, Including Radio and Soundtrack",
+      "body": "Data miners and early test builds reveal numerous licensed tracks that were removed from the final release of GTA 6.",
+      "cat": "world",
+      "status": "reported",
+      "source": "The Tab",
+      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQeEF4LTQybGM5ckpmOGJlQ3NVbTMtR2NyVW5oZFF3cFc4LW9GVkY0R0N5bVVyN1VFQ1JJMEFtaldpakFQcFRhYmJhX3BIeXlGUldZYi1COGgtbGFNX3d6WS1qLVNnMU5tYkpja2E1ZW1CNzVySXNLTnFFeUFKcWtsZTNjU2huTWZsZVZaWHhvZndnemNjOXBxa1Bud3lKV0w3?oc=5",
+      "added": "2026-12-22"
+    },
+    {
       "id": "ranking-the-baseball-players-in-grand-theft-auto-vi",
       "title": "Ranking the baseball players in Grand Theft Auto VI",
       "body": "Find every collectible baseball card hidden across Leonida and learn the background story behind each notable athlete character.",
@@ -7842,16 +7950,6 @@
       "added": "2026-12-22"
     },
     {
-      "id": "overnight-charges-walkthrough-gta-6-guide",
-      "title": "Overnight Charges Walkthrough GTA 6 Guide",
-      "body": "Step-by-step instructions on how to complete the tricky missions and avoid high penalties during early game side quests.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "IGN",
-      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMldORzl3V1BLbTZFRTYyTnNoempOTUFxZzdhckJ5Z2JKLUtzT3BURUg5S2JfQTBLVHF1WmlwTWRWOUtWN0FCVjJ2OXNXUGt0NnREYXhkdEUxNmxtMlNzZmpiWGVxbndqOXB1eXVB?oc=5",
-      "added": "2026-12-21"
-    },
-    {
       "id": "i-wanted-to-complain-about-gta-6-but-then-i-stole-a-747-and-cras",
       "title": "I Wanted To Complain About GTA 6 But Then I Stole A 747 And Crashed It",
       "body": "A wild ride through the open skies of Leonida showcasing chaotic pilot feats and unexpected emergent gameplay moments in the new map.",
@@ -7859,6 +7957,16 @@
       "status": "reported",
       "source": "Kotaku",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxNOHJwRGdqUGh1YlNPS3MwNmVkREhsdlVoOXNoQVd3anRWOE9MdEl3M0E1ZHcxaVhfVW1sMWpoZzduNzdtUWljM3l4U0tGVzdua0VFeF83RC1BTng1czhHRkxfX05VLWVWN2hKNFM4cFBGcTg2dVM0NEJzY21FNS1xWmRENXh2WE9JNDBQQWNUdWJpdldBRGdGNzJqNA?oc=5",
+      "added": "2026-12-21"
+    },
+    {
+      "id": "overnight-charges-walkthrough-gta-6-guide",
+      "title": "Overnight Charges Walkthrough GTA 6 Guide",
+      "body": "Step-by-step instructions on how to complete the tricky missions and avoid high penalties during early game side quests.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE8tMldORzl3V1BLbTZFRTYyTnNoempOTUFxZzdhckJ5Z2JKLUtzT3BURUg5S2JfQTBLVHF1WmlwTWRWOUtWN0FCVjJ2OXNXUGt0NnREYXhkdEUxNmxtMlNzZmpiWGVxbndqOXB1eXVB?oc=5",
       "added": "2026-12-21"
     },
     {
@@ -7902,26 +8010,6 @@
       "added": "2026-12-21"
     },
     {
-      "id": "can-you-save-ricky-in-gta-6-hometown-heroes-explained",
-      "title": "Can You Save Ricky in GTA 6 Hometown Heroes Explained",
-      "body": "Find out if it is actually possible to alter the fate of Ricky and complete the Hometown Heroes side arc successfully.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMnc1VDczSnF2dmNyTUVTMi03UWhCUkxwQ3NlNXBFRzY1eGd1Smx6blZsV0xhOUFYZWpELTdDSVl3U2E1RGx3aDIxLXE4eEwxajBodUgxUDFkbHA4cUUwakJrcTdfai1Z?oc=5",
-      "added": "2026-12-20"
-    },
-    {
-      "id": "gta-6-pc-release-date-rumor-surfaces-over-ps5-controller-leak",
-      "title": "GTA 6 PC Release Date Rumor Surfaces Over PS5 Controller Leak",
-      "body": "Dataminers find fresh code hints pointing toward a possible desktop port window based on leaked hardware firmware.",
-      "cat": "launch",
-      "status": "disputed",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3BtTnYxOV9LZ05ZdTVRd3BoZ0h0LTlXODBpcnVMY2xlMUk5VzE3NWVXbDFwMWJhakhEZ2pLeUgta0FtWWJtOWlVeEpZeXBqc05Ta1FSNGMwSGlHLUZ1WHJ6RXhVdmdCRXh6Zkx1bm5aQjNFOVcyM0FzUTFTWk1WSQ?oc=5",
-      "added": "2026-12-20"
-    },
-    {
       "id": "iran-bans-grand-theft-auto-vi-over-violence-and-sexual-content",
       "title": "Iran bans Grand Theft Auto VI over violence and sexual content",
       "body": "Official regulatory bodies block physical and digital sales of the open world blockbuster citing adult content and violence.",
@@ -7929,6 +8017,26 @@
       "status": "confirmed",
       "source": "The Jerusalem Post",
       "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1vZ1g0cW5DOEFLVVE0NmI1bmhPZENFZmJTVXN0ZkI5RUJ2Q2lxck03T0stMGVHazNWdnAyX051cmhZTGM3bFJKWU9iRVBpU1oyclVsRDBYWVlmRkZTdF9LT2otaTdVZ2NKMXc?oc=5",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "gta-6-mill-station-radar-base-easter-egg-guide-and-map-location",
+      "title": "GTA 6 Mill Station Radar Base Easter Egg Guide and Map Location",
+      "body": "Find the restricted Mill Station radar complex to trigger an enigmatic military transmission and grab hidden loot.",
+      "cat": "eggs",
+      "status": "confirmed",
+      "source": "Mobalytics",
+      "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxNOVlUQXJ1MHhpVTFNQlBESUlvenJlYnRvek14VVZMS2p6UVRtSzd3VTJXZ2d0QlI1Nlg5cm0tdVBQY0k2QkhUTGkyOC1scWNOaWZjaG54MFYxWnN6ZE9Za0RKdFMyZFVFSkVXRkRoX3NYM3JLTzB1bVQ2LTNYX1I0RnF3bEZ5b0EzbEJTRjZPbkktcnNtQXc?oc=5",
+      "added": "2026-12-20"
+    },
+    {
+      "id": "can-you-save-ricky-in-gta-6-hometown-heroes-explained",
+      "title": "Can You Save Ricky in GTA 6 Hometown Heroes Explained",
+      "body": "Find out if it is actually possible to alter the fate of Ricky and complete the Hometown Heroes side arc successfully.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1kMnc1VDczSnF2dmNyTUVTMi03UWhCUkxwQ3NlNXBFRzY1eGd1Smx6blZsV0xhOUFYZWpELTdDSVl3U2E1RGx3aDIxLXE4eEwxajBodUgxUDFkbHA4cUUwakJrcTdfai1Z?oc=5",
       "added": "2026-12-20"
     },
     {
@@ -7982,6 +8090,16 @@
       "added": "2026-12-20"
     },
     {
+      "id": "gta-6-pc-release-date-rumor-surfaces-over-ps5-controller-leak",
+      "title": "GTA 6 PC Release Date Rumor Surfaces Over PS5 Controller Leak",
+      "body": "Dataminers find fresh code hints pointing toward a possible desktop port window based on leaked hardware firmware.",
+      "cat": "launch",
+      "status": "disputed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQc3BtTnYxOV9LZ05ZdTVRd3BoZ0h0LTlXODBpcnVMY2xlMUk5VzE3NWVXbDFwMWJhakhEZ2pLeUgta0FtWWJtOWlVeEpZeXBqc05Ta1FSNGMwSGlHLUZ1WHJ6RXhVdmdCRXh6Zkx1bm5aQjNFOVcyM0FzUTFTWk1WSQ?oc=5",
+      "added": "2026-12-20"
+    },
+    {
       "id": "surviving-in-game-street-photography-across-high-risk-neighborho",
       "title": "Surviving In-Game Street Photography Across High-Risk Neighborhoods",
       "body": "Capturing close-up candid photos of Vice City locals can turn hostile quickly. Learn positioning tricks and evade aggressive passersby while snapping shots.",
@@ -8000,16 +8118,6 @@
       "source": "ABC News - Breaking News, Latest News and Videos",
       "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOWHhBZ0djQ2twcWhtazlhdjQtdVBobWtzTVMzWXZQQlRCekMzTy1qZ05ZNmdPN0tqYl9ZVzQ0LVRfajAwdVBhQU8wN1poX01BWDJ6aEF3OU9LX1MzMXZPTTY0RVp6YlBmelpaQ3JIazVMVEtxQUZobzdEb0ZRaFBKUFJnQlV4Vzl2WG8wcFpTRUpkamJ5S3lhQmFaRdIBoAFBVV95cUxOd1h0eURnQS0xNlNfczdoZW10N1ljVnpodC1YMEdTOVFFeUh6dnBVTGZaNThDeTU2blhtZlVsZzZOUzMybWl5ZmdSbjFxTmdyVmNWdlNxcGxMU1VQdXRwNk5mUV9mQlV1OWpMeHJzWlpaTTVKRE5WNXl0bFNPYVNnYUJVaWQxZElOSlVQTVBtNUNmOXhUNlYzQWxrSFVqOVZ6?oc=5",
       "added": "2026-12-19"
-    },
-    {
-      "id": "should-you-help-mattia-or-not-in-gta-6-all-choices-and-consequen",
-      "title": "Should You Help Mattia or Not in GTA 6 All Choices and Consequences",
-      "body": "A detailed walkthrough outlining every possible moral choice and storyline outcome when dealing with Mattia.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "VICE",
-      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SempNS3VwQVdENmRmZ0RhODFQTjkxMlJXY0xaMVNwYnB6RUZwRHVUVTl2RVNodUlNeEV3M2V6NXhuTTFiSnZJWGVYVFFrSzFua1RhM1ViWWVfeXlLVmtZTzY2NHhRdjFI?oc=5",
-      "added": "2026-12-18"
     },
     {
       "id": "grand-theft-auto-vi-review-the-best-to-ever-do-it",
@@ -8059,6 +8167,16 @@
       "status": "confirmed",
       "source": "GameSpot",
       "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNjcwOEthd0dZX0ZOSU02NWZNT2FsN09RQWxldkNWcms2VFY3dmpNR2xraUNoUEhKZ0tpeHE5V3MzWTkxLWVrck5kZHdvWV9PQzNSSHlRMF9vWGRzZTdvbFNFRmh4bkV2OVJTRTVZRFBRcE9GdzJQUnprOWNhY1luZzUyWlJxMk1uSjlxSEpFTWl1QTZqZDZV?oc=5",
+      "added": "2026-12-18"
+    },
+    {
+      "id": "should-you-help-mattia-or-not-in-gta-6-all-choices-and-consequen",
+      "title": "Should You Help Mattia or Not in GTA 6 All Choices and Consequences",
+      "body": "A detailed walkthrough outlining every possible moral choice and storyline outcome when dealing with Mattia.",
+      "cat": "tips",
+      "status": "confirmed",
+      "source": "VICE",
+      "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1SempNS3VwQVdENmRmZ0RhODFQTjkxMlJXY0xaMVNwYnB6RUZwRHVUVTl2RVNodUlNeEV3M2V6NXhuTTFiSnZJWGVYVFFrSzFua1RhM1ViWWVfeXlLVmtZTzY2NHhRdjFI?oc=5",
       "added": "2026-12-18"
     },
     {
@@ -8292,6 +8410,16 @@
       "added": "2026-12-16"
     },
     {
+      "id": "gta-6-duffle-bags-and-storage-mechanics-feature-impressive-detai",
+      "title": "GTA 6 Duffle Bags and Storage Mechanics Feature Impressive Detail",
+      "body": "A closer look at how realistic physical inventory bags, weight, and heist stash bags function across Vice City.",
+      "cat": "items",
+      "status": "reported",
+      "source": "GamesRadar+",
+      "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxOdVZMVzlIaGVLOU04R282RVNUTDBMZktBMUFhaFJSSmVVZzZheUNkQTctRUdNNEhaUnNuS2JPN3ZMTXFXUGdfak9OMnJmMGY3TjU5aXZFTENpZml3YklMSFBYQkR3b2YwNXk1bzJqT3laUnAwTDVsRXZLQ3YweWxQVHdUeThHQQ?oc=5",
+      "added": "2026-12-16"
+    },
+    {
       "id": "gta-6-is-the-perfect-relationship-litmus-test",
       "title": "GTA 6 Is The Perfect Relationship Litmus Test",
       "body": "Explore how cooperative gameplay mechanics and split-screen choices test communication and patience between gaming partners.",
@@ -8500,6 +8628,16 @@
       "source": "Forbes",
       "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxPYWVTTkdaTlVZdGEzeEktZ1EzNVVobTBMSUlMMTV1YWN2UHl4NXU2UzFNdFpNbW9KSU93Y21FRFNBbTJiZ2piWVZ3VVNNdGZBTEdOYVZDYTdqel9KZzFIZ19uX1RMbl9oUWlCakFhckNob0VSajNOTjVhWU13THJ3UURSRzloUUM1bkxBZlFwRTdCXzFpYTBVU3drSDVzZmJRRmZfQU5sdlpiVUFlODRj?oc=5",
       "added": "2026-12-15"
+    },
+    {
+      "id": "gta-6-xbox-players-banned-for-unlocking-basic-achievement-how-to",
+      "title": "GTA 6 Xbox Players Banned for Unlocking Basic Achievement: How to Get Your Account Back",
+      "body": "A glitch involving standard achievement triggers results in accidental Xbox bans, along with steps to appeal the suspension.",
+      "cat": "launch",
+      "status": "confirmed",
+      "source": "GAMINGbible",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQdEJyZ0wyTXREX1dhc3ppYmdjM2hvWlUxdllDRE9rYm92bk5yS1BsWDJoRDh2Y29KZElGdFRLOEdJOEFyMFRPdmRKc3ZGc1R3dmNndU9vU1cxbDZ6QS1lR1VlLWdQQ2NhcnpUaFZVT0hlQWZlZ0JXQ1N6cUgtTExEc3NqMHlka19GUkdOUURCbm4tNHB0aGZpdk5iVFhNd09OLUt6Y2pHVW4?oc=5",
+      "added": "2026-12-14"
     },
     {
       "id": "gta-6-players-find-stink-bomb-tactic-to-rob-jewelry-stores",
@@ -8712,26 +8850,6 @@
       "added": "2026-12-11"
     },
     {
-      "id": "gta-6-metacritic-score-drops-after-receiving-its-lowest-critic-r",
-      "title": "GTA 6 Metacritic Score Drops After Receiving Its Lowest Critic Rating",
-      "body": "The aggregate review average shifts slightly following a controversial outlier rating from a major gaming publication.",
-      "cat": "world",
-      "status": "reported",
-      "source": "ComicBook.com",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nQUhRNFVDYVhZZjhlX29JZW9icTFIYWlEX2NqN1N3Rl9PSUV4MklEVENiRUJLS2tPa2ZsdGxNT0pfRng3QXY5WWdyOWRVNGlRdHRJeVphME8ycElvNTdhdGpWTGl5TGNQYTNhcFo1Tzg3QQ?oc=5",
-      "added": "2026-12-11"
-    },
-    {
-      "id": "i-tried-playing-gta-6-on-the-xbox-cloud-gaming-app-on-a-samsung-",
-      "title": "I tried playing GTA 6 on the Xbox cloud gaming app on a Samsung TV",
-      "body": "A hands-on test evaluating streaming performance and input latency when running the heavy open world title via cloud apps.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "TechRadar",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXN6NWhzTnVFbklGSXd6dXNtOFdxNFRaNlAzZUNaZWF3RnQxd0dKXzJjalE2VzBFTVNnOW11c2p0MlllWjZ6amdJbmVoNDBnZXlpdDFqaWdCY04tYUVpYmx2NldKR0ZtZ2hUZWc5NEEyLVEzMHhuSGtaa1I4VmpJMm84dVFFLWZBS0hwSEtRM0lfZ0ttMDFYVnVYd0I0ZU9GdUFRNlpydm5kNWNYZWFibzdrQS0yS0thTFNPZzRwcw?oc=5",
-      "added": "2026-12-11"
-    },
-    {
       "id": "gta-6-dominates-the-2026-game-awards-and-sets-a-record",
       "title": "GTA 6 Dominates The 2026 Game Awards And Sets A Record",
       "body": "Grand Theft Auto VI sweeps the 2026 Game Awards, breaking historical records with multiple major wins across several competitive categories.",
@@ -8872,6 +8990,36 @@
       "added": "2026-12-11"
     },
     {
+      "id": "grand-theft-auto-vi-the-original-score-vinyl-is-out-today",
+      "title": "Grand Theft Auto VI: The Original Score Vinyl Is Out Today",
+      "body": "Rockstar releases the physical vinyl edition of the official ambient score composed for Grand Theft Auto 6.",
+      "cat": "world",
+      "status": "confirmed",
+      "source": "IGN",
+      "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQQkJlNEFpMnJpeGh6QldfM3pDaEtwZThpOUxuZmNCNVRCLVVRVTREbTZsM2NnT1MtVURzNWlSc3dTYzdCR1o1czBYU0ZPU1dlaW1tWEJnbGxLSjF3MHNSVHdJSWxpNTlkcUhQeGM1SHF1WjMtQTFaMkoxR0lXSjZwQV82UlhjdHc?oc=5",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "gta-6-metacritic-score-drops-after-receiving-its-lowest-critic-r",
+      "title": "GTA 6 Metacritic Score Drops After Receiving Its Lowest Critic Rating",
+      "body": "The aggregate review average shifts slightly following a controversial outlier rating from a major gaming publication.",
+      "cat": "world",
+      "status": "reported",
+      "source": "ComicBook.com",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9nQUhRNFVDYVhZZjhlX29JZW9icTFIYWlEX2NqN1N3Rl9PSUV4MklEVENiRUJLS2tPa2ZsdGxNT0pfRng3QXY5WWdyOWRVNGlRdHRJeVphME8ycElvNTdhdGpWTGl5TGNQYTNhcFo1Tzg3QQ?oc=5",
+      "added": "2026-12-11"
+    },
+    {
+      "id": "i-tried-playing-gta-6-on-the-xbox-cloud-gaming-app-on-a-samsung-",
+      "title": "I tried playing GTA 6 on the Xbox cloud gaming app on a Samsung TV",
+      "body": "A hands-on test evaluating streaming performance and input latency when running the heavy open world title via cloud apps.",
+      "cat": "launch",
+      "status": "reported",
+      "source": "TechRadar",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxONXN6NWhzTnVFbklGSXd6dXNtOFdxNFRaNlAzZUNaZWF3RnQxd0dKXzJjalE2VzBFTVNnOW11c2p0MlllWjZ6amdJbmVoNDBnZXlpdDFqaWdCY04tYUVpYmx2NldKR0ZtZ2hUZWc5NEEyLVEzMHhuSGtaa1I4VmpJMm84dVFFLWZBS0hwSEtRM0lfZ0ttMDFYVnVYd0I0ZU9GdUFRNlpydm5kNWNYZWFibzdrQS0yS0thTFNPZzRwcw?oc=5",
+      "added": "2026-12-11"
+    },
+    {
       "id": "how-to-unlock-the-high-end-in-game-dslr-camera",
       "title": "How to Unlock the High-End In-Game DSLR Camera",
       "body": "Upgrade your photography toolkit beyond the smartphone by tracking down the high-end manual DSLR camera hidden behind a Vice Beach pawnshop encounter.",
@@ -9000,129 +9148,83 @@
       "source": "The Conversation",
       "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPeWVUT3dGM2NsT19wYlRhY2FpbHdBMTJfbVI2a2VVZE1nbkhjTzJTR2hGTE1KSDRQbUZDT25jVmJMaEpQb1BTWlNDV08tV2xJWTZNeklJM2hxVVVKVlYxTWQyRlF5aUhQNnRoVzB0UHVDMFdvX2ZRVy0tWllVVWRjdmIyOGY2SGJCZ3pVekVUMUV2c1l5ZFF5S0N3?oc=5",
       "added": "2026-12-11"
-    },
-    {
-      "id": "many-players-missed-it-gta-6-button-combo-lets-cars-drive-on-the",
-      "title": "Many players missed it GTA 6 button combo lets cars drive on their own",
-      "body": "Discover a hidden controller input that activates an autonomous driving feature for your vehicles while cruising the highway.",
-      "cat": "vehicles",
-      "status": "confirmed",
-      "source": "Notebookcheck",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcktTM1gxZ05WQjE1ZVBiTFpCTlhtcENiV0YwSkdKY05mRER1ak53TVV1SjdEVVVGOHVCUXFDNGJZdklrZlIyNGk5ZEJBTW9hVlQ5TE5qaTFDbjJOdnFKUzBLQldyczJTcHgyLVhzX0E4ejgyTzNiSXpMbGM4Z0RtYjNST29ZQzg5OHAyRHF3LUpUVk0zNlE0X180ZnBqSFB6YWV3WFJtLXlvMm5BbXBsaXRHRXFMUQ?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "why-gta-6-is-the-undisputed-game-of-the-year",
-      "title": "Why GTA 6 is the undisputed Game of the Year",
-      "body": "Reviewers celebrate the technical achievements and breathtaking open-world design that cement its status as an instant classic.",
-      "cat": "launch",
-      "status": "confirmed",
-      "source": "British GQ",
-      "url": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOcnhIQ0ZrN0lGMzVvaWN0Wm12ZlRxV0t0NUtqeFpqZEwxQlNDZ3doR3JUeWUzcExHTV9qSU02cHFBU1FVQm85dm41RUwwUzlmNTdqdndEWXJvTmZxYzBaMlRUTnRGdWNiTWNlRlhGd29jRHhGVVc3NFVjNUR6LVBuMmhwYmQzei0xU3c?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "gta-6-nears-60-million-sales-and-5-billion-in-revenue",
-      "title": "GTA 6 Nears 60 Million Sales and $5 Billion in Revenue",
-      "body": "Market analysts report milestone figures as Grand Theft Auto VI approaches record revenue, with PlayStation 5 accounting for an estimated seventy-seven percent of sales.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "TweakTown",
-      "url": "https://news.google.com/rss/articles/CBMi6wFBVV95cUxNRDltX1VsS1FuM1Z4RDF1WWZDWExUamhFMkxsZnMwRzNmVWNqM05uOUsxYkhZdEcwU29ZZnlnMFFxOHFCX2ZqcUZEY09DblRpTVh5S0hnMXQzdlRaWEl3MWtPdEVoZGNtd0w1dnY0M1NiYndtVXBDQlplM0oyVXRRZFRyb2Nfb0U0R2VNei1tc2pickY2RTlIdzVDUDhoV2FJUlYxeFN1YklYTHUyQjlkS3I1V0h5blczUW5OVUQzNzhTMGhQc3JOQm8tbHJtbEZzTUxxTFRjTTlPN3VZN1lqMU0xN0R0RDliamx3?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "gta-6-pc-release-date-estimate-rumors-and-news",
-      "title": "GTA 6 PC Release Date Estimate Rumors And News",
-      "body": "A roundup of current industry leaks, publisher hints, and historical patterns regarding the anticipated personal computer port launch window.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "GameSpot",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxONHVGUEJNSlJGbS1zTmpSaGFUOXRhdFlmcFhBdmF2R1RTWVNkNFVwYWg4MENWajRYNm9vdDFka0hST09VVk9obWhlTG9vZXplM1RTcno2cHAwckRlS2NFVnhmZS1YQWJral93RlFVRnhtbWUtYXdQYXhlRWgtNjAxX0dqSndwODQ4?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "gta-6-s-criminal-profiles-were-inspired-by-the-tension-in-the-ch",
-      "title": "GTA 6's criminal profiles were inspired by the \"tension\" in the choices you had to make in Grand Theft Auto 4 and 5 after a Rockstar lead played through them again",
-      "body": "Latest GTA 6 coverage from GamesRadar+.",
-      "cat": "world",
-      "status": "reported",
-      "source": "GamesRadar+",
-      "url": "https://news.google.com/rss/articles/CBMitgJBVV95cUxQcHQyNV9iaV9OMkpwSVp4a2E4QXlOc1BNa21Mc1J0cVF4d1hWQUlqWlJZQXJFSkRaS0doblhQMlM3c1hfcGctUk16SzBzVTN0bmJGWFlEMmpodlJGTmJxcmFmN3diSUZqWDAwSjFmeUhuMTZjMXBGZ052NndicFJUWWRnWW5lSnlrYUYtcUhTbUppNGt5N2Q1c1oyQTFaVkJJV1J0c3dNZ3dOaGZFcVNXQUM1YTlnYWRyLUVVWW8zMTY1TGhxLTlQSnk3cVo0dmk3YzN3VW5LQ1RRZjk4MURPVHh6LXB5clNoWHh0NlFRVzBTV2YwdU45SUVJQnotV3BHOENpUVJmLTBWSUtTOUZ0bm5hUlJrQm42Z1JqNzRieFZxT0gzSldRc053QUxKbnhKdGJibjV3?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "gta-vi-lucia-actress-featured-in-rapper-s-new-music-video",
-      "title": "‘GTA VI’ Lucia actress featured in rapper’s new music video",
-      "body": "Latest GTA 6 coverage from AL.com.",
-      "cat": "world",
-      "status": "reported",
-      "source": "AL.com",
-      "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxQTGViUS1CcXB4UXZfODZjVUxzT0FXTEUtbGg5VWJxMVJGQkx2ZnY4RlVrY2F3M2RYR2ZpZmd4Z0RtTGJIMUNfV0FQTWN0WDFUVWptRUlKeTRJaFNiZ29zdUhNdDNVUXRMQURtWGx2NXhsTFFfbFE3OTZRMlAtQkJ4di0yYjF2WGliWlIwVUx3eTh1NHJJQTYwaNIBrAFBVV95cUxPRVZiLVR0aWpHX2RKU1B5MjJodEp6OENqX3NWN1ItV3c2Z29FdmFvOTU1WXlCUnJCSklNOFhRR19nVnZBeDJudzd4Sl9xbFlqM1ZYa216RVpXY0djRmNxajZQamRqZGhlSXhNcGtmaWFFVmtCWXV3UTI0SHBpeVd3MHZESG5xTDVDdl9PSExzX040aXg5U3hKUjFDZWt4Y2tZWXhZVkppcV9KTnNy?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "overlooked-rare-weapons-in-gta-6-and-where-to-find-them",
-      "title": "Overlooked Rare Weapons in GTA 6 and Where to Find Them",
-      "body": "A weapon guide pointing out high-tier firearms and unique sidearms scattered across the map that most players run straight past.",
-      "cat": "weapons",
-      "status": "reported",
-      "source": "Forbes",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTThYSVVRSmVuMzk2aEdQdGdISUxNcWxhTGhUbXpWZFEycUREaGthRXpRdk5UYkZpdmdDY09sOTd0a09YcDR4MUhEang3MVdvYmFRakJTNXU0OFdCdVZCZ1M0WXdGbnJtVlp4ek9aOEJpS1duVUdlVVJUZm96ZFFIUzRsMksxY2tUblZkUnFWSnFselVVcTB5aDBJX2dheGdzVER1R3ZMelgzZFk0ZlZMVXln?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "advanced-pro-tips-and-high-level-strategies-for-gta-6",
-      "title": "Advanced Pro Tips and High-Level Strategies for GTA 6",
-      "body": "Level up combat proficiency, traffic escapes, and weapon handling with these expert-tier mechanics for Leonida veterans.",
-      "cat": "tips",
-      "status": "confirmed",
-      "source": "TheGamer",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONnNVTkRaNmE4NWxCTVZGTmdOQ2NESmItSVdQSHV1SzVTZ21PWFlfYkpPX0dUUldMUExmWEpIU0c4Q2pYUDlzMHlFN1ZfbWxTQnlEcGk3YVladjdnTWdXcjZTMkMtUVBJQm92NmFDSDZZSFJPeUpmZmRNd0xfaktWRFp4YWhUZ3BMeWNFMGpRWXB1RzFMa29NTmVYcGF5dEdQY0VoYkRfMng?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "testing-electric-vehicle-battery-range-dynamics-in-gta-6",
-      "title": "Testing Electric Vehicle Battery Range Dynamics in GTA 6",
-      "body": "Automotive analysts took modern EVs across Leonida highways to test simulated kilowatt consumption, charging stations, and range degradation under load.",
-      "cat": "vehicles",
-      "status": "reported",
-      "source": "Edmunds",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5tMUVKbTdBTVJqTU1adXN2aEJOQmUyU3h5d2EtZDZlSzNrQWppbFdEU2I3eVFfblBwSklNVzJRLXN4MmRMMTNkS3VLU1hhb0h4NV9KMkk3S3ktcHJ3OXh6NE1WaFZpNEQ0WHFTYzk2SDNzV2hSaEVRQlhyUQ?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "grand-theft-torrent-first-days-of-the-gta-6-leak",
-      "title": "Grand Theft Torrent: First Days of the GTA 6 Leak",
-      "body": "Latest GTA 6 coverage from Bitsight.",
-      "cat": "world",
-      "status": "reported",
-      "source": "Bitsight",
-      "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5hVjhGUE5zYm5GM1B4WHZvd3lLMFhKTE5fcGphVF9ISU5keFkxRk5HcTBXUHV5ZTctd2hjbHphc3JFbnNORVZ4RzlYQnhla2dNWURpN3ZFR2Q0cmVyenNSbUg5OXhfM01URmlldg?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "geforce-rtx-3050-ran-grand-theft-auto-vi-at-1080p-with-rt-and-40",
-      "title": "GeForce RTX 3050 ran Grand Theft Auto VI at 1080p with RT and 40 FPS frame rate",
-      "body": "Latest GTA 6 coverage from GameGPU.",
-      "cat": "launch",
-      "status": "reported",
-      "source": "GameGPU",
-      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX25KeFdKU0hVVHlURFdMZVNZRTJ0WEl4eUM5SzV5MW1KcHd5WlI5SzAzN3NxYmZtZFA5MVhJdEZzTXpBN3hfU25QQkxWcXZfT3c0TjVlV1NRYTdLRE9ZQ3A2Y1NzSzcycWFtanJleTZYVzBxbXN0T3F5TllTLWN0VGt6ak5pMmlnZUxqRkZqdWZXYWxHS0hLdGtvZDhrbTd3b2ZpcThtS1J5ZTZ6YXMxVk5QRGJlaEtCbGJ1M0pFZw?oc=5",
-      "added": "2026-12-10"
-    },
-    {
-      "id": "grand-theft-auto-vi-online-could-debut-in-beta-form-in-summer-20",
-      "title": "Grand Theft Auto VI Online Could Debut in Beta Form in Summer 2027, but Red Dead Online’s Beta Left Players With Bugs and a Near-Predatory Economy",
-      "body": "Latest GTA 6 coverage from Wccftech.",
-      "cat": "items",
-      "status": "reported",
-      "source": "Wccftech",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQMVpmOHlYMW9UMmNpN3RXUXRaYm1CRV9mM05VdDFiQVM1RXV4d3VXc0NHdmFqazZjQktTVFVnRWh4c0tBNjNnN28tblhmeXdKeGxHSHNLSDlOQ0EzTjVGczhtMnBFU0FUak9uRll5YXVwTGlHM1FCRS04VGJOWERUWmZ1XzNodVpr0gGOAUFVX3lxTE5nZmNYZFZVRTRtdEZZYllkWWIzOXlveXBCeHMyZlRnSi1PVHNNUS14TmZiLVB1enRCYnRDeWRTLTYwYUo5U2FQbEQ2SktuZmdselBFbUFKeXdLWnpMN3p2U1Q5T09WQTAydUVmT19SOVMzME1mVVhhTVVNdWxpdkFtOGV0eVh2SHhrZ3VSb2c?oc=5",
-      "added": "2026-12-10"
     }
   ],
   "posts": [
+    {
+      "slug": "gta-6-launch-briefing-december-2026",
+      "title": "GTA 6 Launch Briefing Navigating Leonida and Server Status",
+      "dek": "Your essential guide to navigating Leonida server outages campaign structures and vehicle tiers in GTA 6.",
+      "author": "Beat Six Staff",
+      "published": "2026-12-25",
+      "updated": "2026-12-25",
+      "tags": [
+        "GTA 6",
+        "Gaming",
+        "Briefing"
+      ],
+      "sections": [
+        {
+          "h": "Current Server Status and Online Connectivity",
+          "p": [
+            "Players across platforms are currently experiencing widespread server instability and platform authentication bugs. These technical hurdles are causing unexpected connection outages for anyone trying to access online features.",
+            "While Rockstar works to stabilize the network infrastructure, players should check official status trackers before diving in. Keeping an eye on authentication updates will save you from endless retry loops."
+          ]
+        },
+        {
+          "h": "Campaign Structure and Post Game Restrictions",
+          "p": [
+            "Understanding the chapter layout helps track your progress through the massive narrative experience. Critics have praised the deep branching choices and overall masterclass in open world design.",
+            "Note that certain areas of Leonida become temporarily locked down after the credits roll. Players cannot freely explore every single corner of the map immediately following the final campaign mission."
+          ]
+        },
+        {
+          "h": "Mastering Vehicles and Discovering Secrets",
+          "p": [
+            "Upgrading your garage requires knowing which rides dominate the streets. Comprehensive tier lists rank the fastest supercars, muscle cars, and off-road trucks based on raw performance statistics.",
+            "Beyond standard traversal, dedicated hunters are uncovering bizarre easter eggs hidden off the beaten path. Solving cryptic environmental clues like the four horses puzzle yields rare and satisfying rewards."
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "title": "GTA 6 Car Tier List: Best Vehicles Ranked by Class",
+          "publisher": "VICE",
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFBvRHZqRkZtS2lWYW9kSTBXUWNMeC1GTEd2LS1ISGlUWHdkdXppcng3bHJQNjFGLUl0eUdTUjlSZVBYc1k1emJoRGVaNGpXVXg5Z2V2VDN0T1REZExRU3NBQWdR?oc=5",
+          "date": "2026-12-25"
+        },
+        {
+          "title": "Is GTA 6 Down? Why Online Services Aren't Working Right Now",
+          "publisher": "Mashable",
+          "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5kdDZESUQ5b0hjUFM5bWpqZGJPbXR3WUZpT2JnbVlkTUlpa1ZMQXo0TVlZNEdPV2tKMTZ2S1BncHB4QTBoaUsyTkFvQndSb1dnSUxSeTRpZmZFQjhIM2x5QUtTZ2s2Ulc1c01Kc19WZ2JfZw?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "No GTA 6 players cannot explore Leonida after the ending",
+          "publisher": "The Tab",
+          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPOXBHdDBtTFJndHpZZVRzX2R4bXBwZ0xTSTVqZHdVWE9NdDRES3BNVXk5c0tNS3BoTXdQRnBVUHFQbHFCZlFJV3dBcExHUDBwREZteEVOZXBSN3BjcE5kQ3N4bXBub0Q5cFRyU2RQTzh3UHd3TmZCSUZSOV9nS1FiMGtseEllU1MyYjhnTEpyZlczaERURHZEVXFOZTc1TkFHQWl6YkpwelQweEQ3dHctWlNkYTdDUQ?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "GTA 6 missions Full list and how many chapters to expect",
+          "publisher": "Radio Times",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTFBheWRuZ1V4QTM5a09nUGx4N2JqczhKN1BIb1dxeTBxUjRBcm5YR1NRcHlkeEFUX2ZPRGtaNndNaFdnLUVOMnJGa19QOTE1X3hMdF9RanRVS0pFSHd2T1VMYnMwczBJR1c3Mk51SExjMlE4azg?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "Four horses mystery walkthrough in GTA 6",
+          "publisher": "Polygon.com",
+          "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNX2hMQzFMc2xyakJGelFjbV9KTmVhM0xsTFRZVUpxLWF4REw2eEhBU256WFA5QXdYMkpNRFVIUDM4ZmpuLXZ6ZXF6ZS1rQk5rUVZNUEpHT3lJNkhCRkVRWnhGQi04V28zaDR3NFgyeGhveDBMbHozY3dOcnhMM0pOeTlHdV8?oc=5",
+          "date": "2026-12-23"
+        },
+        {
+          "title": "How Many Endings Does GTA 6 Have",
+          "publisher": "VICE",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE15QkxJZ21CNUlyRUhOSUh0dVFHZUg4Tjd2NVlSYkdWS24xeDdzTEFxNzQ5NWJTQ0VRME9Od3B5NEVSZ1BUSHZtU0lJekNnNng3VUpCbjd1cmdoN2tOd00xVkNxTU1Qd3JtSmlHVnZ1MFlyeEU?oc=5",
+          "date": "2026-12-23"
+        }
+      ]
+    },
     {
       "slug": "gta-6-campaign-progression-post-game-lockdown-secrets-guide",
       "title": "Navigating GTA 6 Campaign Missions, Post Game Restrictions, and Hidden Secrets",
@@ -11095,6 +11197,10 @@
     }
   ],
   "changelog": [
+    {
+      "date": "2026-12-25",
+      "text": "Daily refresh: +25 news stories, +0 GTA 6 Meta items & +4 critic rankings, 1 cited article."
+    },
     {
       "date": "2026-12-24",
       "text": "Daily refresh: +28 news stories, +0 GTA 6 Meta items & +7 critic rankings, 1 cited article."
